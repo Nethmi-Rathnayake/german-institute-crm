@@ -1,0 +1,1298 @@
+{
+  "Brand": {
+    "name": "Nova Global",
+    "suffix": "CRM",
+    "logo": "Nova Global – Your Pathway to Germany",
+    "tagline": "Learn German. Build a Better Future.",
+    "description": "Learn German from A1 to C2 and follow your progress online."
+  },
+  "Navigation": {
+    "public": {
+      "home": "Home",
+      "levels": "Levels",
+      "about": "About",
+      "contact": "Contact"
+    },
+    "auth": {
+      "login": "Login",
+      "register": "Register",
+      "forgotPassword": "Forgot password",
+      "resetPassword": "Set new password",
+      "adminLogin": "Admin Portal"
+    },
+    "admin": {
+      "dashboard": "Dashboard",
+      "students": "Students",
+      "payments": "Payments",
+      "progress": "Student Progress",
+      "studentsAll": "All Students",
+      "studentsActive": "Active",
+      "studentsInactive": "Deactivated",
+      "paymentsAll": "All Payments",
+      "paymentsPending": "Pending",
+      "paymentsConfirmed": "Confirmed",
+      "paymentsRejected": "Rejected"
+    },
+    "student": {
+      "dashboard": "Dashboard",
+      "profile": "My Profile",
+      "progress": "My Level & Progress",
+      "payments": "My Payments",
+      "profileView": "View Profile",
+      "profileEdit": "Edit Profile",
+      "paymentsHistory": "Payment History",
+      "paymentsUpload": "Upload Bank Slip"
+    },
+    "support": {
+      "faq": "FAQ",
+      "contact": "Contact us",
+      "help": "Help center",
+      "privacy": "Privacy policy",
+      "terms": "Terms of service"
+    }
+  },
+  "Layout": {
+    "mainNavigation": "Main navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language",
+    "adminArea": "Administration",
+    "studentArea": "Student portal",
+    "backToWebsite": "Back to website",
+    "quickLinks": "Quick links",
+    "rights": "© Nova Global. All rights reserved.",
+    "searchLabel": "Search pages",
+    "searchPlaceholder": "Search…",
+    "searchEmpty": "No matching pages",
+    "support": "Support",
+    "followUs": "Follow us",
+    "comingSoon": "{name} (coming soon)",
+    "legal": "Legal",
+    "ctaTitle": "Ready to start learning German?",
+    "ctaDescription": "Create an account or contact us. We will help you find the right level.",
+    "loading": "Loading…",
+    "breadcrumb": "Breadcrumb",
+    "collapseMenu": "Collapse menu",
+    "expandMenu": "Expand menu",
+    "userMenu": "Account menu of {name}",
+    "closeMessage": "Close message",
+    "notProvided": "Not provided"
+  },
+  "Placeholder": {
+    "badge": "In preparation",
+    "title": "This page is being prepared",
+    "description": "Its content will be added in a later phase."
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "description": "The page you are looking for does not exist or has been moved.",
+    "action": "Go to homepage"
+  },
+  "Newsletter": {
+    "title": "Subscribe to our newsletter",
+    "description": "Get the latest updates and news",
+    "emailLabel": "Email address",
+    "emailPlaceholder": "Your email address",
+    "submit": "Subscribe",
+    "invalidEmail": "Please enter a valid email address.",
+    "unavailable": "Newsletter sign-up is not available yet. Your email address was not saved."
+  },
+  "Home": {
+    "metadata": {
+      "title": "Learn German online and in person",
+      "description": "Join Nova Global and achieve your language goals with expert guidance and modern learning tools."
+    },
+    "hero": {
+      "titleLine1": "Learn German.",
+      "titleLine2": "Build a Better Future.",
+      "description": "Join Nova Global and achieve your language goals with expert guidance and modern learning tools.",
+      "exploreCourses": "Explore Levels",
+      "aboutUs": "About Us",
+      "images": {
+        "brandenburgGate": "The Brandenburg Gate in Berlin",
+        "neuschwanstein": "Neuschwanstein Castle in Bavaria",
+        "berlinSkyline": "Berlin skyline with the television tower",
+        "elbphilharmonie": "The Elbphilharmonie concert hall in Hamburg",
+        "humboldtUniversity": "Main entrance of Humboldt University in Berlin"
+      }
+    },
+    "features": {
+      "heading": "Why learn with us",
+      "levels": {
+        "title": "Levels A1 to C2",
+        "description": "Start at your level and move up step by step."
+      },
+      "progress": {
+        "title": "Track Your Progress",
+        "description": "See your level and progress in your student portal."
+      },
+      "flexible": {
+        "title": "Flexible Learning",
+        "description": "Study online or in person."
+      },
+      "support": {
+        "title": "Dedicated Support",
+        "description": "We're here to help you."
+      }
+    },
+    "courses": {
+      "heading": "Our German Levels",
+      "viewAll": "View All Levels",
+      "a1": {
+        "title": "A1 – Beginner",
+        "description": "Start your German journey.",
+        "imageAlt": "Main entrance of Humboldt University in Berlin"
+      },
+      "a2": {
+        "title": "A2 – Elementary",
+        "description": "Build your basic skills.",
+        "imageAlt": "Berlin skyline with the television tower"
+      },
+      "b1": {
+        "title": "B1 – Intermediate",
+        "description": "Communicate confidently.",
+        "imageAlt": "Neuschwanstein Castle in Bavaria"
+      },
+      "b2": {
+        "title": "B2 – Upper Intermediate",
+        "description": "Advance your German.",
+        "imageAlt": "The Elbphilharmonie concert hall in Hamburg"
+      },
+      "previous": "Previous level",
+      "next": "Next level",
+      "pause": "Pause automatic scrolling",
+      "play": "Start automatic scrolling"
+    },
+    "testimonials": {
+      "heading": "What Our Students Say",
+      "badge": "Sample content",
+      "previous": "Previous testimonial",
+      "next": "Next testimonial",
+      "position": "{current} of {total}",
+      "name": "Student name",
+      "level": "German level",
+      "lessons": "Sample text: a student's feedback about the lessons will appear here.",
+      "progress": "Sample text: a student's feedback about their progress through the levels will appear here.",
+      "portal": "Sample text: a student's feedback about the student portal will appear here.",
+      "intro": "How students experience lessons, their progress and the student portal at Nova Global.",
+      "topics": {
+        "lessons": "Lessons",
+        "progress": "Progress",
+        "portal": "Student portal"
+      },
+      "pause": "Pause automatic scrolling",
+      "play": "Start automatic scrolling"
+    }
+  },
+  "Auth": {
+    "email": "Email address",
+    "password": "Password",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "newTab": "(opens in a new tab)",
+    "login": {
+      "panelTitle": "Welcome Back!",
+      "panelDescription": "Log in to continue your German learning journey.",
+      "features": {
+        "profile": "Manage Your Profile",
+        "level": "See Your German Level",
+        "progress": "Track Your Progress",
+        "payments": "Upload Payment Slips"
+      },
+      "heading": "Login",
+      "description": "Enter your email address and password to continue.",
+      "remember": "Remember me",
+      "forgot": "Forgot password?",
+      "submit": "Login",
+      "noAccount": "Don't have an account?",
+      "registerLink": "Register"
+    },
+    "register": {
+      "panelTitle": "Start Your German Learning Journey",
+      "panelDescription": "Register, choose your German level and follow your progress in your student portal.",
+      "heading": "Create Account",
+      "description": "Register to manage your profile, follow your German level and upload payment slips.",
+      "fullName": "Full name",
+      "phone": "Phone number",
+      "phoneHint": "With country code, e.g. +94 77 123 4567 or +49 30 23125 000",
+      "confirmPassword": "Confirm password",
+      "terms": "I agree to the <terms>Terms of Service</terms> and <privacy>Privacy Policy</privacy>.",
+      "submit": "Register",
+      "hasAccount": "Already have an account?",
+      "loginLink": "Login",
+      "level": "German level",
+      "levelHint": "Your current level. The institute may adjust it later.",
+      "levelPlaceholder": "Choose your level",
+      "levelsUnavailable": "The levels could not be loaded, so registration is not possible right now. Please reload the page."
+    },
+    "forgotPassword": {
+      "panelTitle": "Get Back to Learning",
+      "panelDescription": "Reset your password to return to your student account.",
+      "heading": "Forgot Password?",
+      "description": "Enter the email address of your account to request a password reset.",
+      "submit": "Reset password",
+      "backToLogin": "Back to login"
+    },
+    "errors": {
+      "emailRequired": "Please enter your email address.",
+      "emailInvalid": "Please enter a valid email address.",
+      "passwordRequired": "Please enter a password.",
+      "passwordTooShort": "Use at least 8 characters.",
+      "passwordTooSimple": "Use at least one letter and one number.",
+      "passwordTooLong": "This password is too long. Use at most 72 characters.",
+      "confirmPasswordRequired": "Please enter the password again.",
+      "passwordMismatch": "The passwords do not match.",
+      "fullNameRequired": "Please enter your full name.",
+      "fullNameTooLong": "Use at most 100 characters.",
+      "phoneRequired": "Please enter your phone number.",
+      "phoneInvalid": "Please enter a valid number with its country code, starting with +.",
+      "termsRequired": "Please agree to the terms to continue.",
+      "levelRequired": "Please choose your German level."
+    },
+    "passwordRules": {
+      "length": "8 or more characters",
+      "letter": "A letter",
+      "number": "A number",
+      "met": "(done)"
+    },
+    "resendVerification": "Send the email again",
+    "logout": {
+      "action": "Log out",
+      "failed": "Logging out failed. Please try again."
+    },
+    "resetPassword": {
+      "heading": "Set New Password",
+      "description": "Choose a new password for your account.",
+      "password": "New password",
+      "submit": "Save new password"
+    },
+    "messages": {
+      "invalidInput": "Please check your entries and try again.",
+      "invalidCredentials": "The email address or password is incorrect.",
+      "emailNotVerified": "Please verify your email address first. Open the link in the email we sent you.",
+      "emailTaken": "An account with this email address already exists. Please log in or reset your password.",
+      "emailRejected": "This email address cannot be used. Please enter another one.",
+      "emailNotSent": "The email could not be sent. Please try again later or contact us.",
+      "weakPassword": "This password is too easy to guess. Please choose a stronger one.",
+      "samePassword": "The new password must be different from the old one.",
+      "tooManyRequests": "Too many attempts. Please wait a few minutes and try again.",
+      "noRole": "Your account does not have access yet. Please contact us.",
+      "network": "We could not reach the server. Please check your connection and try again.",
+      "unexpected": "Something went wrong. Please try again later.",
+      "verificationSent": "Your account was created. Please open the link in the email we sent you to verify your address.",
+      "verificationResent": "If this address still needs to be verified, a new email is on its way.",
+      "resetRequested": "If an account exists for this address, you will receive an email with a link shortly. Please also check your spam folder.",
+      "passwordUpdated": "Your password was changed. Please log in with your new password.",
+      "signInToContinue": "We could not log you in with this link. Your email address may already be verified, so please log in.",
+      "linkExpired": "This link is invalid or has expired. Log in to request a new one.",
+      "resetLinkExpired": "This link is invalid or has expired. Please request a new one and open it in this browser.",
+      "useAdminLogin": "Please use the Admin Login page to access your administrator account.",
+      "useStudentLogin": "Please use the Student Login page to access your student account."
+    },
+    "adminLogin": {
+      "heading": "Admin Portal",
+      "description": "Sign in to manage your institute",
+      "submit": "Sign In",
+      "notice": "For authorized staff only"
+    }
+  },
+  "AccessDenied": {
+    "title": "No access",
+    "description": "Your account does not have permission to open this page.",
+    "action": "Go to homepage"
+  },
+  "ErrorPage": {
+    "title": "Something went wrong",
+    "description": "The page could not be loaded. Please check your connection and try again.",
+    "action": "Try again"
+  },
+  "Roles": {
+    "admin": "Admin",
+    "student": "Student"
+  },
+  "Dashboard": {
+    "welcome": "Welcome back, {name}!",
+    "refresh": "Refresh",
+    "error": {
+      "title": "The figures could not be loaded",
+      "description": "Please check your connection and try again."
+    },
+    "stats": {
+      "students": "Students",
+      "studentsNote": "All student accounts",
+      "active": "Active",
+      "activeNote": "Can use the student area",
+      "inactive": "Deactivated",
+      "inactiveNote": "Locked out, records kept",
+      "pending": "Payments to check",
+      "pendingNote": "Bank slips waiting for you"
+    },
+    "sections": {
+      "students": {
+        "title": "Student Management",
+        "link": "Manage students"
+      },
+      "payments": {
+        "title": "Payment Management",
+        "link": "Check payments"
+      },
+      "progress": {
+        "title": "Student Progress",
+        "link": "Manage progress"
+      }
+    },
+    "levels": {
+      "title": "Students by German Level",
+      "description": "Current level of each student",
+      "withoutLevel": "{count, plural, one {# student has} other {# students have}} no level yet",
+      "withLevel": "{count} with a level",
+      "students": "{count, plural, one {# student} other {# students}}"
+    },
+    "payments": {
+      "title": "Payments",
+      "description": "All bank slips by status",
+      "pending": "Pending",
+      "confirmed": "Confirmed",
+      "rejected": "Rejected",
+      "total": "Bank slips",
+      "empty": "No bank slips have been uploaded yet."
+    },
+    "pending": {
+      "title": "Pending Activities",
+      "description": "Things waiting for you, newest first",
+      "count": "{count, plural, one {# open} other {# open}}",
+      "none": "All done",
+      "emptyTitle": "All caught up",
+      "emptyText": "No bank slips to check and every student has a level.",
+      "payments": "{count, plural, one {# payment to check} other {# payments to check}}",
+      "error": "The waiting payments could not be loaded.",
+      "review": "Review",
+      "showAll": "Show all {count}",
+      "noLevel": "{count, plural, one {# student has} other {# students have}} no German level",
+      "noLevelText": "Set their level and progress.",
+      "setLevel": "Set level"
+    },
+    "quick": {
+      "title": "Quick Actions",
+      "description": "Go straight to your work"
+    }
+  },
+  "Students": {
+    "title": "Student Management",
+    "description": "Find, view and manage the students of your institute.",
+    "list": "Students",
+    "none": "–",
+    "status": {
+      "active": "Active",
+      "inactive": "Deactivated"
+    },
+    "gender": {
+      "female": "Female",
+      "male": "Male",
+      "other": "Other"
+    },
+    "stats": {
+      "total": "Total Students",
+      "totalNote": "All student accounts",
+      "active": "Active Students",
+      "activeNote": "Can use the student area",
+      "inactive": "Deactivated Students",
+      "inactiveNote": "Locked out, records kept"
+    },
+    "filters": {
+      "title": "Search and filter students",
+      "search": "Search",
+      "searchPlaceholder": "Name, email, ID or phone",
+      "status": "Status",
+      "allStatuses": "All statuses",
+      "level": "German level",
+      "allLevels": "All levels",
+      "sort": "Sort by",
+      "apply": "Search",
+      "reset": "Reset"
+    },
+    "sort": {
+      "number": {
+        "ascending": "Student ID, lowest first",
+        "descending": "Student ID, highest first"
+      },
+      "name": {
+        "ascending": "Name, A to Z",
+        "descending": "Name, Z to A"
+      },
+      "registered": {
+        "ascending": "Oldest first",
+        "descending": "Newest first"
+      },
+      "level": {
+        "ascending": "Level, A1 first",
+        "descending": "Level, C2 first"
+      },
+      "progress": {
+        "ascending": "Progress, lowest first",
+        "descending": "Progress, highest first"
+      },
+      "status": {
+        "ascending": "Status, active first",
+        "descending": "Status, deactivated first"
+      }
+    },
+    "columns": {
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone",
+      "level": "German level",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "actions": {
+      "menu": "Actions for {name}",
+      "view": "View Profile",
+      "edit": "Edit Student",
+      "progress": "Update Level & Progress",
+      "activate": "Activate Account",
+      "deactivate": "Deactivate Account",
+      "cancel": "Cancel"
+    },
+    "deactivateDialog": {
+      "title": "Deactivate {name}?",
+      "description": "The student can still log in but can no longer use the student area or upload payments. All records are kept, and you can activate the account again at any time."
+    },
+    "empty": {
+      "title": "No students yet",
+      "description": "Students appear here when they register on the website."
+    },
+    "noMatches": {
+      "title": "No matching students",
+      "description": "Try a different search term or fewer filters."
+    },
+    "notFound": {
+      "title": "Student not found",
+      "description": "The student may have been deleted.",
+      "action": "Back to the students"
+    },
+    "error": {
+      "title": "The students could not be loaded",
+      "description": "Please check your connection and try again."
+    },
+    "fields": {
+      "fullName": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "dateOfBirth": "Date of Birth",
+      "gender": "Gender",
+      "address": "Address",
+      "studentNumber": "Student ID",
+      "enrollmentDate": "Enrollment Date",
+      "status": "Status",
+      "emergencyContactName": "Emergency Contact Name",
+      "emergencyContactPhone": "Emergency Contact Number",
+      "notes": "Notes",
+      "registered": "Registration Date",
+      "lastLogin": "Last Login"
+    },
+    "form": {
+      "personal": "Personal Information",
+      "notSpecified": "Not specified",
+      "emailFixed": "This is the student's login and cannot be changed here.",
+      "phoneHint": "With the country code, e.g. +94 77 123 4567",
+      "notesHint": "Only visible to administrators.",
+      "save": "Save Changes",
+      "statusHint": "Deactivated students cannot use the student area."
+    },
+    "profile": {
+      "title": "Student Profile",
+      "verified": "Email verified",
+      "unverified": "Email not verified",
+      "registeredOn": "Registered on {date}",
+      "personal": "Personal Details",
+      "neverLoggedIn": "Never",
+      "notes": "Admin Notes",
+      "noNotes": "No notes yet.",
+      "account": "Account",
+      "inactiveNote": "This account is deactivated. The student cannot use the student area until you activate it again."
+    },
+    "messages": {
+      "saved": "The changes were saved.",
+      "activated": "The account was activated.",
+      "deactivated": "The account was deactivated.",
+      "progressSaved": "The level and progress were saved.",
+      "invalidInput": "Please check your entries and try again.",
+      "notAllowed": "You are not allowed to do this. Please log in again as an administrator.",
+      "notFound": "This student no longer exists.",
+      "levelNotFound": "This level no longer exists. Please choose another one.",
+      "network": "We could not reach the server. Please check your connection and try again.",
+      "unexpected": "Something went wrong. Please try again later."
+    },
+    "errors": {
+      "dateInvalid": "Please enter a valid date.",
+      "dateInFuture": "This date is in the future.",
+      "addressTooLong": "Use at most 300 characters.",
+      "nameTooLong": "Use at most 100 characters.",
+      "notesTooLong": "Use at most 2,000 characters.",
+      "levelRequired": "Please choose a level.",
+      "progressInvalid": "Enter a whole number from 0 to 100.",
+      "noteTooLong": "Use at most 500 characters."
+    }
+  },
+  "Pagination": {
+    "label": "Pages",
+    "shown": "{from}–{to} of {total, plural, one {# entry} other {# entries}}",
+    "page": "Page {page} of {pages}",
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "Common": {
+    "cancel": "Cancel"
+  },
+  "AccountInactive": {
+    "title": "Your account is deactivated",
+    "description": "An administrator has deactivated your student account, so you cannot use the student area at the moment. Please contact the institute if you think this is a mistake."
+  },
+  "Progress": {
+    "title": "Student Progress",
+    "description": "The current German level and progress of every student. Only administrators can change them.",
+    "list": "Students and their progress",
+    "noLevel": "No level",
+    "percentOfLevel": "{percent} of the level",
+    "progressOf": "Progress of {name}",
+    "progressInLevel": "Progress in {level}",
+    "neverUpdated": "Not updated yet",
+    "update": "Update",
+    "updateFor": "Update the progress of {name}",
+    "cardTitle": "German Level & Progress",
+    "currentLevel": "Current level",
+    "updatedAt": "Last updated on {date}",
+    "updatedAtBy": "Last updated on {date} by {name}",
+    "notUpdatedYet": "No administrator has updated the progress yet.",
+    "formTitle": "Update Level & Progress",
+    "save": "Save Progress",
+    "columns": {
+      "student": "Student",
+      "level": "Level",
+      "progress": "Progress",
+      "updated": "Last updated",
+      "actions": "Actions"
+    },
+    "fields": {
+      "level": "Current German level",
+      "chooseLevel": "Choose a level",
+      "progress": "Progress in this level (%)",
+      "progressHint": "A whole number from 0 to 100.",
+      "note": "Note for the student",
+      "noteHint": "Optional. The student sees this note on their progress page."
+    }
+  },
+  "Payments": {
+    "title": "Payment Management",
+    "description": "Bank slips uploaded by students. Inspect each slip, then confirm or reject the payment.",
+    "list": "Payments",
+    "detailTitle": "Payment",
+    "backToList": "All payments",
+    "slip": "Bank slip",
+    "slipAlt": "Bank slip {name}",
+    "pdfNote": "This slip is a PDF file. Select it to view it.",
+    "newTab": "(opens in a new tab)",
+    "decision": "Decision",
+    "student": "Student",
+    "history": "Status history",
+    "studentHistory": "Payment history",
+    "noPaymentsYet": "No payments yet",
+    "notReviewed": "Not checked yet",
+    "inspect": "Inspect",
+    "inspectFrom": "Inspect the payment of {name} from {date}",
+    "reviewedAtBy": "{date} by {name}",
+    "formerAdmin": "an unknown administrator",
+    "formerAccount": "an unknown user",
+    "viewRejected": "View the rejected payment",
+    "viewCorrection": "View the corrected payment",
+    "historyEvent": {
+      "pending": "Submitted by {name}",
+      "confirmed": "Confirmed by {name}",
+      "rejected": "Rejected by {name}"
+    },
+    "status": {
+      "pending": "Pending",
+      "confirmed": "Confirmed",
+      "rejected": "Rejected"
+    },
+    "columns": {
+      "submitted": "Submitted",
+      "student": "Student",
+      "amount": "Amount",
+      "status": "Status",
+      "reviewed": "Checked",
+      "actions": "Actions"
+    },
+    "fields": {
+      "amount": "Amount",
+      "submitted": "Submitted",
+      "note": "Student's note",
+      "reviewed": "Checked",
+      "rejectionReason": "Reason for rejection",
+      "replaces": "Corrects",
+      "replacedBy": "Corrected by"
+    },
+    "filters": {
+      "title": "Search and filter payments",
+      "search": "Search",
+      "searchPlaceholder": "Student name, email or ID",
+      "status": "Status",
+      "allStatuses": "All statuses",
+      "apply": "Search",
+      "reset": "Reset"
+    },
+    "empty": {
+      "title": "No payments yet",
+      "description": "Payments appear here when students upload a bank slip."
+    },
+    "noMatches": {
+      "title": "No matching payments",
+      "description": "Try a different search term or status."
+    },
+    "notFound": {
+      "title": "Payment not found",
+      "description": "This payment does not exist.",
+      "action": "Back to the payments"
+    },
+    "error": {
+      "title": "The payments could not be loaded",
+      "description": "Please check your connection and try again."
+    },
+    "actions": {
+      "confirm": "Confirm payment",
+      "reject": "Reject payment",
+      "confirmInstead": "Confirm instead",
+      "rejectInstead": "Reject instead",
+      "cancel": "Cancel"
+    },
+    "confirmDialog": {
+      "title": "Confirm this payment?",
+      "description": "Only confirm once the slip matches a payment received by the institute. The student sees the new status, and your name and the time are recorded."
+    },
+    "rejectDialog": {
+      "title": "Reject this payment?",
+      "description": "The student sees the reason and can upload a corrected slip. Your name and the time are recorded.",
+      "reason": "Reason for rejection",
+      "reasonHint": "The student sees this. At most 500 characters."
+    },
+    "mine": {
+      "title": "My Payments",
+      "description": "Pay by bank transfer or deposit, then upload the bank slip here. The institute checks every slip.",
+      "list": "My payments",
+      "upload": "Upload bank slip",
+      "submittedOn": "Submitted on {date}",
+      "confirmedOn": "Confirmed on {date}",
+      "rejectedOn": "Rejected on {date}",
+      "reason": "Reason: {reason}",
+      "pendingNote": "The institute has not checked this slip yet.",
+      "viewSlip": "View slip ({name})",
+      "isCorrection": "Corrected slip",
+      "corrected": "A corrected slip was uploaded.",
+      "uploadCorrected": "Upload corrected slip",
+      "empty": {
+        "title": "No payments yet",
+        "description": "After paying by bank transfer or deposit, upload a photo or PDF of the bank slip."
+      }
+    },
+    "form": {
+      "pageTitle": "Upload Bank Slip",
+      "pageDescription": "Payment is only possible by bank transfer or deposit. Upload the slip, and the institute will check it.",
+      "correctionTitle": "Upload Corrected Slip",
+      "rejectedBecause": "Your earlier slip was rejected: {reason}",
+      "title": "Payment details",
+      "slip": "Bank slip",
+      "slipHint": "A photo (JPG, PNG or WebP) or a PDF, at most 5 MB.",
+      "amount": "Amount paid ({currency})",
+      "amountHint": "As on the slip, e.g. 15000 or 15000.50",
+      "note": "Note",
+      "noteHint": "Optional, e.g. what the payment is for or the bank reference.",
+      "submit": "Submit payment"
+    },
+    "messages": {
+      "submitted": "Your bank slip was uploaded. The institute will check it.",
+      "confirmed": "The payment was confirmed.",
+      "rejected": "The payment was rejected.",
+      "notAllowed": "You are not allowed to do this. Please log in again.",
+      "invalidInput": "Please check your entries and try again.",
+      "notFound": "This payment no longer exists.",
+      "notReplaceable": "Only a rejected payment can be corrected, and only once.",
+      "slipMissing": "The slip could not be saved. Please upload it again.",
+      "slipType": "This file is not a JPG, PNG, WebP or PDF file.",
+      "uploadFailed": "The slip could not be uploaded. Please try again.",
+      "alreadyReviewed": "The payment already has this status.",
+      "reasonRequired": "Please enter a reason for the rejection.",
+      "network": "We could not reach the server. Please check your connection and try again.",
+      "unexpected": "Something went wrong. Please try again later."
+    },
+    "errors": {
+      "slipRequired": "Please choose the bank slip.",
+      "slipType": "Please choose a JPG, PNG, WebP or PDF file.",
+      "slipTooLarge": "The file is larger than 5 MB.",
+      "amountRequired": "Please enter the amount you paid.",
+      "amountInvalid": "Please enter an amount above 0, with at most two decimals.",
+      "noteTooLong": "Use at most 500 characters.",
+      "reasonRequired": "Please enter a reason.",
+      "reasonTooLong": "Use at most 500 characters."
+    },
+    "steps": {
+      "title": "How to pay",
+      "transfer": {
+        "title": "Pay by bank transfer or deposit",
+        "text": "Use the bank details the institute gave you. Online payment is not available."
+      },
+      "upload": {
+        "title": "Upload the bank slip",
+        "text": "A clear photo or PDF of the slip, with the amount you paid."
+      },
+      "check": {
+        "title": "The institute checks it",
+        "text": "You see the result here. If a slip is rejected, you can upload a corrected one."
+      }
+    },
+    "viewSlip": "View slip",
+    "viewer": {
+      "title": "Bank slip",
+      "close": "Close",
+      "fit": "Fit to screen",
+      "actualSize": "Actual size",
+      "newTab": "Open in new tab",
+      "loading": "Loading the slip…",
+      "error": "The slip could not be loaded.",
+      "retry": "Try again",
+      "pdfFallback": "If the PDF does not show here, open it in a new tab."
+    }
+  },
+  "Portal": {
+    "error": {
+      "title": "Your details could not be loaded",
+      "description": "Please check your connection and try again."
+    },
+    "dashboard": {
+      "studentNumber": "Student ID {number}",
+      "stats": {
+        "level": "My Level",
+        "levelNone": "Not set yet",
+        "progress": "Progress",
+        "progressNote": "Of your current level",
+        "progressNoLevel": "Starts once your level is set",
+        "pending": "Payments in Review",
+        "pendingNote": "Bank slips being checked",
+        "profile": "My Profile",
+        "profileNote": "Details filled in"
+      },
+      "next": {
+        "title": "Next Steps",
+        "description": "What needs your attention",
+        "count": "{count} open",
+        "none": "All done",
+        "emptyTitle": "All caught up",
+        "emptyText": "Nothing needs your attention right now.",
+        "rejected": "Your bank slip for {amount} was rejected",
+        "reason": "Reason: {reason}",
+        "correct": "Upload corrected slip",
+        "pending": "Your bank slip for {amount} is being checked",
+        "sent": "Sent {time}",
+        "inReview": "In review",
+        "showAll": "Show all {count} in review",
+        "profile": "Complete your profile",
+        "profileMissing": "{count, plural, one {# detail is} other {# details are}} missing",
+        "profileAction": "Complete profile",
+        "noLevel": "The institute will set your German level",
+        "noLevelText": "You will see your progress here once it is set.",
+        "error": "Your payments could not be loaded."
+      },
+      "payments": {
+        "title": "My Payments",
+        "description": "All my bank slips by status",
+        "empty": "You have not uploaded a bank slip yet."
+      },
+      "level": {
+        "title": "My German Level",
+        "description": "Your place from A1 to C2",
+        "inLevel": "of {level}",
+        "here": "Your level",
+        "note": "Note from the institute",
+        "updated": "Updated {date}",
+        "none": "The institute has not set your level yet."
+      },
+      "quick": {
+        "title": "Quick Actions",
+        "description": "Go straight to what you need",
+        "upload": "Pay by bank transfer",
+        "payments": "See all my payments",
+        "progress": "See my level and progress",
+        "profile": "View and edit my details"
+      }
+    },
+    "profile": {
+      "edit": "Edit profile",
+      "editTitle": "Edit My Profile",
+      "editDescription": "You can change your personal details here.",
+      "personal": "Personal details",
+      "account": "Account",
+      "missing": "Still missing: {fields}.",
+      "adminFields": "Your student ID, status, level and progress are managed by the institute.",
+      "emailFixed": "Your login. Please contact the institute to change it.",
+      "save": "Save changes"
+    },
+    "progress": {
+      "title": "My German Level & Progress",
+      "description": "Your current level and your progress in it, as recorded by the institute.",
+      "levelsTitle": "The German levels",
+      "yourLevel": "Your level",
+      "readOnly": "Only the institute can change your level and progress. Please contact the institute if something is wrong."
+    },
+    "messages": {
+      "notAllowed": "You are not allowed to do this.",
+      "invalidInput": "Please check the entries.",
+      "unexpected": "Something went wrong. Please try again.",
+      "network": "The server could not be reached. Please try again.",
+      "profileSaved": "Profile saved.",
+      "dateInFuture": "The date of birth cannot be in the future."
+    }
+  },
+  "Levels": {
+    "A1": "Beginner",
+    "A2": "Elementary",
+    "B1": "Intermediate",
+    "B2": "Upper Intermediate",
+    "C1": "Advanced",
+    "C2": "Proficiency"
+  },
+  "Pages": {
+    "levels": {
+      "description": "The German levels A1 to C2 at Nova Global: what you learn and which level suits you.",
+      "hero": {
+        "eyebrow": "German levels",
+        "title": "From your first words to fluent German",
+        "description": "Our levels follow the Common European Framework of Reference for Languages (CEFR), from A1 to C2. Find the level that matches you today.",
+        "imageAlt": "Neuschwanstein Castle in Bavaria",
+        "register": "Register now",
+        "help": "How levels work"
+      },
+      "overview": {
+        "heading": "Six levels, one path",
+        "intro": "Each level builds on the one before. Select a level to read what it covers.",
+        "basic": "Basic user",
+        "independent": "Independent user",
+        "proficient": "Proficient user"
+      },
+      "objectives": "Learning objectives",
+      "skills": "Skills you develop",
+      "suitable": "Suitable for",
+      "skillNames": {
+        "listening": "Listening",
+        "speaking": "Speaking",
+        "reading": "Reading",
+        "writing": "Writing"
+      },
+      "unavailable": "The levels could not be loaded. Please reload the page.",
+      "content": {
+        "A1": {
+          "summary": "You understand and use familiar everyday expressions and very basic phrases.",
+          "objectives": {
+            "1": "Introduce yourself and others",
+            "2": "Ask and answer simple questions about personal details",
+            "3": "Manage very simple everyday situations, such as shopping"
+          },
+          "skills": {
+            "listening": "Understand slow, clear speech about familiar topics",
+            "speaking": "Use simple phrases about yourself and where you live",
+            "reading": "Read familiar names, words and very simple sentences",
+            "writing": "Fill in forms with personal details and write short notes"
+          },
+          "suitable": "Complete beginners with little or no German."
+        },
+        "A2": {
+          "summary": "You communicate in simple, routine tasks about familiar matters.",
+          "objectives": {
+            "1": "Talk about your background, education and surroundings",
+            "2": "Exchange information in routine situations",
+            "3": "Describe immediate needs in simple terms"
+          },
+          "skills": {
+            "listening": "Catch the main point of short, clear messages and announcements",
+            "speaking": "Take part in short conversations on everyday topics",
+            "reading": "Find information in simple texts such as adverts, menus and timetables",
+            "writing": "Write short, simple messages and personal letters"
+          },
+          "suitable": "Learners who know the basics and want to manage everyday life."
+        },
+        "B1": {
+          "summary": "You deal with most situations while travelling and talk about familiar topics.",
+          "objectives": {
+            "1": "Understand the main points of clear standard language on work, school and leisure",
+            "2": "Describe experiences, events, hopes and plans",
+            "3": "Give brief reasons and explanations for opinions"
+          },
+          "skills": {
+            "listening": "Follow the main points of radio or TV programmes on familiar topics",
+            "speaking": "Join conversations on familiar topics without preparation",
+            "reading": "Understand texts in everyday or job-related language",
+            "writing": "Write simple connected texts on topics that interest you"
+          },
+          "suitable": "Learners preparing for study, work or daily life in a German-speaking country."
+        },
+        "B2": {
+          "summary": "You interact with fluency and spontaneity and understand complex texts.",
+          "objectives": {
+            "1": "Understand the main ideas of complex texts, including discussions in your field",
+            "2": "Talk with native speakers without strain on either side",
+            "3": "Produce clear, detailed texts on a wide range of subjects"
+          },
+          "skills": {
+            "listening": "Understand extended speech, lectures and most TV news",
+            "speaking": "Give clear, detailed descriptions and explain a point of view",
+            "reading": "Read articles and reports on current issues",
+            "writing": "Write essays or reports that weigh arguments for and against"
+          },
+          "suitable": "Learners aiming for university studies or professional work in German."
+        },
+        "C1": {
+          "summary": "You use German flexibly and effectively for social, academic and professional purposes.",
+          "objectives": {
+            "1": "Understand demanding, longer texts and recognise implicit meaning",
+            "2": "Express yourself fluently and spontaneously without searching for words",
+            "3": "Produce clear, well-structured, detailed texts on complex subjects"
+          },
+          "skills": {
+            "listening": "Understand extended speech even when it is not clearly structured",
+            "speaking": "Put ideas and opinions precisely in professional and academic settings",
+            "reading": "Understand long, complex factual and literary texts",
+            "writing": "Write well-structured texts on complex subjects in a suitable style"
+          },
+          "suitable": "Learners who need advanced German for study or demanding work."
+        },
+        "C2": {
+          "summary": "You understand virtually everything you hear or read and express yourself very precisely.",
+          "objectives": {
+            "1": "Summarise information from different spoken and written sources",
+            "2": "Present arguments and accounts in a coherent way",
+            "3": "Express finer shades of meaning, even in complex situations"
+          },
+          "skills": {
+            "listening": "Understand any kind of spoken language, even at fast native speed",
+            "speaking": "Take part effortlessly in any conversation or discussion",
+            "reading": "Read virtually all forms of written language, including abstract texts",
+            "writing": "Write complex letters, reports or articles with an effective structure"
+          },
+          "suitable": "Learners who want to use German at a level close to native speakers."
+        }
+      },
+      "process": {
+        "heading": "How levels work at Nova Global",
+        "intro": "Your level and progress are always visible in your student portal.",
+        "choose": {
+          "title": "Choose your level when you register",
+          "text": "Pick the level that matches you today. If you are unsure, contact us before registering."
+        },
+        "confirm": {
+          "title": "The institute confirms it",
+          "text": "The institute may adjust your level later, for example after getting to know your German."
+        },
+        "follow": {
+          "title": "Follow your progress",
+          "text": "Your student portal shows your current level, how far you are within it in percent, and notes from the institute."
+        }
+      }
+    },
+    "about": {
+      "description": "Nova Global: learn German from A1 to C2, online and in person.",
+      "hero": {
+        "eyebrow": "About us",
+        "title": "Your pathway to Germany",
+        "description": "Nova Global helps learners reach their goals in German, from their first words at A1 to C2, online and in person.",
+        "imageAlt": "Main entrance of Humboldt University in Berlin",
+        "levels": "Explore levels",
+        "contact": "Contact us"
+      },
+      "intro": {
+        "heading": "About Nova Global",
+        "text1": "Nova Global is a German language institute. Our name carries our promise: Your Pathway to Germany.",
+        "text2": "We teach German online and in person, and guide our students from their first words to the level they need for study, work or life in a German-speaking country. Each student sees their level and progress in our student portal.",
+        "facts": {
+          "courses": "Payment by bank transfer",
+          "formats": "Online and in person",
+          "levels": "Levels from A1 to C2",
+          "portal": "Personal student portal"
+        }
+      },
+      "vision": {
+        "title": "Our vision",
+        "text": "To be a trusted pathway for everyone who wants to study, work and live in a German-speaking country."
+      },
+      "mission": {
+        "title": "Our mission",
+        "text": "To teach German clearly and practically, to guide every student personally and to make progress visible at every step."
+      },
+      "why": {
+        "heading": "Why choose Nova Global?",
+        "portal": {
+          "title": "Clear progress",
+          "description": "See your level, progress and payments in your student portal."
+        }
+      },
+      "approach": {
+        "heading": "Our learning approach",
+        "intro": "Four principles shape how we teach.",
+        "structured": {
+          "title": "Structured by level",
+          "text": "Learning follows the CEFR levels, so you always know what comes next."
+        },
+        "practical": {
+          "title": "Practical from the start",
+          "text": "You practise listening, speaking, reading and writing for real situations."
+        },
+        "guided": {
+          "title": "Personal guidance",
+          "text": "The institute sets your level and progress and leaves notes for you in the student portal."
+        },
+        "flexible": {
+          "title": "Online or in person",
+          "text": "Learn in the format that fits your daily life."
+        }
+      }
+    },
+    "contact": {
+      "description": "Contact Nova Global with questions about German levels, registration or payments.",
+      "hero": {
+        "eyebrow": "Contact",
+        "title": "We are here to help",
+        "description": "Questions about levels, registration or payments? Write to us, or find quick answers in our FAQ and help center.",
+        "imageAlt": "Berlin skyline with the television tower"
+      },
+      "details": {
+        "heading": "Contact details",
+        "email": "Email",
+        "phone": "Phone",
+        "address": "Address",
+        "hours": "Opening hours",
+        "none": "Our contact details will be published here soon.",
+        "quick": "Quick answers",
+        "faqText": "Answers to common questions about levels, registration and payments.",
+        "helpText": "Step-by-step guides for your student account."
+      },
+      "form": {
+        "heading": "Send us a message",
+        "unavailable": "Online messages are not available yet. The form checks your entries, but it cannot send or save them.",
+        "name": "Full name",
+        "email": "Email address",
+        "phone": "Phone number",
+        "phoneHint": "Optional. With country code, e.g. +94 77 123 4567",
+        "subject": "Subject",
+        "message": "Message",
+        "submit": "Send message",
+        "notSent": "Your message is complete, but it was not sent: online messages are not available yet. Nothing was saved.",
+        "invalid": "Please correct the marked fields.",
+        "errors": {
+          "nameRequired": "Please enter your name.",
+          "emailRequired": "Please enter your email address.",
+          "emailInvalid": "Please enter a valid email address.",
+          "phoneInvalid": "Please enter the number with country code, e.g. +94 77 123 4567.",
+          "subjectRequired": "Please enter a subject.",
+          "messageRequired": "Please enter your message.",
+          "messageTooShort": "Please write at least 10 characters.",
+          "tooLong": "This text is too long."
+        }
+      }
+    },
+    "faq": {
+      "description": "Answers to common questions about German levels, registration, login and payments at Nova Global.",
+      "hero": {
+        "eyebrow": "FAQ",
+        "title": "Frequently asked questions",
+        "description": "Answers about German levels, your student account and payments. Can't find yours? We are happy to help.",
+        "imageAlt": "The Elbphilharmonie concert hall in Hamburg"
+      },
+      "topics": "Topics",
+      "groups": {
+        "levels": {
+          "title": "German levels",
+          "items": {
+            "which": {
+              "q": "Which German levels can I learn?",
+              "a": "Our levels follow the Common European Framework of Reference for Languages, from A1 (beginner) to C2. The levels page describes what each one covers."
+            },
+            "choose": {
+              "q": "Which level should I choose when I register?",
+              "a": "Choose the level that matches your German today. If you are unsure, contact us first. The institute may adjust your level later."
+            },
+            "change": {
+              "q": "Can I change my level myself?",
+              "a": "No. Only the institute sets your level and progress. If you think your level is wrong, please contact us."
+            }
+          }
+        },
+        "account": {
+          "title": "Registration and login",
+          "items": {
+            "register": {
+              "q": "How do I create a student account?",
+              "a": "Select Register and enter your name, email address, phone number with country code, your German level and a password with at least 8 characters, including letters and numbers. Then open the link in the email we send you to verify your address."
+            },
+            "verify": {
+              "q": "I did not receive the verification email. What can I do?",
+              "a": "Check your spam folder first. If you still cannot find it, try to log in: if your address is not verified yet, the login page lets you request a new email."
+            },
+            "forgot": {
+              "q": "I forgot my password.",
+              "a": "Select “Forgot password?” on the login page and enter your email address. Open the link from the email in the same browser and choose a new password."
+            },
+            "deactivated": {
+              "q": "Why does it say that my account is deactivated?",
+              "a": "The institute has deactivated your student account, so the student portal is not available. Please contact us if you think this is a mistake."
+            }
+          }
+        },
+        "learning": {
+          "title": "Learning and progress",
+          "items": {
+            "format": {
+              "q": "Can I learn online or in person?",
+              "a": "Both: Nova Global teaches German online and in person."
+            },
+            "progress": {
+              "q": "Where can I see my progress?",
+              "a": "Log in and open “My Level & Progress”. It shows your current level, how far you are within it in percent, and notes from the institute."
+            }
+          }
+        },
+        "payments": {
+          "title": "Payments",
+          "items": {
+            "how": {
+              "q": "How do I pay?",
+              "a": "By bank transfer or deposit, using the bank details the institute gives you. Online payment is not available. After paying, upload the bank slip in your student portal."
+            },
+            "upload": {
+              "q": "How do I upload a bank slip?",
+              "a": "Open “My Payments” and select “Upload Bank Slip”. Enter the amount in LKR, add a note if you like and choose the slip: a JPG, PNG, WebP or PDF file of up to 5 MB."
+            },
+            "confirm": {
+              "q": "When is my payment confirmed?",
+              "a": "The institute checks every slip. Until then its status is Pending; afterwards it shows Confirmed or Rejected in “My Payments”."
+            },
+            "rejected": {
+              "q": "My payment slip was rejected. What now?",
+              "a": "“My Payments” shows the reason. You can upload a corrected slip for the rejected payment from there."
+            }
+          }
+        },
+        "portal": {
+          "title": "Student portal",
+          "items": {
+            "dashboard": {
+              "q": "What can I do in the student portal?",
+              "a": "The dashboard gives an overview of your profile, your German level and progress, and your payments. From there you can edit your profile and upload bank slips."
+            },
+            "profile": {
+              "q": "Which details can I change myself?",
+              "a": "Under “My Profile” you can change your name, phone number, date of birth, gender, address and emergency contact. Your email address, student ID and level are managed by the institute."
+            }
+          }
+        },
+        "contact": {
+          "title": "Contacting us",
+          "items": {
+            "reach": {
+              "q": "How can I contact the institute?",
+              "a": "The contact page lists how to reach us. The help center also has step-by-step guides for your student account."
+            }
+          }
+        }
+      },
+      "more": {
+        "title": "Didn't find your answer?",
+        "text": "Our help center has step-by-step guides, or you can contact us directly.",
+        "help": "Help center",
+        "contact": "Contact us"
+      }
+    },
+    "help": {
+      "description": "Step-by-step guides for your Nova Global student account: registration, login, profile, payments and progress.",
+      "hero": {
+        "eyebrow": "Help center",
+        "title": "How can we help you?",
+        "description": "Simple guides for your student account, from registration to payments.",
+        "imageAlt": "The Brandenburg Gate in Berlin"
+      },
+      "topicsHeading": "Choose a topic",
+      "stepsLabel": "Steps",
+      "topics": {
+        "account": {
+          "title": "Create a student account",
+          "summary": "Register on the website in a few minutes.",
+          "steps": {
+            "1": "Select “Register” at the top of the page.",
+            "2": "Enter your name, email address, phone number with country code and your German level.",
+            "3": "Choose a password with at least 8 characters, including letters and numbers, and accept the terms.",
+            "4": "Open the link in the email we send you to verify your address. Then you can log in."
+          },
+          "action": "Register"
+        },
+        "login": {
+          "title": "Log in",
+          "summary": "Access your student portal.",
+          "steps": {
+            "1": "Select “Login” at the top of the page.",
+            "2": "Enter your email address and password.",
+            "3": "Forgot your password? Select “Forgot password?” and follow the link in the email, in the same browser."
+          },
+          "action": "Login"
+        },
+        "profile": {
+          "title": "Update your profile",
+          "summary": "Keep your personal details up to date.",
+          "steps": {
+            "1": "Log in and open “My Profile”.",
+            "2": "Select “Edit Profile”.",
+            "3": "Change your name, phone number, date of birth, gender, address or emergency contact, and save.",
+            "4": "Your email address, student ID and level can only be changed by the institute."
+          },
+          "action": "Open my profile"
+        },
+        "upload": {
+          "title": "Upload a bank slip",
+          "summary": "Send proof of your bank transfer or deposit.",
+          "steps": {
+            "1": "Pay by bank transfer or deposit, using the bank details the institute gave you.",
+            "2": "Log in, open “My Payments” and select “Upload Bank Slip”.",
+            "3": "Enter the amount in LKR and, if you like, a note.",
+            "4": "Choose a clear photo or PDF of the slip (JPG, PNG, WebP or PDF, up to 5 MB) and upload it."
+          },
+          "action": "Upload a slip"
+        },
+        "status": {
+          "title": "Check your payment status",
+          "summary": "See whether the institute has confirmed your payment.",
+          "steps": {
+            "1": "Log in and open “My Payments”.",
+            "2": "Pending means the institute has not checked the slip yet. Confirmed means it was accepted.",
+            "3": "Rejected payments show the reason. You can upload a corrected slip for them."
+          },
+          "action": "View my payments"
+        },
+        "progress": {
+          "title": "Understand your level and progress",
+          "summary": "See where you stand in your German learning.",
+          "steps": {
+            "1": "Log in and open “My Level & Progress”.",
+            "2": "You see your current level and your progress within it, in percent.",
+            "3": "Notes from the institute appear there too. Only the institute can change your level and progress."
+          },
+          "action": "View my progress"
+        },
+        "support": {
+          "title": "Contact support",
+          "summary": "Get help from the institute.",
+          "steps": {
+            "1": "Look for your question in the FAQ first.",
+            "2": "If you still need help, open the contact page."
+          },
+          "action": "Contact page"
+        }
+      }
+    }
+  }
+}

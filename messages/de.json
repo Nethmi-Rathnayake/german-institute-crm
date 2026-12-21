@@ -1,0 +1,1298 @@
+{
+  "Brand": {
+    "name": "Nova Global",
+    "suffix": "CRM",
+    "logo": "Nova Global – Your Pathway to Germany",
+    "tagline": "Deutsch lernen. Zukunft gestalten.",
+    "description": "Deutsch lernen von A1 bis C2 und den Fortschritt online verfolgen."
+  },
+  "Navigation": {
+    "public": {
+      "home": "Startseite",
+      "levels": "Niveaus",
+      "about": "Über uns",
+      "contact": "Kontakt"
+    },
+    "auth": {
+      "login": "Anmelden",
+      "register": "Registrieren",
+      "forgotPassword": "Passwort vergessen",
+      "resetPassword": "Neues Passwort festlegen",
+      "adminLogin": "Admin-Portal"
+    },
+    "admin": {
+      "dashboard": "Dashboard",
+      "students": "Studierende",
+      "payments": "Zahlungen",
+      "progress": "Lernfortschritt",
+      "studentsAll": "Alle Studierenden",
+      "studentsActive": "Aktiv",
+      "studentsInactive": "Deaktiviert",
+      "paymentsAll": "Alle Zahlungen",
+      "paymentsPending": "Ausstehend",
+      "paymentsConfirmed": "Bestätigt",
+      "paymentsRejected": "Abgelehnt"
+    },
+    "student": {
+      "dashboard": "Dashboard",
+      "profile": "Mein Profil",
+      "progress": "Mein Niveau & Fortschritt",
+      "payments": "Meine Zahlungen",
+      "profileView": "Profil ansehen",
+      "profileEdit": "Profil bearbeiten",
+      "paymentsHistory": "Zahlungsverlauf",
+      "paymentsUpload": "Bankbeleg hochladen"
+    },
+    "support": {
+      "faq": "Häufige Fragen",
+      "contact": "Kontakt",
+      "help": "Hilfe",
+      "privacy": "Datenschutz",
+      "terms": "Nutzungsbedingungen"
+    }
+  },
+  "Layout": {
+    "mainNavigation": "Hauptnavigation",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen",
+    "language": "Sprache",
+    "adminArea": "Verwaltung",
+    "studentArea": "Lernportal",
+    "backToWebsite": "Zur Website",
+    "quickLinks": "Schnellzugriff",
+    "rights": "© Nova Global. Alle Rechte vorbehalten.",
+    "searchLabel": "Seiten suchen",
+    "searchPlaceholder": "Suchen…",
+    "searchEmpty": "Keine passenden Seiten",
+    "support": "Support",
+    "followUs": "Folgen Sie uns",
+    "comingSoon": "{name} (demnächst)",
+    "legal": "Rechtliches",
+    "ctaTitle": "Bereit, Deutsch zu lernen?",
+    "ctaDescription": "Registrieren Sie sich oder kontaktieren Sie uns. Wir helfen Ihnen, das passende Niveau zu finden.",
+    "loading": "Wird geladen …",
+    "breadcrumb": "Navigationspfad",
+    "collapseMenu": "Menü einklappen",
+    "expandMenu": "Menü ausklappen",
+    "userMenu": "Kontomenü von {name}",
+    "closeMessage": "Meldung schließen",
+    "notProvided": "Keine Angabe"
+  },
+  "Placeholder": {
+    "badge": "In Vorbereitung",
+    "title": "Diese Seite wird vorbereitet",
+    "description": "Die Inhalte folgen in einer späteren Phase."
+  },
+  "NotFound": {
+    "title": "Seite nicht gefunden",
+    "description": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
+    "action": "Zur Startseite"
+  },
+  "Newsletter": {
+    "title": "Newsletter abonnieren",
+    "description": "Aktuelle Informationen und Neuigkeiten",
+    "emailLabel": "E-Mail-Adresse",
+    "emailPlaceholder": "Ihre E-Mail-Adresse",
+    "submit": "Abonnieren",
+    "invalidEmail": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+    "unavailable": "Die Newsletter-Anmeldung ist noch nicht verfügbar. Ihre E-Mail-Adresse wurde nicht gespeichert."
+  },
+  "Home": {
+    "metadata": {
+      "title": "Deutsch lernen – online und vor Ort",
+      "description": "Erreichen Sie Ihre Sprachziele bei Nova Global mit fachkundiger Begleitung und modernen Lernmitteln."
+    },
+    "hero": {
+      "titleLine1": "Deutsch lernen.",
+      "titleLine2": "Zukunft gestalten.",
+      "description": "Erreichen Sie Ihre Sprachziele bei Nova Global mit fachkundiger Begleitung und modernen Lernmitteln.",
+      "exploreCourses": "Niveaus entdecken",
+      "aboutUs": "Über uns",
+      "images": {
+        "brandenburgGate": "Das Brandenburger Tor in Berlin",
+        "neuschwanstein": "Schloss Neuschwanstein in Bayern",
+        "berlinSkyline": "Skyline von Berlin mit dem Fernsehturm",
+        "elbphilharmonie": "Die Elbphilharmonie in Hamburg",
+        "humboldtUniversity": "Haupteingang der Humboldt-Universität in Berlin"
+      }
+    },
+    "features": {
+      "heading": "Warum bei uns lernen",
+      "levels": {
+        "title": "Niveaus A1 bis C2",
+        "description": "Beginnen Sie auf Ihrem Niveau und steigen Sie Schritt für Schritt auf."
+      },
+      "progress": {
+        "title": "Fortschritt im Blick",
+        "description": "Sehen Sie Ihr Niveau und Ihren Fortschritt im Studierendenportal."
+      },
+      "flexible": {
+        "title": "Flexibles Lernen",
+        "description": "Lernen Sie online oder vor Ort."
+      },
+      "support": {
+        "title": "Persönliche Betreuung",
+        "description": "Wir sind für Sie da."
+      }
+    },
+    "courses": {
+      "heading": "Unsere Deutschniveaus",
+      "viewAll": "Alle Niveaus ansehen",
+      "a1": {
+        "title": "A1 – Anfänger",
+        "description": "Beginnen Sie Ihren Weg zur deutschen Sprache.",
+        "imageAlt": "Haupteingang der Humboldt-Universität in Berlin"
+      },
+      "a2": {
+        "title": "A2 – Grundstufe",
+        "description": "Bauen Sie Ihre Grundkenntnisse aus.",
+        "imageAlt": "Skyline von Berlin mit dem Fernsehturm"
+      },
+      "b1": {
+        "title": "B1 – Mittelstufe",
+        "description": "Kommunizieren Sie sicher.",
+        "imageAlt": "Schloss Neuschwanstein in Bayern"
+      },
+      "b2": {
+        "title": "B2 – Gute Mittelstufe",
+        "description": "Vertiefen Sie Ihr Deutsch.",
+        "imageAlt": "Die Elbphilharmonie in Hamburg"
+      },
+      "previous": "Vorheriges Niveau",
+      "next": "Nächstes Niveau",
+      "pause": "Automatisches Scrollen anhalten",
+      "play": "Automatisches Scrollen starten"
+    },
+    "testimonials": {
+      "heading": "Das sagen unsere Lernenden",
+      "badge": "Beispielinhalt",
+      "previous": "Vorherige Stimme",
+      "next": "Nächste Stimme",
+      "position": "{current} von {total}",
+      "name": "Name",
+      "level": "Deutschniveau",
+      "lessons": "Beispieltext: Hier erscheint eine Rückmeldung zum Unterricht.",
+      "progress": "Beispieltext: Hier erscheint eine Rückmeldung zum Fortschritt durch die Niveaus.",
+      "portal": "Beispieltext: Hier erscheint eine Rückmeldung zum Studierendenportal.",
+      "intro": "Wie Lernende den Unterricht, ihren Fortschritt und das Studierendenportal bei Nova Global erleben.",
+      "topics": {
+        "lessons": "Unterricht",
+        "progress": "Fortschritt",
+        "portal": "Studierendenportal"
+      },
+      "pause": "Automatisches Scrollen anhalten",
+      "play": "Automatisches Scrollen starten"
+    }
+  },
+  "Auth": {
+    "email": "E-Mail-Adresse",
+    "password": "Passwort",
+    "showPassword": "Passwort anzeigen",
+    "hidePassword": "Passwort verbergen",
+    "newTab": "(öffnet in neuem Tab)",
+    "login": {
+      "panelTitle": "Willkommen zurück!",
+      "panelDescription": "Melden Sie sich an und lernen Sie weiter Deutsch.",
+      "features": {
+        "profile": "Profil verwalten",
+        "level": "Deutschniveau ansehen",
+        "progress": "Lernfortschritt verfolgen",
+        "payments": "Zahlungsbelege hochladen"
+      },
+      "heading": "Anmelden",
+      "description": "Geben Sie Ihre E-Mail-Adresse und Ihr Passwort ein.",
+      "remember": "Angemeldet bleiben",
+      "forgot": "Passwort vergessen?",
+      "submit": "Anmelden",
+      "noAccount": "Noch kein Konto?",
+      "registerLink": "Registrieren"
+    },
+    "register": {
+      "panelTitle": "Starten Sie Ihren Weg zur deutschen Sprache",
+      "panelDescription": "Registrieren Sie sich, wählen Sie Ihr Deutschniveau und verfolgen Sie Ihren Fortschritt im Studierendenportal.",
+      "heading": "Konto erstellen",
+      "description": "Registrieren Sie sich, um Ihr Profil zu verwalten, Ihr Deutschniveau zu verfolgen und Zahlungsbelege hochzuladen.",
+      "fullName": "Vollständiger Name",
+      "phone": "Telefonnummer",
+      "phoneHint": "Mit Ländervorwahl, z. B. +94 77 123 4567 oder +49 30 23125 000",
+      "confirmPassword": "Passwort bestätigen",
+      "terms": "Ich stimme den <terms>Nutzungsbedingungen</terms> und der <privacy>Datenschutzerklärung</privacy> zu.",
+      "submit": "Registrieren",
+      "hasAccount": "Haben Sie schon ein Konto?",
+      "loginLink": "Anmelden",
+      "level": "Deutschniveau",
+      "levelHint": "Ihr aktuelles Niveau. Das Institut kann es später anpassen.",
+      "levelPlaceholder": "Niveau wählen",
+      "levelsUnavailable": "Die Niveaus konnten nicht geladen werden, daher ist die Registrierung gerade nicht möglich. Bitte laden Sie die Seite neu."
+    },
+    "forgotPassword": {
+      "panelTitle": "Zurück zum Lernen",
+      "panelDescription": "Setzen Sie Ihr Passwort zurück, um wieder auf Ihr Studentenkonto zuzugreifen.",
+      "heading": "Passwort vergessen?",
+      "description": "Geben Sie die E-Mail-Adresse Ihres Kontos ein, um Ihr Passwort zurückzusetzen.",
+      "submit": "Passwort zurücksetzen",
+      "backToLogin": "Zurück zur Anmeldung"
+    },
+    "errors": {
+      "emailRequired": "Bitte geben Sie Ihre E-Mail-Adresse ein.",
+      "emailInvalid": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+      "passwordRequired": "Bitte geben Sie ein Passwort ein.",
+      "passwordTooShort": "Verwenden Sie mindestens 8 Zeichen.",
+      "passwordTooSimple": "Verwenden Sie mindestens einen Buchstaben und eine Zahl.",
+      "passwordTooLong": "Dieses Passwort ist zu lang. Verwenden Sie höchstens 72 Zeichen.",
+      "confirmPasswordRequired": "Bitte geben Sie das Passwort erneut ein.",
+      "passwordMismatch": "Die Passwörter stimmen nicht überein.",
+      "fullNameRequired": "Bitte geben Sie Ihren vollständigen Namen ein.",
+      "fullNameTooLong": "Verwenden Sie höchstens 100 Zeichen.",
+      "phoneRequired": "Bitte geben Sie Ihre Telefonnummer ein.",
+      "phoneInvalid": "Bitte geben Sie eine gültige Nummer mit Ländervorwahl ein, beginnend mit +.",
+      "termsRequired": "Bitte stimmen Sie den Bedingungen zu, um fortzufahren.",
+      "levelRequired": "Bitte wählen Sie Ihr Deutschniveau."
+    },
+    "passwordRules": {
+      "length": "Mindestens 8 Zeichen",
+      "letter": "Ein Buchstabe",
+      "number": "Eine Zahl",
+      "met": "(erfüllt)"
+    },
+    "resendVerification": "E-Mail erneut senden",
+    "logout": {
+      "action": "Abmelden",
+      "failed": "Das Abmelden ist fehlgeschlagen. Bitte versuchen Sie es erneut."
+    },
+    "resetPassword": {
+      "heading": "Neues Passwort",
+      "description": "Legen Sie ein neues Passwort für Ihr Konto fest.",
+      "password": "Neues Passwort",
+      "submit": "Neues Passwort speichern"
+    },
+    "messages": {
+      "invalidInput": "Bitte prüfen Sie Ihre Eingaben und versuchen Sie es erneut.",
+      "invalidCredentials": "Die E-Mail-Adresse oder das Passwort ist falsch.",
+      "emailNotVerified": "Bitte bestätigen Sie zuerst Ihre E-Mail-Adresse. Öffnen Sie dazu den Link in unserer E-Mail.",
+      "emailTaken": "Für diese E-Mail-Adresse gibt es bereits ein Konto. Bitte melden Sie sich an oder setzen Sie Ihr Passwort zurück.",
+      "emailRejected": "Diese E-Mail-Adresse kann nicht verwendet werden. Bitte geben Sie eine andere ein.",
+      "emailNotSent": "Die E-Mail konnte nicht gesendet werden. Bitte versuchen Sie es später erneut oder kontaktieren Sie uns.",
+      "weakPassword": "Dieses Passwort ist zu leicht zu erraten. Bitte wählen Sie ein stärkeres.",
+      "samePassword": "Das neue Passwort muss sich vom alten unterscheiden.",
+      "tooManyRequests": "Zu viele Versuche. Bitte warten Sie einige Minuten und versuchen Sie es erneut.",
+      "noRole": "Ihr Konto hat noch keinen Zugang. Bitte kontaktieren Sie uns.",
+      "network": "Der Server ist nicht erreichbar. Bitte prüfen Sie Ihre Verbindung und versuchen Sie es erneut.",
+      "unexpected": "Etwas ist schiefgelaufen. Bitte versuchen Sie es später erneut.",
+      "verificationSent": "Ihr Konto wurde erstellt. Bitte öffnen Sie den Link in unserer E-Mail, um Ihre Adresse zu bestätigen.",
+      "verificationResent": "Falls diese Adresse noch bestätigt werden muss, ist eine neue E-Mail unterwegs.",
+      "resetRequested": "Falls es ein Konto für diese Adresse gibt, erhalten Sie in Kürze eine E-Mail mit einem Link. Bitte prüfen Sie auch Ihren Spam-Ordner.",
+      "passwordUpdated": "Ihr Passwort wurde geändert. Bitte melden Sie sich mit dem neuen Passwort an.",
+      "signInToContinue": "Wir konnten Sie mit diesem Link nicht anmelden. Ihre E-Mail-Adresse ist möglicherweise schon bestätigt. Bitte melden Sie sich an.",
+      "linkExpired": "Dieser Link ist ungültig oder abgelaufen. Melden Sie sich an, um einen neuen anzufordern.",
+      "resetLinkExpired": "Dieser Link ist ungültig oder abgelaufen. Bitte fordern Sie einen neuen an und öffnen Sie ihn in diesem Browser.",
+      "useAdminLogin": "Bitte melden Sie sich über die Admin-Anmeldung bei Ihrem Administratorkonto an.",
+      "useStudentLogin": "Bitte melden Sie sich über die Anmeldung für Studierende bei Ihrem Studierendenkonto an."
+    },
+    "adminLogin": {
+      "heading": "Admin-Portal",
+      "description": "Melden Sie sich an, um Ihr Institut zu verwalten",
+      "submit": "Anmelden",
+      "notice": "Nur für berechtigte Mitarbeitende"
+    }
+  },
+  "AccessDenied": {
+    "title": "Kein Zugriff",
+    "description": "Ihr Konto ist nicht berechtigt, diese Seite zu öffnen.",
+    "action": "Zur Startseite"
+  },
+  "ErrorPage": {
+    "title": "Etwas ist schiefgelaufen",
+    "description": "Die Seite konnte nicht geladen werden. Bitte prüfen Sie Ihre Verbindung und versuchen Sie es erneut.",
+    "action": "Erneut versuchen"
+  },
+  "Roles": {
+    "admin": "Admin",
+    "student": "Lernende/r"
+  },
+  "Dashboard": {
+    "welcome": "Willkommen zurück, {name}!",
+    "refresh": "Aktualisieren",
+    "error": {
+      "title": "Die Zahlen konnten nicht geladen werden",
+      "description": "Bitte prüfen Sie Ihre Verbindung und versuchen Sie es erneut."
+    },
+    "stats": {
+      "students": "Studierende",
+      "studentsNote": "Alle Studentenkonten",
+      "active": "Aktiv",
+      "activeNote": "Können den Studentenbereich nutzen",
+      "inactive": "Deaktiviert",
+      "inactiveNote": "Gesperrt, Daten bleiben erhalten",
+      "pending": "Zu prüfende Zahlungen",
+      "pendingNote": "Bankbelege warten auf Sie"
+    },
+    "sections": {
+      "students": {
+        "title": "Studierendenverwaltung",
+        "link": "Studierende verwalten"
+      },
+      "payments": {
+        "title": "Zahlungsverwaltung",
+        "link": "Zahlungen prüfen"
+      },
+      "progress": {
+        "title": "Lernfortschritt",
+        "link": "Fortschritt verwalten"
+      }
+    },
+    "levels": {
+      "title": "Studierende nach Deutschniveau",
+      "description": "Aktuelles Niveau aller Studierenden",
+      "withoutLevel": "{count, plural, one {# Person hat} other {# Personen haben}} noch kein Niveau",
+      "withLevel": "{count} mit Niveau",
+      "students": "{count, plural, one {# Person} other {# Personen}}"
+    },
+    "payments": {
+      "title": "Zahlungen",
+      "description": "Alle Bankbelege nach Status",
+      "pending": "Ausstehend",
+      "confirmed": "Bestätigt",
+      "rejected": "Abgelehnt",
+      "total": "Bankbelege",
+      "empty": "Es wurden noch keine Bankbelege hochgeladen."
+    },
+    "pending": {
+      "title": "Offene Aufgaben",
+      "description": "Was auf Sie wartet, neueste zuerst",
+      "count": "{count} offen",
+      "none": "Erledigt",
+      "emptyTitle": "Alles erledigt",
+      "emptyText": "Keine Bankbelege zu prüfen, und alle Studierenden haben ein Niveau.",
+      "payments": "{count, plural, one {# Zahlung zu prüfen} other {# Zahlungen zu prüfen}}",
+      "error": "Die wartenden Zahlungen konnten nicht geladen werden.",
+      "review": "Prüfen",
+      "showAll": "Alle {count} anzeigen",
+      "noLevel": "{count, plural, one {# Person hat} other {# Personen haben}} kein Deutschniveau",
+      "noLevelText": "Niveau und Fortschritt festlegen.",
+      "setLevel": "Niveau festlegen"
+    },
+    "quick": {
+      "title": "Schnellzugriff",
+      "description": "Direkt zu Ihren Aufgaben"
+    }
+  },
+  "Students": {
+    "title": "Lernende verwalten",
+    "description": "Studierende Ihres Instituts finden, ansehen und verwalten.",
+    "list": "Lernende",
+    "none": "–",
+    "status": {
+      "active": "Aktiv",
+      "inactive": "Deaktiviert"
+    },
+    "gender": {
+      "female": "Weiblich",
+      "male": "Männlich",
+      "other": "Divers"
+    },
+    "stats": {
+      "total": "Studierende gesamt",
+      "totalNote": "Alle Studentenkonten",
+      "active": "Aktive Studierende",
+      "activeNote": "Können den Studentenbereich nutzen",
+      "inactive": "Deaktivierte Studierende",
+      "inactiveNote": "Gesperrt, Daten bleiben erhalten"
+    },
+    "filters": {
+      "title": "Studierende suchen und filtern",
+      "search": "Suche",
+      "searchPlaceholder": "Name, E-Mail, Nr., Telefon",
+      "status": "Status",
+      "allStatuses": "Alle Status",
+      "level": "Deutschniveau",
+      "allLevels": "Alle Niveaus",
+      "sort": "Sortieren nach",
+      "apply": "Suchen",
+      "reset": "Zurücksetzen"
+    },
+    "sort": {
+      "number": {
+        "ascending": "Nummer, aufsteigend",
+        "descending": "Nummer, absteigend"
+      },
+      "name": {
+        "ascending": "Name, A bis Z",
+        "descending": "Name, Z bis A"
+      },
+      "registered": {
+        "ascending": "Älteste zuerst",
+        "descending": "Neueste zuerst"
+      },
+      "level": {
+        "ascending": "Niveau, A1 zuerst",
+        "descending": "Niveau, C2 zuerst"
+      },
+      "progress": {
+        "ascending": "Fortschritt, niedrigster zuerst",
+        "descending": "Fortschritt, höchster zuerst"
+      },
+      "status": {
+        "ascending": "Status, aktive zuerst",
+        "descending": "Status, deaktivierte zuerst"
+      }
+    },
+    "columns": {
+      "name": "Name",
+      "email": "E-Mail",
+      "phone": "Telefon",
+      "level": "Deutschniveau",
+      "status": "Status",
+      "actions": "Aktionen"
+    },
+    "actions": {
+      "menu": "Aktionen für {name}",
+      "view": "Profil ansehen",
+      "edit": "Bearbeiten",
+      "progress": "Niveau & Fortschritt ändern",
+      "activate": "Konto aktivieren",
+      "deactivate": "Konto deaktivieren",
+      "cancel": "Abbrechen"
+    },
+    "deactivateDialog": {
+      "title": "{name} deaktivieren?",
+      "description": "Die Person kann sich weiterhin anmelden, aber den Studentenbereich nicht mehr nutzen und keine Zahlungen hochladen. Alle Daten bleiben erhalten, und Sie können das Konto jederzeit wieder aktivieren."
+    },
+    "empty": {
+      "title": "Noch keine Studierenden",
+      "description": "Studierende erscheinen hier, sobald sie sich auf der Website registrieren."
+    },
+    "noMatches": {
+      "title": "Keine Treffer",
+      "description": "Versuchen Sie einen anderen Suchbegriff oder weniger Filter."
+    },
+    "notFound": {
+      "title": "Person nicht gefunden",
+      "description": "Das Konto wurde möglicherweise gelöscht.",
+      "action": "Zurück zur Liste"
+    },
+    "error": {
+      "title": "Die Lernenden konnten nicht geladen werden",
+      "description": "Bitte prüfen Sie Ihre Verbindung und versuchen Sie es erneut."
+    },
+    "fields": {
+      "fullName": "Vollständiger Name",
+      "email": "E-Mail-Adresse",
+      "phone": "Telefonnummer",
+      "dateOfBirth": "Geburtsdatum",
+      "gender": "Geschlecht",
+      "address": "Adresse",
+      "studentNumber": "Nummer",
+      "enrollmentDate": "Einschreibedatum",
+      "status": "Status",
+      "emergencyContactName": "Notfallkontakt: Name",
+      "emergencyContactPhone": "Notfallkontakt: Telefon",
+      "notes": "Notizen",
+      "registered": "Registrierungsdatum",
+      "lastLogin": "Letzte Anmeldung"
+    },
+    "form": {
+      "personal": "Persönliche Angaben",
+      "notSpecified": "Keine Angabe",
+      "emailFixed": "Mit dieser Adresse meldet sich die Person an. Sie lässt sich hier nicht ändern.",
+      "phoneHint": "Mit Ländervorwahl, z. B. +94 77 123 4567",
+      "notesHint": "Nur für die Verwaltung sichtbar.",
+      "save": "Änderungen speichern",
+      "statusHint": "Deaktivierte Studierende können den Studentenbereich nicht nutzen."
+    },
+    "profile": {
+      "title": "Profil",
+      "verified": "E-Mail bestätigt",
+      "unverified": "E-Mail nicht bestätigt",
+      "registeredOn": "Registriert am {date}",
+      "personal": "Persönliche Angaben",
+      "neverLoggedIn": "Noch nie",
+      "notes": "Interne Notizen",
+      "noNotes": "Noch keine Notizen.",
+      "account": "Konto",
+      "inactiveNote": "Dieses Konto ist deaktiviert. Die Person kann den Studentenbereich erst wieder nutzen, wenn Sie es aktivieren."
+    },
+    "messages": {
+      "saved": "Die Änderungen wurden gespeichert.",
+      "activated": "Das Konto wurde aktiviert.",
+      "deactivated": "Das Konto wurde deaktiviert.",
+      "progressSaved": "Niveau und Fortschritt wurden gespeichert.",
+      "invalidInput": "Bitte prüfen Sie Ihre Eingaben und versuchen Sie es erneut.",
+      "notAllowed": "Das dürfen Sie nicht. Bitte melden Sie sich erneut als Administration an.",
+      "notFound": "Diese Person gibt es nicht mehr.",
+      "levelNotFound": "Dieses Niveau gibt es nicht mehr. Bitte wählen Sie ein anderes.",
+      "network": "Der Server ist nicht erreichbar. Bitte prüfen Sie Ihre Verbindung und versuchen Sie es erneut.",
+      "unexpected": "Etwas ist schiefgelaufen. Bitte versuchen Sie es später erneut."
+    },
+    "errors": {
+      "dateInvalid": "Bitte geben Sie ein gültiges Datum ein.",
+      "dateInFuture": "Dieses Datum liegt in der Zukunft.",
+      "addressTooLong": "Verwenden Sie höchstens 300 Zeichen.",
+      "nameTooLong": "Verwenden Sie höchstens 100 Zeichen.",
+      "notesTooLong": "Verwenden Sie höchstens 2.000 Zeichen.",
+      "levelRequired": "Bitte wählen Sie ein Niveau.",
+      "progressInvalid": "Geben Sie eine ganze Zahl von 0 bis 100 ein.",
+      "noteTooLong": "Verwenden Sie höchstens 500 Zeichen."
+    }
+  },
+  "Pagination": {
+    "label": "Seiten",
+    "shown": "{from}–{to} von {total, plural, one {# Eintrag} other {# Einträgen}}",
+    "page": "Seite {page} von {pages}",
+    "previous": "Zurück",
+    "next": "Weiter"
+  },
+  "Common": {
+    "cancel": "Abbrechen"
+  },
+  "AccountInactive": {
+    "title": "Ihr Konto ist deaktiviert",
+    "description": "Eine Administratorin oder ein Administrator hat Ihr Studentenkonto deaktiviert. Sie können den Studentenbereich deshalb zurzeit nicht nutzen. Bitte wenden Sie sich an das Institut, falls Sie das für einen Fehler halten."
+  },
+  "Progress": {
+    "title": "Lernfortschritt",
+    "description": "Aktuelles Deutschniveau und Fortschritt aller Studierenden. Nur die Administration kann sie ändern.",
+    "list": "Studierende und ihr Fortschritt",
+    "noLevel": "Kein Niveau",
+    "percentOfLevel": "{percent} des Niveaus",
+    "progressOf": "Fortschritt von {name}",
+    "progressInLevel": "Fortschritt in {level}",
+    "neverUpdated": "Noch nicht aktualisiert",
+    "update": "Ändern",
+    "updateFor": "Fortschritt von {name} ändern",
+    "cardTitle": "Deutschniveau & Fortschritt",
+    "currentLevel": "Aktuelles Niveau",
+    "updatedAt": "Zuletzt aktualisiert am {date}",
+    "updatedAtBy": "Zuletzt aktualisiert am {date} von {name}",
+    "notUpdatedYet": "Die Administration hat den Fortschritt noch nicht aktualisiert.",
+    "formTitle": "Niveau & Fortschritt ändern",
+    "save": "Fortschritt speichern",
+    "columns": {
+      "student": "Person",
+      "level": "Niveau",
+      "progress": "Fortschritt",
+      "updated": "Zuletzt aktualisiert",
+      "actions": "Aktionen"
+    },
+    "fields": {
+      "level": "Aktuelles Deutschniveau",
+      "chooseLevel": "Niveau wählen",
+      "progress": "Fortschritt in diesem Niveau (%)",
+      "progressHint": "Eine ganze Zahl von 0 bis 100.",
+      "note": "Hinweis für die Person",
+      "noteHint": "Optional. Die Person sieht diesen Hinweis auf ihrer Fortschrittsseite."
+    }
+  },
+  "Payments": {
+    "title": "Zahlungsverwaltung",
+    "description": "Von Studierenden hochgeladene Bankbelege. Prüfen Sie jeden Beleg und bestätigen oder lehnen Sie die Zahlung ab.",
+    "list": "Zahlungen",
+    "detailTitle": "Zahlung",
+    "backToList": "Alle Zahlungen",
+    "slip": "Bankbeleg",
+    "slipAlt": "Bankbeleg {name}",
+    "pdfNote": "Dieser Beleg ist eine PDF-Datei. Wählen Sie ihn aus, um ihn anzusehen.",
+    "newTab": "(öffnet in einem neuen Tab)",
+    "decision": "Entscheidung",
+    "student": "Person",
+    "history": "Statusverlauf",
+    "studentHistory": "Zahlungsverlauf",
+    "noPaymentsYet": "Noch keine Zahlungen",
+    "notReviewed": "Noch nicht geprüft",
+    "inspect": "Prüfen",
+    "inspectFrom": "Zahlung von {name} vom {date} prüfen",
+    "reviewedAtBy": "{date} von {name}",
+    "formerAdmin": "einer unbekannten Administration",
+    "formerAccount": "einer unbekannten Person",
+    "viewRejected": "Abgelehnte Zahlung ansehen",
+    "viewCorrection": "Korrigierte Zahlung ansehen",
+    "historyEvent": {
+      "pending": "Eingereicht von {name}",
+      "confirmed": "Bestätigt von {name}",
+      "rejected": "Abgelehnt von {name}"
+    },
+    "status": {
+      "pending": "Ausstehend",
+      "confirmed": "Bestätigt",
+      "rejected": "Abgelehnt"
+    },
+    "columns": {
+      "submitted": "Eingereicht",
+      "student": "Person",
+      "amount": "Betrag",
+      "status": "Status",
+      "reviewed": "Geprüft",
+      "actions": "Aktionen"
+    },
+    "fields": {
+      "amount": "Betrag",
+      "submitted": "Eingereicht",
+      "note": "Hinweis der Person",
+      "reviewed": "Geprüft",
+      "rejectionReason": "Grund der Ablehnung",
+      "replaces": "Korrigiert",
+      "replacedBy": "Korrigiert durch"
+    },
+    "filters": {
+      "title": "Zahlungen suchen und filtern",
+      "search": "Suche",
+      "searchPlaceholder": "Name, E-Mail, Nummer",
+      "status": "Status",
+      "allStatuses": "Alle Status",
+      "apply": "Suchen",
+      "reset": "Zurücksetzen"
+    },
+    "empty": {
+      "title": "Noch keine Zahlungen",
+      "description": "Zahlungen erscheinen hier, sobald Studierende einen Bankbeleg hochladen."
+    },
+    "noMatches": {
+      "title": "Keine passenden Zahlungen",
+      "description": "Versuchen Sie einen anderen Suchbegriff oder Status."
+    },
+    "notFound": {
+      "title": "Zahlung nicht gefunden",
+      "description": "Diese Zahlung gibt es nicht.",
+      "action": "Zurück zu den Zahlungen"
+    },
+    "error": {
+      "title": "Die Zahlungen konnten nicht geladen werden",
+      "description": "Bitte prüfen Sie Ihre Verbindung und versuchen Sie es erneut."
+    },
+    "actions": {
+      "confirm": "Zahlung bestätigen",
+      "reject": "Zahlung ablehnen",
+      "confirmInstead": "Doch bestätigen",
+      "rejectInstead": "Doch ablehnen",
+      "cancel": "Abbrechen"
+    },
+    "confirmDialog": {
+      "title": "Diese Zahlung bestätigen?",
+      "description": "Bestätigen Sie nur, wenn der Beleg zu einem beim Institut eingegangenen Betrag passt. Die Person sieht den neuen Status; Ihr Name und die Uhrzeit werden gespeichert."
+    },
+    "rejectDialog": {
+      "title": "Diese Zahlung ablehnen?",
+      "description": "Die Person sieht den Grund und kann einen korrigierten Beleg hochladen. Ihr Name und die Uhrzeit werden gespeichert.",
+      "reason": "Grund der Ablehnung",
+      "reasonHint": "Die Person sieht diesen Text. Höchstens 500 Zeichen."
+    },
+    "mine": {
+      "title": "Meine Zahlungen",
+      "description": "Zahlen Sie per Überweisung oder Einzahlung und laden Sie den Bankbeleg hier hoch. Das Institut prüft jeden Beleg.",
+      "list": "Meine Zahlungen",
+      "upload": "Bankbeleg hochladen",
+      "submittedOn": "Eingereicht am {date}",
+      "confirmedOn": "Bestätigt am {date}",
+      "rejectedOn": "Abgelehnt am {date}",
+      "reason": "Grund: {reason}",
+      "pendingNote": "Das Institut hat diesen Beleg noch nicht geprüft.",
+      "viewSlip": "Beleg ansehen ({name})",
+      "isCorrection": "Korrigierter Beleg",
+      "corrected": "Ein korrigierter Beleg wurde hochgeladen.",
+      "uploadCorrected": "Korrigierten Beleg hochladen",
+      "empty": {
+        "title": "Noch keine Zahlungen",
+        "description": "Laden Sie nach der Überweisung oder Einzahlung ein Foto oder PDF des Bankbelegs hoch."
+      }
+    },
+    "form": {
+      "pageTitle": "Bankbeleg hochladen",
+      "pageDescription": "Zahlungen sind nur per Überweisung oder Einzahlung möglich. Laden Sie den Beleg hoch; das Institut prüft ihn.",
+      "correctionTitle": "Korrigierten Beleg hochladen",
+      "rejectedBecause": "Ihr früherer Beleg wurde abgelehnt: {reason}",
+      "title": "Zahlungsangaben",
+      "slip": "Bankbeleg",
+      "slipHint": "Ein Foto (JPG, PNG oder WebP) oder ein PDF, höchstens 5 MB.",
+      "amount": "Gezahlter Betrag ({currency})",
+      "amountHint": "Wie auf dem Beleg, z. B. 15000 oder 15000.50",
+      "note": "Hinweis",
+      "noteHint": "Optional, z. B. wofür die Zahlung ist oder die Bankreferenz.",
+      "submit": "Zahlung einreichen"
+    },
+    "messages": {
+      "submitted": "Ihr Bankbeleg wurde hochgeladen. Das Institut prüft ihn.",
+      "confirmed": "Die Zahlung wurde bestätigt.",
+      "rejected": "Die Zahlung wurde abgelehnt.",
+      "notAllowed": "Das dürfen Sie nicht. Bitte melden Sie sich erneut an.",
+      "invalidInput": "Bitte prüfen Sie Ihre Eingaben und versuchen Sie es erneut.",
+      "notFound": "Diese Zahlung gibt es nicht mehr.",
+      "notReplaceable": "Nur eine abgelehnte Zahlung kann korrigiert werden, und nur einmal.",
+      "slipMissing": "Der Beleg konnte nicht gespeichert werden. Bitte laden Sie ihn erneut hoch.",
+      "slipType": "Diese Datei ist keine JPG-, PNG-, WebP- oder PDF-Datei.",
+      "uploadFailed": "Der Beleg konnte nicht hochgeladen werden. Bitte versuchen Sie es erneut.",
+      "alreadyReviewed": "Die Zahlung hat diesen Status bereits.",
+      "reasonRequired": "Bitte geben Sie einen Grund für die Ablehnung an.",
+      "network": "Der Server ist nicht erreichbar. Bitte prüfen Sie Ihre Verbindung und versuchen Sie es erneut.",
+      "unexpected": "Etwas ist schiefgelaufen. Bitte versuchen Sie es später erneut."
+    },
+    "errors": {
+      "slipRequired": "Bitte wählen Sie den Bankbeleg aus.",
+      "slipType": "Bitte wählen Sie eine JPG-, PNG-, WebP- oder PDF-Datei.",
+      "slipTooLarge": "Die Datei ist größer als 5 MB.",
+      "amountRequired": "Bitte geben Sie den gezahlten Betrag ein.",
+      "amountInvalid": "Bitte geben Sie einen Betrag über 0 mit höchstens zwei Nachkommastellen ein.",
+      "noteTooLong": "Verwenden Sie höchstens 500 Zeichen.",
+      "reasonRequired": "Bitte geben Sie einen Grund an.",
+      "reasonTooLong": "Verwenden Sie höchstens 500 Zeichen."
+    },
+    "steps": {
+      "title": "So bezahlen Sie",
+      "transfer": {
+        "title": "Per Überweisung oder Einzahlung bezahlen",
+        "text": "Nutzen Sie die Bankverbindung, die Sie vom Institut erhalten haben. Online-Zahlung ist nicht möglich."
+      },
+      "upload": {
+        "title": "Bankbeleg hochladen",
+        "text": "Ein gut lesbares Foto oder PDF des Belegs, mit dem gezahlten Betrag."
+      },
+      "check": {
+        "title": "Das Institut prüft ihn",
+        "text": "Das Ergebnis sehen Sie hier. Wird ein Beleg abgelehnt, können Sie einen korrigierten hochladen."
+      }
+    },
+    "viewSlip": "Beleg ansehen",
+    "viewer": {
+      "title": "Bankbeleg",
+      "close": "Schließen",
+      "fit": "An Fenster anpassen",
+      "actualSize": "Originalgröße",
+      "newTab": "In neuem Tab öffnen",
+      "loading": "Der Beleg wird geladen …",
+      "error": "Der Beleg konnte nicht geladen werden.",
+      "retry": "Erneut versuchen",
+      "pdfFallback": "Wird das PDF hier nicht angezeigt, öffnen Sie es in einem neuen Tab."
+    }
+  },
+  "Portal": {
+    "error": {
+      "title": "Ihre Daten konnten nicht geladen werden",
+      "description": "Bitte prüfen Sie Ihre Verbindung und versuchen Sie es erneut."
+    },
+    "dashboard": {
+      "studentNumber": "Nummer {number}",
+      "stats": {
+        "level": "Mein Niveau",
+        "levelNone": "Noch nicht festgelegt",
+        "progress": "Fortschritt",
+        "progressNote": "Im aktuellen Niveau",
+        "progressNoLevel": "Beginnt, sobald Ihr Niveau feststeht",
+        "pending": "Zahlungen in Prüfung",
+        "pendingNote": "Bankbelege werden geprüft",
+        "profile": "Mein Profil",
+        "profileNote": "Angaben ausgefüllt"
+      },
+      "next": {
+        "title": "Nächste Schritte",
+        "description": "Was Ihre Aufmerksamkeit braucht",
+        "count": "{count} offen",
+        "none": "Erledigt",
+        "emptyTitle": "Alles erledigt",
+        "emptyText": "Zurzeit ist nichts zu tun.",
+        "rejected": "Ihr Bankbeleg über {amount} wurde abgelehnt",
+        "reason": "Grund: {reason}",
+        "correct": "Korrigierten Beleg hochladen",
+        "pending": "Ihr Bankbeleg über {amount} wird geprüft",
+        "sent": "Gesendet {time}",
+        "inReview": "In Prüfung",
+        "showAll": "Alle {count} in Prüfung anzeigen",
+        "profile": "Profil vervollständigen",
+        "profileMissing": "{count, plural, one {# Angabe fehlt} other {# Angaben fehlen}}",
+        "profileAction": "Profil ergänzen",
+        "noLevel": "Das Institut legt Ihr Deutschniveau fest",
+        "noLevelText": "Sobald es feststeht, sehen Sie hier Ihren Fortschritt.",
+        "error": "Ihre Zahlungen konnten nicht geladen werden."
+      },
+      "payments": {
+        "title": "Meine Zahlungen",
+        "description": "Alle meine Bankbelege nach Status",
+        "empty": "Sie haben noch keinen Bankbeleg hochgeladen."
+      },
+      "level": {
+        "title": "Mein Deutschniveau",
+        "description": "Ihr Platz von A1 bis C2",
+        "inLevel": "von {level}",
+        "here": "Ihr Niveau",
+        "note": "Hinweis des Instituts",
+        "updated": "Aktualisiert am {date}",
+        "none": "Das Institut hat Ihr Niveau noch nicht festgelegt."
+      },
+      "quick": {
+        "title": "Schnellzugriff",
+        "description": "Direkt zu dem, was Sie brauchen",
+        "upload": "Per Banküberweisung bezahlen",
+        "payments": "Alle meine Zahlungen ansehen",
+        "progress": "Niveau und Fortschritt ansehen",
+        "profile": "Meine Angaben ansehen und ändern"
+      }
+    },
+    "profile": {
+      "edit": "Profil bearbeiten",
+      "editTitle": "Mein Profil bearbeiten",
+      "editDescription": "Hier können Sie Ihre persönlichen Angaben ändern.",
+      "personal": "Persönliche Angaben",
+      "account": "Konto",
+      "missing": "Es fehlen noch: {fields}.",
+      "adminFields": "Nummer, Status, Niveau und Fortschritt verwaltet das Institut.",
+      "emailFixed": "Ihre Anmeldung. Wenden Sie sich zum Ändern bitte an das Institut.",
+      "save": "Änderungen speichern"
+    },
+    "progress": {
+      "title": "Mein Deutschniveau & Fortschritt",
+      "description": "Ihr aktuelles Niveau und Ihr Fortschritt darin, wie vom Institut erfasst.",
+      "levelsTitle": "Die Deutschniveaus",
+      "yourLevel": "Ihr Niveau",
+      "readOnly": "Nur das Institut kann Niveau und Fortschritt ändern. Bitte wenden Sie sich an das Institut, falls etwas nicht stimmt."
+    },
+    "messages": {
+      "notAllowed": "Das dürfen Sie nicht.",
+      "invalidInput": "Bitte prüfen Sie die Eingaben.",
+      "unexpected": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
+      "network": "Der Server ist nicht erreichbar. Bitte versuchen Sie es erneut.",
+      "profileSaved": "Profil gespeichert.",
+      "dateInFuture": "Das Geburtsdatum darf nicht in der Zukunft liegen."
+    }
+  },
+  "Levels": {
+    "A1": "Anfänger",
+    "A2": "Grundstufe",
+    "B1": "Mittelstufe",
+    "B2": "Gute Mittelstufe",
+    "C1": "Fortgeschritten",
+    "C2": "Fachkundige Sprachkenntnisse"
+  },
+  "Pages": {
+    "levels": {
+      "description": "Die Deutschniveaus A1 bis C2 bei Nova Global: was Sie lernen und welches Niveau zu Ihnen passt.",
+      "hero": {
+        "eyebrow": "Deutschniveaus",
+        "title": "Von den ersten Worten bis zu fließendem Deutsch",
+        "description": "Unsere Niveaus folgen dem Gemeinsamen Europäischen Referenzrahmen für Sprachen (GER), von A1 bis C2. Finden Sie das Niveau, das heute zu Ihnen passt.",
+        "imageAlt": "Schloss Neuschwanstein in Bayern",
+        "register": "Jetzt registrieren",
+        "help": "So funktionieren die Niveaus"
+      },
+      "overview": {
+        "heading": "Sechs Niveaus, ein Weg",
+        "intro": "Jedes Niveau baut auf dem vorherigen auf. Wählen Sie ein Niveau, um zu lesen, was es umfasst.",
+        "basic": "Elementare Sprachverwendung",
+        "independent": "Selbstständige Sprachverwendung",
+        "proficient": "Kompetente Sprachverwendung"
+      },
+      "objectives": "Lernziele",
+      "skills": "Fertigkeiten, die Sie entwickeln",
+      "suitable": "Geeignet für",
+      "skillNames": {
+        "listening": "Hören",
+        "speaking": "Sprechen",
+        "reading": "Lesen",
+        "writing": "Schreiben"
+      },
+      "unavailable": "Die Niveaus konnten nicht geladen werden. Bitte laden Sie die Seite neu.",
+      "content": {
+        "A1": {
+          "summary": "Sie verstehen und verwenden vertraute, alltägliche Ausdrücke und ganz einfache Sätze.",
+          "objectives": {
+            "1": "Sich selbst und andere vorstellen",
+            "2": "Einfache Fragen zur Person stellen und beantworten",
+            "3": "Sehr einfache Alltagssituationen bewältigen, etwa beim Einkaufen"
+          },
+          "skills": {
+            "listening": "Langsames, deutliches Sprechen über vertraute Themen verstehen",
+            "speaking": "Einfache Sätze über sich selbst und den Wohnort bilden",
+            "reading": "Vertraute Namen, Wörter und ganz einfache Sätze lesen",
+            "writing": "Formulare mit Angaben zur Person ausfüllen und kurze Notizen schreiben"
+          },
+          "suitable": "Absolute Anfänger mit wenig oder keinen Deutschkenntnissen."
+        },
+        "A2": {
+          "summary": "Sie verständigen sich in einfachen, routinemäßigen Situationen über vertraute Dinge.",
+          "objectives": {
+            "1": "Über Herkunft, Ausbildung und Umgebung sprechen",
+            "2": "Informationen in Routinesituationen austauschen",
+            "3": "Unmittelbare Bedürfnisse mit einfachen Worten beschreiben"
+          },
+          "skills": {
+            "listening": "Das Wesentliche kurzer, klarer Mitteilungen und Durchsagen erfassen",
+            "speaking": "An kurzen Gesprächen über Alltagsthemen teilnehmen",
+            "reading": "Informationen in einfachen Texten wie Anzeigen, Speisekarten und Fahrplänen finden",
+            "writing": "Kurze, einfache Mitteilungen und persönliche Briefe schreiben"
+          },
+          "suitable": "Lernende mit Grundkenntnissen, die den Alltag meistern möchten."
+        },
+        "B1": {
+          "summary": "Sie bewältigen die meisten Situationen auf Reisen und sprechen über vertraute Themen.",
+          "objectives": {
+            "1": "Die Hauptpunkte klarer Standardsprache zu Arbeit, Schule und Freizeit verstehen",
+            "2": "Erfahrungen, Ereignisse, Hoffnungen und Pläne beschreiben",
+            "3": "Meinungen kurz begründen und erklären"
+          },
+          "skills": {
+            "listening": "Den Hauptpunkten von Radio- oder Fernsehsendungen zu vertrauten Themen folgen",
+            "speaking": "Ohne Vorbereitung an Gesprächen über vertraute Themen teilnehmen",
+            "reading": "Texte in Alltags- oder Berufssprache verstehen",
+            "writing": "Einfache zusammenhängende Texte zu Themen schreiben, die Sie interessieren"
+          },
+          "suitable": "Lernende, die sich auf Studium, Arbeit oder Alltag in einem deutschsprachigen Land vorbereiten."
+        },
+        "B2": {
+          "summary": "Sie verständigen sich fließend und spontan und verstehen komplexe Texte.",
+          "objectives": {
+            "1": "Die Hauptinhalte komplexer Texte verstehen, auch Fachdiskussionen im eigenen Gebiet",
+            "2": "Sich mit Muttersprachlern ohne größere Anstrengung unterhalten",
+            "3": "Klare, detaillierte Texte zu vielen Themen verfassen"
+          },
+          "skills": {
+            "listening": "Längere Redebeiträge, Vorträge und die meisten Fernsehnachrichten verstehen",
+            "speaking": "Klar und detailliert beschreiben und einen Standpunkt erläutern",
+            "reading": "Artikel und Berichte über aktuelle Fragen lesen",
+            "writing": "Aufsätze oder Berichte schreiben, die Argumente abwägen"
+          },
+          "suitable": "Lernende, die ein Studium oder eine berufliche Tätigkeit auf Deutsch anstreben."
+        },
+        "C1": {
+          "summary": "Sie verwenden Deutsch flexibel und wirksam im gesellschaftlichen, akademischen und beruflichen Leben.",
+          "objectives": {
+            "1": "Anspruchsvolle, längere Texte verstehen und implizite Bedeutungen erfassen",
+            "2": "Sich spontan und fließend ausdrücken, ohne nach Worten suchen zu müssen",
+            "3": "Klare, gut strukturierte, ausführliche Texte zu komplexen Themen verfassen"
+          },
+          "skills": {
+            "listening": "Längeren Redebeiträgen folgen, auch wenn sie nicht klar strukturiert sind",
+            "speaking": "Gedanken und Meinungen in Beruf und Studium präzise formulieren",
+            "reading": "Lange, komplexe Sach- und literarische Texte verstehen",
+            "writing": "Gut strukturierte Texte zu komplexen Themen in angemessenem Stil schreiben"
+          },
+          "suitable": "Lernende, die fortgeschrittenes Deutsch für Studium oder anspruchsvolle Arbeit brauchen."
+        },
+        "C2": {
+          "summary": "Sie verstehen praktisch alles, was Sie hören oder lesen, und drücken sich sehr genau aus.",
+          "objectives": {
+            "1": "Informationen aus verschiedenen mündlichen und schriftlichen Quellen zusammenfassen",
+            "2": "Argumente und Berichte zusammenhängend darstellen",
+            "3": "Feinere Bedeutungsnuancen auch in komplexen Situationen ausdrücken"
+          },
+          "skills": {
+            "listening": "Gesprochene Sprache jeder Art verstehen, auch in schnellem Tempo",
+            "speaking": "Mühelos an jedem Gespräch und jeder Diskussion teilnehmen",
+            "reading": "Praktisch jede Art geschriebener Texte lesen, auch abstrakte",
+            "writing": "Komplexe Briefe, Berichte oder Artikel mit wirksamem Aufbau schreiben"
+          },
+          "suitable": "Lernende, die Deutsch auf einem Niveau nahe der Muttersprache verwenden möchten."
+        }
+      },
+      "process": {
+        "heading": "So funktionieren die Niveaus bei Nova Global",
+        "intro": "Ihr Niveau und Ihren Fortschritt sehen Sie jederzeit in Ihrem Studierendenportal.",
+        "choose": {
+          "title": "Niveau bei der Registrierung wählen",
+          "text": "Wählen Sie das Niveau, das heute zu Ihnen passt. Wenn Sie unsicher sind, kontaktieren Sie uns vor der Registrierung."
+        },
+        "confirm": {
+          "title": "Das Institut bestätigt es",
+          "text": "Das Institut kann Ihr Niveau später anpassen, zum Beispiel nachdem es Ihre Deutschkenntnisse kennengelernt hat."
+        },
+        "follow": {
+          "title": "Fortschritt verfolgen",
+          "text": "Ihr Studierendenportal zeigt Ihr aktuelles Niveau, Ihren Fortschritt darin in Prozent und Hinweise des Instituts."
+        }
+      }
+    },
+    "about": {
+      "description": "Nova Global: Deutsch lernen von A1 bis C2, online und vor Ort.",
+      "hero": {
+        "eyebrow": "Über uns",
+        "title": "Ihr Weg nach Deutschland",
+        "description": "Nova Global hilft Lernenden, ihre Ziele auf Deutsch zu erreichen – von den ersten Worten auf A1 bis C2, online und vor Ort.",
+        "imageAlt": "Haupteingang der Humboldt-Universität in Berlin",
+        "levels": "Niveaus entdecken",
+        "contact": "Kontakt aufnehmen"
+      },
+      "intro": {
+        "heading": "Über Nova Global",
+        "text1": "Nova Global ist ein Institut für die deutsche Sprache. Unser Name ist unser Versprechen: Your Pathway to Germany – Ihr Weg nach Deutschland.",
+        "text2": "Wir unterrichten Deutsch online und vor Ort und begleiten unsere Lernenden von den ersten Worten bis zu dem Niveau, das sie für Studium, Beruf oder Leben in einem deutschsprachigen Land brauchen. Ihr Niveau und ihren Fortschritt sehen sie in unserem Studierendenportal.",
+        "facts": {
+          "courses": "Zahlung per Banküberweisung",
+          "formats": "Online und vor Ort",
+          "levels": "Niveaus von A1 bis C2",
+          "portal": "Persönliches Studierendenportal"
+        }
+      },
+      "vision": {
+        "title": "Unsere Vision",
+        "text": "Ein verlässlicher Weg für alle zu sein, die in einem deutschsprachigen Land studieren, arbeiten und leben möchten."
+      },
+      "mission": {
+        "title": "Unsere Mission",
+        "text": "Deutsch klar und praxisnah zu unterrichten, alle Lernenden persönlich zu begleiten und Fortschritte bei jedem Schritt sichtbar zu machen."
+      },
+      "why": {
+        "heading": "Warum Nova Global?",
+        "portal": {
+          "title": "Klarer Fortschritt",
+          "description": "Sehen Sie Niveau, Fortschritt und Zahlungen in Ihrem Studierendenportal."
+        }
+      },
+      "approach": {
+        "heading": "Unser Lernansatz",
+        "intro": "Vier Grundsätze prägen unseren Unterricht.",
+        "structured": {
+          "title": "Nach Niveaus aufgebaut",
+          "text": "Das Lernen folgt den GER-Niveaus, so wissen Sie immer, was als Nächstes kommt."
+        },
+        "practical": {
+          "title": "Von Anfang an praxisnah",
+          "text": "Sie üben Hören, Sprechen, Lesen und Schreiben für echte Situationen."
+        },
+        "guided": {
+          "title": "Persönliche Begleitung",
+          "text": "Das Institut legt Ihr Niveau und Ihren Fortschritt fest und hinterlässt Ihnen Hinweise im Studierendenportal."
+        },
+        "flexible": {
+          "title": "Online oder vor Ort",
+          "text": "Lernen Sie in der Form, die zu Ihrem Alltag passt."
+        }
+      }
+    },
+    "contact": {
+      "description": "Kontaktieren Sie Nova Global bei Fragen zu Deutschniveaus, Registrierung oder Zahlungen.",
+      "hero": {
+        "eyebrow": "Kontakt",
+        "title": "Wir helfen Ihnen gern",
+        "description": "Fragen zu Niveaus, Registrierung oder Zahlungen? Schreiben Sie uns oder finden Sie schnelle Antworten in den häufigen Fragen und der Hilfe.",
+        "imageAlt": "Skyline von Berlin mit dem Fernsehturm"
+      },
+      "details": {
+        "heading": "Kontaktdaten",
+        "email": "E-Mail",
+        "phone": "Telefon",
+        "address": "Adresse",
+        "hours": "Öffnungszeiten",
+        "none": "Unsere Kontaktdaten werden hier in Kürze veröffentlicht.",
+        "quick": "Schnelle Antworten",
+        "faqText": "Antworten auf häufige Fragen zu Niveaus, Registrierung und Zahlungen.",
+        "helpText": "Schritt-für-Schritt-Anleitungen für Ihr Konto."
+      },
+      "form": {
+        "heading": "Schreiben Sie uns",
+        "unavailable": "Online-Nachrichten sind noch nicht verfügbar. Das Formular prüft Ihre Angaben, kann sie aber weder senden noch speichern.",
+        "name": "Vollständiger Name",
+        "email": "E-Mail-Adresse",
+        "phone": "Telefonnummer",
+        "phoneHint": "Optional. Mit Ländervorwahl, z. B. +94 77 123 4567",
+        "subject": "Betreff",
+        "message": "Nachricht",
+        "submit": "Nachricht senden",
+        "notSent": "Ihre Nachricht ist vollständig, wurde aber nicht gesendet: Online-Nachrichten sind noch nicht verfügbar. Es wurde nichts gespeichert.",
+        "invalid": "Bitte korrigieren Sie die markierten Felder.",
+        "errors": {
+          "nameRequired": "Bitte geben Sie Ihren Namen ein.",
+          "emailRequired": "Bitte geben Sie Ihre E-Mail-Adresse ein.",
+          "emailInvalid": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+          "phoneInvalid": "Bitte geben Sie die Nummer mit Ländervorwahl ein, z. B. +94 77 123 4567.",
+          "subjectRequired": "Bitte geben Sie einen Betreff ein.",
+          "messageRequired": "Bitte geben Sie Ihre Nachricht ein.",
+          "messageTooShort": "Bitte schreiben Sie mindestens 10 Zeichen.",
+          "tooLong": "Dieser Text ist zu lang."
+        }
+      }
+    },
+    "faq": {
+      "description": "Antworten auf häufige Fragen zu Deutschniveaus, Registrierung, Anmeldung und Zahlungen bei Nova Global.",
+      "hero": {
+        "eyebrow": "Häufige Fragen",
+        "title": "Häufig gestellte Fragen",
+        "description": "Antworten zu Deutschniveaus, Ihrem Konto und Zahlungen. Ihre Frage ist nicht dabei? Wir helfen Ihnen gern.",
+        "imageAlt": "Die Elbphilharmonie in Hamburg"
+      },
+      "topics": "Themen",
+      "groups": {
+        "levels": {
+          "title": "Deutschniveaus",
+          "items": {
+            "which": {
+              "q": "Welche Deutschniveaus kann ich lernen?",
+              "a": "Unsere Niveaus folgen dem Gemeinsamen Europäischen Referenzrahmen für Sprachen, von A1 (Anfänger) bis C2. Die Seite „Niveaus“ beschreibt, was jedes umfasst."
+            },
+            "choose": {
+              "q": "Welches Niveau wähle ich bei der Registrierung?",
+              "a": "Wählen Sie das Niveau, das Ihrem heutigen Deutsch entspricht. Wenn Sie unsicher sind, kontaktieren Sie uns vorher. Das Institut kann Ihr Niveau später anpassen."
+            },
+            "change": {
+              "q": "Kann ich mein Niveau selbst ändern?",
+              "a": "Nein. Nur das Institut legt Ihr Niveau und Ihren Fortschritt fest. Wenn Ihr Niveau nicht stimmt, kontaktieren Sie uns bitte."
+            }
+          }
+        },
+        "account": {
+          "title": "Registrierung und Anmeldung",
+          "items": {
+            "register": {
+              "q": "Wie erstelle ich ein Konto?",
+              "a": "Wählen Sie „Registrieren“ und geben Sie Ihren Namen, Ihre E-Mail-Adresse, Ihre Telefonnummer mit Ländervorwahl, Ihr Deutschniveau und ein Passwort mit mindestens 8 Zeichen aus Buchstaben und Zahlen ein. Öffnen Sie dann den Link in der E-Mail, die wir Ihnen senden, um Ihre Adresse zu bestätigen."
+            },
+            "verify": {
+              "q": "Ich habe keine Bestätigungs-E-Mail erhalten. Was kann ich tun?",
+              "a": "Sehen Sie zuerst in Ihrem Spam-Ordner nach. Finden Sie sie dort nicht, melden Sie sich an: Ist Ihre Adresse noch nicht bestätigt, können Sie auf der Anmeldeseite eine neue E-Mail anfordern."
+            },
+            "forgot": {
+              "q": "Ich habe mein Passwort vergessen.",
+              "a": "Wählen Sie auf der Anmeldeseite „Passwort vergessen?“ und geben Sie Ihre E-Mail-Adresse ein. Öffnen Sie den Link aus der E-Mail im selben Browser und wählen Sie ein neues Passwort."
+            },
+            "deactivated": {
+              "q": "Warum steht da, dass mein Konto deaktiviert ist?",
+              "a": "Das Institut hat Ihr Konto deaktiviert, deshalb ist das Studierendenportal nicht verfügbar. Bitte kontaktieren Sie uns, wenn Sie das für einen Fehler halten."
+            }
+          }
+        },
+        "learning": {
+          "title": "Lernen und Fortschritt",
+          "items": {
+            "format": {
+              "q": "Kann ich online oder vor Ort lernen?",
+              "a": "Beides: Nova Global unterrichtet Deutsch online und vor Ort."
+            },
+            "progress": {
+              "q": "Wo sehe ich meinen Fortschritt?",
+              "a": "Melden Sie sich an und öffnen Sie „Mein Niveau & Fortschritt“. Dort sehen Sie Ihr aktuelles Niveau, Ihren Fortschritt darin in Prozent und Hinweise des Instituts."
+            }
+          }
+        },
+        "payments": {
+          "title": "Zahlungen",
+          "items": {
+            "how": {
+              "q": "Wie bezahle ich?",
+              "a": "Per Banküberweisung oder Einzahlung mit den Bankdaten, die Ihnen das Institut gibt. Eine Online-Zahlung ist nicht möglich. Laden Sie danach den Bankbeleg in Ihrem Studierendenportal hoch."
+            },
+            "upload": {
+              "q": "Wie lade ich einen Bankbeleg hoch?",
+              "a": "Öffnen Sie „Meine Zahlungen“ und wählen Sie „Bankbeleg hochladen“. Geben Sie den Betrag in LKR ein, auf Wunsch eine Notiz, und wählen Sie den Beleg: eine JPG-, PNG-, WebP- oder PDF-Datei bis 5 MB."
+            },
+            "confirm": {
+              "q": "Wann wird meine Zahlung bestätigt?",
+              "a": "Das Institut prüft jeden Beleg. Bis dahin ist der Status „Ausstehend“, danach zeigt „Meine Zahlungen“ „Bestätigt“ oder „Abgelehnt“."
+            },
+            "rejected": {
+              "q": "Mein Beleg wurde abgelehnt. Was nun?",
+              "a": "„Meine Zahlungen“ zeigt den Grund. Dort können Sie für die abgelehnte Zahlung einen korrigierten Beleg hochladen."
+            }
+          }
+        },
+        "portal": {
+          "title": "Studierendenportal",
+          "items": {
+            "dashboard": {
+              "q": "Was kann ich im Studierendenportal tun?",
+              "a": "Das Dashboard zeigt einen Überblick über Ihr Profil, Ihr Deutschniveau und Ihren Fortschritt sowie Ihre Zahlungen. Von dort bearbeiten Sie Ihr Profil und laden Bankbelege hoch."
+            },
+            "profile": {
+              "q": "Welche Angaben kann ich selbst ändern?",
+              "a": "Unter „Mein Profil“ ändern Sie Name, Telefonnummer, Geburtsdatum, Geschlecht, Adresse und Notfallkontakt. E-Mail-Adresse, Studierendennummer und Niveau verwaltet das Institut."
+            }
+          }
+        },
+        "contact": {
+          "title": "Kontakt",
+          "items": {
+            "reach": {
+              "q": "Wie erreiche ich das Institut?",
+              "a": "Auf der Kontaktseite steht, wie Sie uns erreichen. In der Hilfe finden Sie außerdem Schritt-für-Schritt-Anleitungen für Ihr Konto."
+            }
+          }
+        }
+      },
+      "more": {
+        "title": "Keine Antwort gefunden?",
+        "text": "In der Hilfe finden Sie Schritt-für-Schritt-Anleitungen, oder Sie kontaktieren uns direkt.",
+        "help": "Zur Hilfe",
+        "contact": "Kontakt aufnehmen"
+      }
+    },
+    "help": {
+      "description": "Schritt-für-Schritt-Anleitungen für Ihr Konto bei Nova Global: Registrierung, Anmeldung, Profil, Zahlungen und Fortschritt.",
+      "hero": {
+        "eyebrow": "Hilfe",
+        "title": "Wie können wir helfen?",
+        "description": "Einfache Anleitungen für Ihr Konto, von der Registrierung bis zur Zahlung.",
+        "imageAlt": "Das Brandenburger Tor in Berlin"
+      },
+      "topicsHeading": "Thema wählen",
+      "stepsLabel": "Schritte",
+      "topics": {
+        "account": {
+          "title": "Konto erstellen",
+          "summary": "Registrieren Sie sich in wenigen Minuten auf der Website.",
+          "steps": {
+            "1": "Wählen Sie oben auf der Seite „Registrieren“.",
+            "2": "Geben Sie Ihren Namen, Ihre E-Mail-Adresse, Ihre Telefonnummer mit Ländervorwahl und Ihr Deutschniveau ein.",
+            "3": "Wählen Sie ein Passwort mit mindestens 8 Zeichen aus Buchstaben und Zahlen und stimmen Sie den Bedingungen zu.",
+            "4": "Öffnen Sie den Link in der E-Mail, die wir Ihnen senden, um Ihre Adresse zu bestätigen. Danach können Sie sich anmelden."
+          },
+          "action": "Registrieren"
+        },
+        "login": {
+          "title": "Anmelden",
+          "summary": "Öffnen Sie Ihr Studierendenportal.",
+          "steps": {
+            "1": "Wählen Sie oben auf der Seite „Anmelden“.",
+            "2": "Geben Sie Ihre E-Mail-Adresse und Ihr Passwort ein.",
+            "3": "Passwort vergessen? Wählen Sie „Passwort vergessen?“ und öffnen Sie den Link aus der E-Mail im selben Browser."
+          },
+          "action": "Anmelden"
+        },
+        "profile": {
+          "title": "Profil aktualisieren",
+          "summary": "Halten Sie Ihre persönlichen Angaben aktuell.",
+          "steps": {
+            "1": "Melden Sie sich an und öffnen Sie „Mein Profil“.",
+            "2": "Wählen Sie „Profil bearbeiten“.",
+            "3": "Ändern Sie Name, Telefonnummer, Geburtsdatum, Geschlecht, Adresse oder Notfallkontakt und speichern Sie.",
+            "4": "E-Mail-Adresse, Studierendennummer und Niveau kann nur das Institut ändern."
+          },
+          "action": "Mein Profil öffnen"
+        },
+        "upload": {
+          "title": "Bankbeleg hochladen",
+          "summary": "Weisen Sie Ihre Überweisung oder Einzahlung nach.",
+          "steps": {
+            "1": "Bezahlen Sie per Banküberweisung oder Einzahlung mit den Bankdaten, die Ihnen das Institut gegeben hat.",
+            "2": "Melden Sie sich an, öffnen Sie „Meine Zahlungen“ und wählen Sie „Bankbeleg hochladen“.",
+            "3": "Geben Sie den Betrag in LKR und auf Wunsch eine Notiz ein.",
+            "4": "Wählen Sie ein gut lesbares Foto oder PDF des Belegs (JPG, PNG, WebP oder PDF, bis 5 MB) und laden Sie es hoch."
+          },
+          "action": "Beleg hochladen"
+        },
+        "status": {
+          "title": "Zahlungsstatus prüfen",
+          "summary": "Sehen Sie, ob das Institut Ihre Zahlung bestätigt hat.",
+          "steps": {
+            "1": "Melden Sie sich an und öffnen Sie „Meine Zahlungen“.",
+            "2": "„Ausstehend“ bedeutet, dass das Institut den Beleg noch nicht geprüft hat. „Bestätigt“ bedeutet, dass er angenommen wurde.",
+            "3": "Bei abgelehnten Zahlungen steht der Grund dabei. Sie können dafür einen korrigierten Beleg hochladen."
+          },
+          "action": "Meine Zahlungen ansehen"
+        },
+        "progress": {
+          "title": "Niveau und Fortschritt verstehen",
+          "summary": "Sehen Sie, wo Sie beim Deutschlernen stehen.",
+          "steps": {
+            "1": "Melden Sie sich an und öffnen Sie „Mein Niveau & Fortschritt“.",
+            "2": "Sie sehen Ihr aktuelles Niveau und Ihren Fortschritt darin in Prozent.",
+            "3": "Dort stehen auch Hinweise des Instituts. Niveau und Fortschritt kann nur das Institut ändern."
+          },
+          "action": "Meinen Fortschritt ansehen"
+        },
+        "support": {
+          "title": "Support kontaktieren",
+          "summary": "Holen Sie sich Hilfe vom Institut.",
+          "steps": {
+            "1": "Suchen Sie Ihre Frage zuerst in den häufigen Fragen.",
+            "2": "Brauchen Sie weitere Hilfe, öffnen Sie die Kontaktseite."
+          },
+          "action": "Zur Kontaktseite"
+        }
+      }
+    }
+  }
+}
