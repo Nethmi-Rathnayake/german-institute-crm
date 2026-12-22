@@ -55,7 +55,7 @@ export function AuthPage({
                 fill
                 preload
                 sizes="(min-width: 1024px) 50vw, 100vw"
-                className="motion-safe:animate-settle object-cover"
+                className="object-cover"
               />
             </div>
             {/* Starts a little above the photo, to cover its upper edge. */}
@@ -67,14 +67,14 @@ export function AuthPage({
             <LocaleSwitcher inverted />
           </div>
           <div className="max-w-2xl">
-            <h2 className="motion-safe:animate-rise text-2xl font-bold tracking-tight text-balance sm:text-3xl lg:text-4xl lg:leading-tight">
+            <h2 className="text-2xl font-bold tracking-tight text-balance sm:text-3xl lg:text-4xl lg:leading-tight">
               {panelTitle}
             </h2>
-            <p className="motion-safe:animate-rise mt-2 text-white/90 [--enter-delay:100ms] lg:mt-4 lg:text-lg">
+            <p className="mt-2 text-white/90 lg:mt-4 lg:text-lg">
               {panelDescription}
             </p>
             {features.length > 0 && (
-              <ul className="motion-safe:animate-rise mt-6 hidden gap-3 [--enter-delay:200ms] md:grid md:grid-cols-2 lg:mt-8 lg:grid-cols-1 xl:grid-cols-2">
+              <ul className="mt-6 hidden gap-3 md:grid md:grid-cols-2 lg:mt-8 lg:grid-cols-1 xl:grid-cols-2">
                 {features.map(({ icon: FeatureIcon, label }) => (
                   <li
                     key={label}
@@ -94,7 +94,7 @@ export function AuthPage({
       <main className="relative -mt-10 flex min-w-0 flex-1 flex-col items-center px-4 pb-10 sm:px-6 lg:mt-0 lg:justify-center lg:py-10">
         <div
           className={cn(
-            "motion-safe:animate-rise w-full rounded-md border border-t-4 border-border border-t-primary bg-surface p-5 shadow-lg sm:p-8",
+            "w-full rounded-md border border-t-4 border-border border-t-primary bg-surface p-5 shadow-lg sm:p-8",
             wide ? "max-w-xl" : "max-w-md",
           )}
         >

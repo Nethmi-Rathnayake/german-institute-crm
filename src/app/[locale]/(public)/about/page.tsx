@@ -106,6 +106,9 @@ export default function AboutPage() {
                 <h2 className="mt-5 text-xl font-bold tracking-tight sm:text-2xl">
                   {t(`${key}.title`)}
                 </h2>
+                <p className="mt-1 text-sm font-semibold text-primary">
+                  {t(`${key}.subtitle`)}
+                </p>
                 <p className="mt-3 text-muted sm:text-lg">{t(`${key}.text`)}</p>
               </div>
             </Reveal>

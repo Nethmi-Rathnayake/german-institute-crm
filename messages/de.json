@@ -66,6 +66,9 @@
     "searchEmpty": "Keine passenden Seiten",
     "support": "Support",
     "followUs": "Folgen Sie uns",
+    "contactUs": "Kontakt",
+    "callUs": "Telefon",
+    "emailUs": "E-Mail",
     "comingSoon": "{name} (demnächst)",
     "legal": "Rechtliches",
     "ctaTitle": "Bereit, Deutsch zu lernen?",
@@ -1020,11 +1023,13 @@
       },
       "vision": {
         "title": "Unsere Vision",
-        "text": "Ein verlässlicher Weg für alle zu sein, die in einem deutschsprachigen Land studieren, arbeiten und leben möchten."
+        "subtitle": "Wohin wir uns entwickeln",
+        "text": "Ein vertrauenswürdiger internationaler Partner zu werden, der globale Talente, europäische Arbeitgeber und Bildungseinrichtungen miteinander verbindet."
       },
       "mission": {
         "title": "Unsere Mission",
-        "text": "Deutsch klar und praxisnah zu unterrichten, alle Lernenden persönlich zu begleiten und Fortschritte bei jedem Schritt sichtbar zu machen."
+        "subtitle": "Was wir tun",
+        "text": "Internationale Chancen zu schaffen – durch Bildung, professionelle Personalvermittlung, berufliche Ausbildung und verantwortungsvolle Unterstützung bei der Migration."
       },
       "why": {
         "heading": "Warum Nova Global?",
@@ -1075,26 +1080,9 @@
       },
       "form": {
         "heading": "Schreiben Sie uns",
-        "unavailable": "Online-Nachrichten sind noch nicht verfügbar. Das Formular prüft Ihre Angaben, kann sie aber weder senden noch speichern.",
-        "name": "Vollständiger Name",
-        "email": "E-Mail-Adresse",
-        "phone": "Telefonnummer",
-        "phoneHint": "Optional. Mit Ländervorwahl, z. B. +94 77 123 4567",
-        "subject": "Betreff",
-        "message": "Nachricht",
-        "submit": "Nachricht senden",
-        "notSent": "Ihre Nachricht ist vollständig, wurde aber nicht gesendet: Online-Nachrichten sind noch nicht verfügbar. Es wurde nichts gespeichert.",
-        "invalid": "Bitte korrigieren Sie die markierten Felder.",
-        "errors": {
-          "nameRequired": "Bitte geben Sie Ihren Namen ein.",
-          "emailRequired": "Bitte geben Sie Ihre E-Mail-Adresse ein.",
-          "emailInvalid": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
-          "phoneInvalid": "Bitte geben Sie die Nummer mit Ländervorwahl ein, z. B. +94 77 123 4567.",
-          "subjectRequired": "Bitte geben Sie einen Betreff ein.",
-          "messageRequired": "Bitte geben Sie Ihre Nachricht ein.",
-          "messageTooShort": "Bitte schreiben Sie mindestens 10 Zeichen.",
-          "tooLong": "Dieser Text ist zu lang."
-        }
+        "text": "Am schnellsten erreichen Sie uns über WhatsApp oder per E-Mail.",
+        "whatsapp": "Per WhatsApp chatten",
+        "email": "E-Mail senden"
       }
     },
     "faq": {

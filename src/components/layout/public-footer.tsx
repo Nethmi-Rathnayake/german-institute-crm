@@ -1,9 +1,10 @@
-import { ArrowRight, ChevronRight } from "lucide-react";
+import { ArrowRight, ChevronRight, Mail, Phone } from "lucide-react";
 import { useTranslations } from "next-intl";
 import Image from "next/image";
 import berlinSkyline from "@/assets/home/berlin-skyline.jpg";
 import { ButtonLink } from "@/components/ui/button";
 import { Reveal } from "@/components/ui/reveal";
+import { contactDetails } from "@/config/contact";
 import {
   footerLegalLinks,
   footerQuickLinks,
@@ -105,6 +106,37 @@ export function PublicFooter() {
           <p className="mt-6 max-w-xs leading-relaxed text-white/80">
             {tBrand("description")}
           </p>
+          {(contactDetails.phone || contactDetails.email) && (
+            <>
+              <h2 className="mt-8 mb-2 text-sm font-semibold">{tLayout("contactUs")}</h2>
+              <ul className="space-y-1 text-white/80">
+                {contactDetails.phone && (
+                  <li>
+                    <a
+                      href={`tel:${contactDetails.phone.replace(/\s/g, "")}`}
+                      aria-label={`${tLayout("callUs")}: ${contactDetails.phone}`}
+                      className="inline-flex items-center gap-2 py-1 hover:text-white hover:underline focus-visible:outline-white"
+                    >
+                      <Phone aria-hidden className="size-4 text-white/50" />
+                      {contactDetails.phone}
+                    </a>
+                  </li>
+                )}
+                {contactDetails.email && (
+                  <li>
+                    <a
+                      href={`mailto:${contactDetails.email}`}
+                      aria-label={`${tLayout("emailUs")}: ${contactDetails.email}`}
+                      className="inline-flex items-center gap-2 py-1 break-all hover:text-white hover:underline focus-visible:outline-white"
+                    >
+                      <Mail aria-hidden className="size-4 text-white/50" />
+                      {contactDetails.email}
+                    </a>
+                  </li>
+                )}
+              </ul>
+            </>
+          )}
           <h2 className="mt-8 mb-3 text-sm font-semibold">{tLayout("followUs")}</h2>
           <SocialLinks />
         </div>

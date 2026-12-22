@@ -1,11 +1,11 @@
-import { ArrowRight, CircleHelp, Clock, LifeBuoy, Mail, MapPin, Phone } from "lucide-react";
+import { ArrowRight, CircleHelp, Clock, LifeBuoy, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { useTranslations } from "next-intl";
 import type { ReactNode } from "react";
 import berlinSkyline from "@/assets/home/berlin-skyline.jpg";
 import { SectionHeading } from "@/components/home/section-heading";
-import { ContactForm } from "@/components/public/contact-form";
 import { getPublicMetadata } from "@/components/public/metadata";
 import { PageHero } from "@/components/public/page-hero";
+import { buttonClasses } from "@/components/ui/button";
 import { Reveal } from "@/components/ui/reveal";
 import { contactDetails } from "@/config/contact";
 import { Link } from "@/i18n/navigation";
@@ -29,8 +29,8 @@ export default function ContactPage() {
 
       <div className="mx-auto grid max-w-7xl gap-6 px-4 py-12 sm:px-6 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-8 lg:py-16">
         <div className="flex flex-col gap-6">
-          <Reveal>
-            <section className="relative overflow-hidden rounded-md bg-navy p-6 text-white sm:p-8">
+          <Reveal className="h-full">
+            <section className="relative h-full overflow-hidden rounded-md bg-navy p-6 text-white sm:p-8">
               <span
                 aria-hidden
                 className="absolute inset-y-0 -right-10 w-1/2 bg-primary/40 [clip-path:polygon(50%_0,80%_0,50%_100%,20%_100%)]"
@@ -39,10 +39,42 @@ export default function ContactPage() {
               <ContactDetails />
             </section>
           </Reveal>
+        </div>
+
+        <Reveal delay={80} className="h-full">
+          <section className="h-full rounded-md border border-border bg-surface p-5 shadow-sm sm:p-8">
+            <SectionHeading className="mb-6">{t("form.heading")}</SectionHeading>
+            <p className="mb-6 text-muted">{t("form.text")}</p>
+            <div className="flex flex-col gap-3 sm:flex-row">
+              {contactDetails.whatsapp && (
+                <a
+                  href={`https://wa.me/${contactDetails.whatsapp.replace(/\D/g, "")}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={buttonClasses({ variant: "accent", size: "lg" }, "grow")}
+                >
+                  <MessageCircle aria-hidden className="size-5" />
+                  {t("form.whatsapp")}
+                </a>
+              )}
+              {contactDetails.email && (
+                <a
+                  href={`mailto:${contactDetails.email}`}
+                  className={buttonClasses({ variant: "secondary", size: "lg" }, "grow")}
+                >
+                  <Mail aria-hidden className="size-5" />
+                  {t("form.email")}
+                </a>
+              )}
+            </div>
+          </section>
+        </Reveal>
+
+        <div className="lg:col-span-2">
           <Reveal delay={120}>
             <section>
               <h2 className="font-semibold">{t("details.quick")}</h2>
-              <ul className="mt-3 flex flex-col gap-3">
+              <ul className="mt-3 grid gap-3 sm:grid-cols-2">
                 <QuickLink
                   href="/faq"
                   page="faq"
@@ -57,13 +89,6 @@ export default function ContactPage() {
             </section>
           </Reveal>
         </div>
-
-        <Reveal delay={80}>
-          <section className="rounded-md border border-border bg-surface p-5 shadow-sm sm:p-8">
-            <SectionHeading className="mb-6">{t("form.heading")}</SectionHeading>
-            <ContactForm />
-          </section>
-        </Reveal>
       </div>
     </>
   );

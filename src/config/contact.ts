@@ -10,9 +10,12 @@ export const contactDetails: {
   address: string;
   /** Shown as written, in both languages. */
   hours: string;
+  /** WhatsApp number with country code. */
+  whatsapp: string;
 } = {
-  email: "",
-  phone: "",
+  email: "novagerman@outlook.de",
+  phone: "+49 176 70452479",
   address: "",
   hours: "",
+  whatsapp: "+49 176 70452479",
 };

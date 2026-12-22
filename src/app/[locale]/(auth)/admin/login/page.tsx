@@ -35,7 +35,7 @@ export default function AdminLoginPage() {
       </header>
 
       <main className="flex flex-1 flex-col items-center justify-center px-4 pt-4 pb-10 sm:px-6">
-        <div className="motion-safe:animate-rise w-full max-w-md rounded-md border-t-4 border-primary bg-surface p-5 shadow-lg sm:p-8">
+        <div className="w-full max-w-md rounded-md border-t-4 border-primary bg-surface p-5 shadow-lg sm:p-8">
           <div className="flex items-center gap-4">
             <span className="flex size-12 shrink-0 items-center justify-center rounded-sm bg-navy text-white">
               <ShieldCheck aria-hidden className="size-6" />

@@ -66,6 +66,9 @@
     "searchEmpty": "No matching pages",
     "support": "Support",
     "followUs": "Follow us",
+    "contactUs": "Contact us",
+    "callUs": "Phone",
+    "emailUs": "Email",
     "comingSoon": "{name} (coming soon)",
     "legal": "Legal",
     "ctaTitle": "Ready to start learning German?",
@@ -1020,11 +1023,13 @@
       },
       "vision": {
         "title": "Our vision",
-        "text": "To be a trusted pathway for everyone who wants to study, work and live in a German-speaking country."
+        "subtitle": "Where we're heading",
+        "text": "To become a trusted international partner connecting global talent, European employers and educational institutions."
       },
       "mission": {
         "title": "Our mission",
-        "text": "To teach German clearly and practically, to guide every student personally and to make progress visible at every step."
+        "subtitle": "What we do",
+        "text": "To create international opportunities through education, professional recruitment, vocational training and responsible migration support."
       },
       "why": {
         "heading": "Why choose Nova Global?",
@@ -1074,27 +1079,10 @@
         "helpText": "Step-by-step guides for your student account."
       },
       "form": {
-        "heading": "Send us a message",
-        "unavailable": "Online messages are not available yet. The form checks your entries, but it cannot send or save them.",
-        "name": "Full name",
-        "email": "Email address",
-        "phone": "Phone number",
-        "phoneHint": "Optional. With country code, e.g. +94 77 123 4567",
-        "subject": "Subject",
-        "message": "Message",
-        "submit": "Send message",
-        "notSent": "Your message is complete, but it was not sent: online messages are not available yet. Nothing was saved.",
-        "invalid": "Please correct the marked fields.",
-        "errors": {
-          "nameRequired": "Please enter your name.",
-          "emailRequired": "Please enter your email address.",
-          "emailInvalid": "Please enter a valid email address.",
-          "phoneInvalid": "Please enter the number with country code, e.g. +94 77 123 4567.",
-          "subjectRequired": "Please enter a subject.",
-          "messageRequired": "Please enter your message.",
-          "messageTooShort": "Please write at least 10 characters.",
-          "tooLong": "This text is too long."
-        }
+        "heading": "Message us",
+        "text": "The quickest way to reach us is WhatsApp or email.",
+        "whatsapp": "Chat on WhatsApp",
+        "email": "Send an email"
       }
     },
     "faq": {
