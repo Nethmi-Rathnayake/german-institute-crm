@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 
 /**
  * The opening of a public page, in the design of the homepage hero: text on the
- * left, a photo cut on the diagonal with the blue stripe on the right. On small
+ * left, a photo cut on the diagonal with the yellow and blue stripes on the left. On small
  * screens the photo is a strip below the text.
  */
 export function PageHero({
@@ -48,8 +48,13 @@ export function PageHero({
       </div>
 
       <div className="relative h-40 sm:h-56 lg:absolute lg:inset-y-0 lg:right-0 lg:h-auto lg:w-1/2">
-        <div className="motion-safe:animate-draw-stripe absolute inset-0 hidden bg-primary lg:block lg:[clip-path:polygon(16%_0,30%_0,14%_100%,0_100%)]" />
-        <div className="absolute inset-0 overflow-hidden border-t-4 border-primary lg:border-0 lg:[clip-path:polygon(22%_0,100%_0,100%_100%,6%_100%)]">
+        {/* Two stripes of the same width beside the photo: yellow, then blue. */}
+        <div
+          className="motion-safe:animate-draw-stripe absolute inset-0 hidden lg:block lg:[clip-path:polygon(16%_0,22%_0,6%_100%,0_100%)]"
+          style={{ backgroundColor: "#f5b800" }}
+        />
+        <div className="motion-safe:animate-draw-stripe absolute inset-0 hidden bg-primary lg:block lg:[clip-path:polygon(22%_0,28%_0,12%_100%,6%_100%)]" />
+        <div className="absolute inset-0 overflow-hidden border-y-4 border-primary lg:border-0 lg:[clip-path:polygon(28%_0,100%_0,100%_100%,12%_100%)]">
           <Image
             src={image}
             alt={imageAlt}

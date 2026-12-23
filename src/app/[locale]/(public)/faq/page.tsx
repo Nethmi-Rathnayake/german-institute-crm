@@ -10,6 +10,7 @@ import {
 import { useTranslations } from "next-intl";
 import humboldtUniversity from "@/assets/home/humboldt-university.jpg";
 import { SectionHeading } from "@/components/home/section-heading";
+import { FaqTopics } from "@/components/public/faq-topics";
 import { Disclosure } from "@/components/public/disclosure";
 import { getPublicMetadata } from "@/components/public/metadata";
 import { PageHero } from "@/components/public/page-hero";
@@ -45,19 +46,14 @@ export default function FaqPage() {
         {/* Topics: a row of links on small screens, a list beside the questions on large ones. */}
         <nav aria-label={t("topics")} className="lg:sticky lg:top-28 lg:self-start">
           <h2 className="text-sm font-semibold tracking-wide text-muted uppercase">{t("topics")}</h2>
-          <ul className="mt-3 flex flex-wrap gap-2 lg:flex-col lg:gap-1">
-            {groups.map(({ key, icon: Icon }) => (
-              <li key={key}>
-                <a
-                  href={`#faq-${key}`}
-                  className="flex items-center gap-2 rounded-sm border border-border bg-surface px-3 py-2 text-sm font-medium transition-colors hover:border-primary hover:text-primary lg:border-transparent lg:bg-transparent lg:hover:bg-surface"
-                >
-                  <Icon aria-hidden className="size-4 shrink-0 text-primary" />
-                  {t(`groups.${key}.title`)}
-                </a>
-              </li>
-            ))}
-          </ul>
+          <FaqTopics
+            label={t("topics")}
+            topics={groups.map(({ key, icon: Icon }) => ({
+              id: `faq-${key}`,
+              title: t(`groups.${key}.title`),
+              icon: <Icon aria-hidden className="size-4 shrink-0 text-primary" />,
+            }))}
+          />
         </nav>
 
         <div className="flex flex-col gap-10">
