@@ -1,6 +1,10 @@
 import "server-only";
+import { createClient as createPublicClient } from "@supabase/supabase-js";
+import { cacheLife, cacheTag } from "next/cache";
 import { cache } from "react";
 import { z } from "zod";
+import type { Database } from "@/lib/supabase/database.types";
+import { getSupabaseEnv } from "@/lib/supabase/env";
 import { createClient } from "@/lib/supabase/server";
 import { getSort, PAGE_SIZE, type StudentFilters } from "./filters";
 
@@ -13,11 +17,31 @@ const report = (what: string, code: string | undefined) => {
   return null;
 };
 
-/** The active German levels, in order. Open to everyone, for registration. */
-export const getLevels = cache(async () => {
-  const supabase = await createClient();
+/**
+ * Levels change rarely and are open to everyone, so they are fetched without the
+ * user's session and cached. A failure throws, so that it is not cached.
+ */
+async function fetchLevels() {
+  "use cache";
+  cacheLife("hours");
+  cacheTag("levels");
+
+  const { url, publishableKey } = getSupabaseEnv();
+  const supabase = createPublicClient<Database>(url, publishableKey, {
+    auth: { persistSession: false, autoRefreshToken: false },
+  });
   const { data, error } = await supabase.rpc("list_levels");
-  return error ? report("the levels", error.code) : data;
+  if (error) throw new Error(error.code || error.message);
+  return data;
+}
+
+/** The active German levels, in order, or null if they could not be loaded. */
+export const getLevels = cache(async () => {
+  try {
+    return await fetchLevels();
+  } catch (error) {
+    return report("the levels", error instanceof Error ? error.message : undefined);
+  }
 });
 
 /** One page of students, or null if it could not be loaded. */

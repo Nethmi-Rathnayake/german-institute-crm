@@ -17,8 +17,11 @@ export type CurrentUser = { id: string; name: string; roles: UserRole[] };
  */
 export const getCurrentUser = cache(async (): Promise<CurrentUser | null> => {
   const supabase = await createClient();
-  const { data, error } = await supabase.auth.getUser();
-  if (!data.user) {
+  // Verifies the token's signature locally (the proxy does the same), instead of
+  // a round trip to the Auth server on every page. Roles and status still come
+  // from the database below, so they are never stale.
+  const { data, error } = await supabase.auth.getClaims();
+  if (!data?.claims?.sub) {
     // Distinguish "not signed in" from "Supabase did not answer".
     if (error && (!error.status || error.status >= 500) && error.name !== "AuthSessionMissingError") {
       throw new Error("Could not verify the session");
@@ -26,7 +29,7 @@ export const getCurrentUser = cache(async (): Promise<CurrentUser | null> => {
     return null;
   }
 
-  const { id } = data.user;
+  const id = data.claims.sub;
   const [profile, roles] = await Promise.all([
     supabase.from("profiles").select("full_name").eq("id", id).maybeSingle(),
     supabase.from("user_roles").select("role").eq("user_id", id),
@@ -63,10 +66,20 @@ const isLockedOut = async (area: Area) =>
   area === "student" && (await getStudentStatus()) !== "active";
 
 /**
+ * Starts the status query at the same time as the user query, instead of after it,
+ * which saves one database round trip per page. Its outcome is read only by
+ * `isLockedOut`, through the same per-request cache.
+ */
+const prefetchStudentStatus = (area: Area) => {
+  if (area === "student") getStudentStatus().catch(() => {});
+};
+
+/**
  * Call this in every page and layout of a protected area, and before every data
  * access there. A layout alone is not enough: Next.js renders pages separately.
  */
 export async function requireArea(area: Area): Promise<CurrentUser> {
+  prefetchStudentStatus(area);
   const user = await getCurrentUser();
   const locale = await getLocale();
   if (!user) return redirect({ href: getLoginPath(area), locale });
@@ -80,6 +93,7 @@ export async function requireArea(area: Area): Promise<CurrentUser> {
  * Handlers, where `requireArea` does not work because the locale is unknown.
  */
 export async function getUserForArea(area: Area): Promise<CurrentUser | null> {
+  prefetchStudentStatus(area);
   const user = await getCurrentUser();
   if (!user || !canAccess(area, user.roles) || (await isLockedOut(area))) return null;
   return user;
