@@ -2,7 +2,6 @@ import { ArrowRight } from "lucide-react";
 import { useTranslations } from "next-intl";
 import berlinSkyline from "@/assets/home/berlin-skyline.jpg";
 import brandenburgGate from "@/assets/home/brandenburg-gate.jpg";
-import elbphilharmonie from "@/assets/home/elbphilharmonie.jpg";
 import humboldtUniversity from "@/assets/home/humboldt-university.jpg";
 import neuschwansteinCastle from "@/assets/home/neuschwanstein-castle.jpg";
 import { ButtonLink } from "@/components/ui/button";
@@ -13,7 +12,6 @@ const photos = [
   { key: "brandenburgGate", image: brandenburgGate },
   { key: "neuschwanstein", image: neuschwansteinCastle },
   { key: "berlinSkyline", image: berlinSkyline },
-  { key: "elbphilharmonie", image: elbphilharmonie },
   { key: "humboldtUniversity", image: humboldtUniversity },
 ] as const;
 

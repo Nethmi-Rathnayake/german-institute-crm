@@ -4,7 +4,9 @@ import { RefreshButton } from "@/components/dashboard/refresh-button";
 import { Card } from "@/components/ui/card";
 import { EmptyState } from "@/components/ui/empty-state";
 
-type LoadErrorProps = { module: "Students" | "Payments" | "Portal" | "Dashboard" };
+type LoadErrorProps = {
+  module: "Students" | "Payments" | "Portal" | "Dashboard" | "Announcements";
+};
 
 /** Takes the place of a page or list whose data could not be loaded. */
 export function LoadError({ module }: LoadErrorProps) {

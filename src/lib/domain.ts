@@ -18,6 +18,10 @@ export type Gender = (typeof GENDERS)[number];
 export const PAYMENT_STATUSES = ["pending", "confirmed", "rejected"] as const;
 export type PaymentStatus = (typeof PAYMENT_STATUSES)[number];
 
+/** Students see published announcements only. */
+export const ANNOUNCEMENT_STATUSES = ["draft", "published"] as const;
+export type AnnouncementStatus = (typeof ANNOUNCEMENT_STATUSES)[number];
+
 /** Amounts are recorded in this currency. */
 export const PAYMENT_CURRENCY = "LKR";
 

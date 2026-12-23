@@ -1,4 +1,5 @@
-import type { PaymentStatus, StudentStatus, UserRole } from "@/lib/domain";
+import type { Announcement, AnnouncementList, MyAnnouncement } from "@/lib/announcements/types";
+import type { AnnouncementStatus, PaymentStatus, StudentStatus, UserRole } from "@/lib/domain";
 import type { MyPayment, PaymentDetail, PaymentList } from "@/lib/payments/types";
 import type {
   AdminOverview,
@@ -100,12 +101,43 @@ export type Database = {
         };
         Returns: Created;
       };
+      list_announcements: {
+        Args: {
+          search?: string | null;
+          with_status?: AnnouncementStatus | null;
+          page_number?: number;
+          page_size?: number;
+        };
+        Returns: AnnouncementList;
+      };
+      get_announcement: { Args: { announcement_id: string }; Returns: Announcement | null };
+      save_announcement: {
+        Args: {
+          title: string;
+          content: string;
+          announcement_date: string;
+          new_status: AnnouncementStatus;
+          announcement_id?: string | null;
+        };
+        Returns: Created;
+      };
+      set_announcement_status: {
+        Args: { announcement_id: string; new_status: AnnouncementStatus };
+        Returns: Saved;
+      };
+      delete_announcement: { Args: { announcement_id: string }; Returns: Saved };
+      get_my_announcements: { Args: { max_count?: number | null }; Returns: MyAnnouncement[] };
+      get_my_announcement: {
+        Args: { announcement_id: string };
+        Returns: MyAnnouncement | null;
+      };
     };
     Enums: {
       user_role: UserRole;
       student_status: StudentStatus;
       catalog_status: "active" | "inactive";
       payment_status: PaymentStatus;
+      announcement_status: AnnouncementStatus;
     };
     CompositeTypes: Record<string, never>;
   };

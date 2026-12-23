@@ -8,7 +8,7 @@ import {
   UserPlus,
 } from "lucide-react";
 import { useTranslations } from "next-intl";
-import elbphilharmonie from "@/assets/home/elbphilharmonie.jpg";
+import humboldtUniversity from "@/assets/home/humboldt-university.jpg";
 import { SectionHeading } from "@/components/home/section-heading";
 import { Disclosure } from "@/components/public/disclosure";
 import { getPublicMetadata } from "@/components/public/metadata";
@@ -37,7 +37,7 @@ export default function FaqPage() {
         eyebrow={t("hero.eyebrow")}
         title={t("hero.title")}
         description={t("hero.description")}
-        image={elbphilharmonie}
+        image={humboldtUniversity}
         imageAlt={t("hero.imageAlt")}
       />
 

@@ -10,7 +10,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 npm run dev        # dev server at http://localhost:3000
 npm run build      # production build
 npm run start      # serve the production build
-npm run lint       # ESLint (flat config); single file: npx eslint src/app/page.tsx
+npm run lint       # ESLint (flat config); single file: npx eslint "src/app/[locale]/(public)/page.tsx"
 npx tsc --noEmit   # type check
 ```
 
@@ -18,12 +18,14 @@ npx tsc --noEmit   # type check
 
 No test framework is configured.
 
+`.env.local` holds `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` and optionally `SITE_URL`. Nothing applies migrations automatically: run each new file in `supabase/migrations` once, in the Supabase SQL Editor or with `supabase db push`.
+
 ## Scope
 
-A CRM for two kinds of user: students and admins. There are no teachers, courses, classes, batches, timetables, exams, attendance, certificates, invoices, online payments, reports, notifications or news, and none should be added unasked. The migration `20261226090000_simplify_student_admin.sql` removed them; the earlier migrations stay because they have run on existing databases.
+A CRM for two kinds of user: students and admins. There are no teachers, courses, classes, batches, timetables, exams, attendance, certificates, invoices, online payments, reports or notifications, and none should be added unasked. Announcements are the only news. The migration `20261226090000_simplify_student_admin.sql` removed them; the earlier migrations stay because they have run on existing databases.
 
-- **Students** register on the website and see only: My Profile (view, edit personal details), My German Level & Progress (read only), My Payments (upload bank slips, see status and rejection reasons, upload a corrected slip after a rejection).
-- **Admins** (exactly two, identical rights) see only: Student Management (list, search, details, edit, activate or deactivate), Payment Management (inspect slips, confirm, reject with a reason, history, who checked it and when) and Student Progress (set level and progress).
+- **Students** register on the website and see only: My Profile (view, edit personal details), My German Level & Progress (read only), My Payments (upload bank slips, see status and rejection reasons, upload a corrected slip after a rejection), Announcements (read the published ones; the newest also show on the dashboard).
+- **Admins** (exactly two, identical rights) see only: Student Management (list, search, details, edit, activate or deactivate), Payment Management (inspect slips, confirm, reject with a reason, history, who checked it and when), Student Progress (set level and progress) and Announcements (write, save as draft, publish, unpublish, delete).
 - The public website keeps its homepage and the login and register design. `levels`, `about`, `contact`, `faq` and `help` are full pages (texts in the `Pages` messages, shared parts in `src/components/public`, each opening with `PageHero`); `privacy` and `terms` still render `PlaceholderPage`. Never invent institute facts, figures or contact details: the contact page shows only what `src/config/contact.ts` holds, and has no form, only WhatsApp and email buttons built from it. The levels page lists the active levels from the database and describes A1 to C2 from the messages. The homepage level cards ("Our German Levels") and testimonials are illustrative, `/courses` redirects to `/levels` (`next.config.ts`), the newsletter form saves nothing and says so, and the header search matches page names only. The public header shows Login and Register even when signed in.
 
 ## Authentication and roles
@@ -37,8 +39,9 @@ Setup is described in `supabase/README.md`; the app needs `.env.local` (see `.en
 - A deactivated student can log in, but `requireArea("student")` sends them to `/account-inactive`, `getUserForArea("student")` returns null, and the database refuses them too (`private.my_student_id()`, the storage policies). Check the status through `getStudentStatus`, never by trusting the client.
 - All Supabase calls run on the server, through Server Actions and route handlers. The session cookies are HTTP-only, so there is no browser client.
 - Actions return message keys, never Supabase error texts. Password reset must not reveal whether an account exists.
-- There are two login pages, each for one area only: `/login` (`login`) for students and `/admin/login` (`loginAsAdmin`) for admins. After the password, `finishLogin` checks the roles from the database, signs any other account out at once and names its own login page (`useAdminLogin`, `useStudentLogin`). A `next` address is followed only within the area of the page. Use `getLoginPath(area)` instead of writing a login address for a protected area.
+- There are two login pages: `/login` (`login`) for students, which also lets admins in, and `/admin/login` (`loginAsAdmin`) for admins only. After the password, `finishLogin` checks the roles from the database and sends the account to the area those roles allow, so an admin on `/login` lands in the admin area. The admin page signs a student out at once and names the student login page (`useStudentLogin`). A `next` address is followed only within the area the account lands in. Use `getLoginPath(area)` instead of writing a login address for a protected area.
 - `/reset-password` opens only with the short-lived cookie set by a reset link (`src/lib/auth/recovery.ts`).
+- Email links land on the route handlers `auth/confirm` (verification) and `auth/recovery` (password reset), through `src/lib/auth/email-link.ts`. Links in emails use `SITE_URL` when it is set (recommended in production), otherwise the address of the request. `/account` sends a signed-in user to the home page of their role (`getHomePath`), or to `/access-denied`.
 - Log out with a full page load, as `LogoutButton` does: visited pages otherwise stay in memory.
 
 ## Database
@@ -60,12 +63,18 @@ Setup is described in `supabase/README.md`; the app needs `.env.local` (see `.en
 
 ## Payments
 
-- Payment is by bank transfer or deposit only: the student uploads a slip (JPG, PNG, WebP or PDF, at most 5 MB) with the amount in LKR and an optional note. There is no payment gateway.
+- Payment is by bank transfer or deposit only: the student uploads a slip (JPG, PNG, WebP or PDF, at most 5 MB, as set in `src/lib/validation/payment.ts`) with the amount in LKR and an optional note. There is no payment gateway.
 - Slips are in the private storage bucket `payment-slips`, under the student's own id as folder. Storage policies let active students add files to their own folder and read their own, and admins read all; nothing may overwrite or delete. Slips are shown through the route handlers `admin/payments/[id]/slip` and `student/payments/[id]/slip`, which redirect to a signed URL valid two minutes, made with the user's own session. Show slips with `SlipViewer` (`src/components/payments/slip-viewer.tsx`), a window on the page, rather than in a new tab; it asks for a fresh link each time it opens.
 - `submitPayment` (`src/lib/payments/actions.ts`) checks the file's first bytes against its type, uploads it, then calls `submit_payment`, which checks the object exists in the caller's folder and takes its type and size from storage. If that call fails, the uploaded file stays behind unused.
 - Statuses: `pending`, `confirmed`, `rejected`. A rejection needs a reason (checked by the table too). Admins can change a decision; every change is recorded in `payment_events` by a trigger, with who and when. `reviewed_by` and `reviewed_at` hold the latest decision.
 - A corrected slip is a new payment whose `replaces_payment_id` points to the student's own rejected payment; each payment can be corrected only once. `/student/payments/new?replaces=` offers it.
 - Server Actions accept bodies up to 6 MB (`next.config.ts`) because of the slips.
+
+## Announcements
+
+- `announcements` (migration `20261228090000_announcements.sql`) holds title, content (plain text, shown with its line breaks and never as HTML), the announcement date admins choose, the status (`draft` or `published`), `published_at` (set on publishing, cleared on unpublishing, kept when a published one is edited) and who created and last changed it.
+- Admin functions: `list_announcements`, `get_announcement`, `save_announcement` (creates without an id, edits with one; the status comes with it), `set_announcement_status`, `delete_announcement`. Student functions return published ones only, without status or admin names: `get_my_announcements(max_count)` (newest first, by announcement date) and `get_my_announcement`, which returns null for a draft as for a missing one. Unlike students and payments, announcements are really deleted.
+- Admin pages are `/admin/announcements` (filters in the URL, `src/lib/announcements/filters.ts`), `/new` and `/[id]`, the edit page, with the status and the publish, unpublish and delete dialogs beside the form. The form's submit buttons carry the status to save as their value. Students read them at `/student/announcements` and `/student/announcements/[id]`; the dashboard shows the newest `RECENT_ANNOUNCEMENTS`.
 
 ## Admin dashboard
 
@@ -78,7 +87,7 @@ Setup is described in `supabase/README.md`; the app needs `.env.local` (see `.en
 
 ## Internationalization
 
-- All routes live under `src/app/[locale]`. English URLs have no prefix (`/levels`), German ones do (`/de/levels`); `src/proxy.ts` handles the rewriting and language detection.
+- All routes live under `src/app/[locale]`. English URLs have no prefix (`/levels`), German ones do (`/de/levels`); `src/proxy.ts` handles the rewriting and language detection. Unmatched URLs fall through to `[...rest]`, which calls `notFound()` so the not-found page shows in the visitor's language.
 - Import `Link`, `useRouter`, `usePathname` and `redirect` from `@/i18n/navigation`, not from `next/*`, or the locale is lost. `LocaleSwitcher` is the exception: it needs plain anchors, as explained there.
 - `src/i18n/request.ts` reads the locale from `next/root-params`. Do not use next-intl's deprecated `requestLocale` or `setRequestLocale`. Root params are unavailable in Server Actions and Route Handlers, so pass the locale explicitly there.
 - Text goes in both `messages/en.json` and `messages/de.json`. Keys are type-checked against `en.json` only, so a key missing from German is not reported.

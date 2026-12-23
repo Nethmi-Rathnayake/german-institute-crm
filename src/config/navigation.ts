@@ -13,6 +13,9 @@ import {
   GraduationCap,
   House,
   Info,
+  FilePen,
+  Megaphone,
+  Send,
   Mail,
   TrendingUp,
   User,
@@ -73,6 +76,16 @@ export const adminNavigation: NavigationItem[] = [
     ],
   },
   { href: "/admin/progress", labelKey: "admin.progress", icon: TrendingUp },
+  {
+    href: "/admin/announcements",
+    labelKey: "admin.announcements",
+    icon: Megaphone,
+    children: [
+      { href: "/admin/announcements", labelKey: "admin.announcementsAll", icon: List },
+      { href: "/admin/announcements?status=published", labelKey: "admin.announcementsPublished", icon: Send },
+      { href: "/admin/announcements?status=draft", labelKey: "admin.announcementsDrafts", icon: FilePen },
+    ],
+  },
 ];
 
 export const studentNavigation: NavigationItem[] = [
@@ -96,6 +109,7 @@ export const studentNavigation: NavigationItem[] = [
       { href: "/student/payments/new", labelKey: "student.paymentsUpload", icon: Upload },
     ],
   },
+  { href: "/student/announcements", labelKey: "student.announcements", icon: Megaphone },
 ];
 
 export const footerQuickLinks: PageLink[] = [

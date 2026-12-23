@@ -31,18 +31,22 @@ const fail = (message: AuthMessageKey): AuthResult => ({ ok: false, message });
 
 /**
  * Lets the session just opened continue only if the account may enter the area of
- * the login page used. Roles come from the database, never from the form. Any other
- * account is signed out again at once and told which login page is its own.
+ * the login page used. Roles come from the database, never from the form. The
+ * student login page also lets admins in, and sends them to the admin area. Any
+ * other account is signed out again at once and told which login page is its own.
  */
 async function finishLogin(next: unknown, area: Area): Promise<AuthResult> {
   try {
     const roles = (await getCurrentUser())?.roles ?? [];
+    const requested = typeof next === "string" ? next : null;
     if (canAccess(area, roles)) {
-      return { ok: true, redirectTo: getLoginDestination(typeof next === "string" ? next : null, area) };
+      return { ok: true, redirectTo: getLoginDestination(requested, area) };
+    }
+    if (area === "student" && canAccess("admin", roles)) {
+      return { ok: true, redirectTo: getLoginDestination(requested, "admin") };
     }
     await endSession();
-    const other: Area = area === "admin" ? "student" : "admin";
-    if (canAccess(other, roles)) return fail(other === "admin" ? "useAdminLogin" : "useStudentLogin");
+    if (area === "admin" && canAccess("student", roles)) return fail("useStudentLogin");
     return fail("noRole");
   } catch {
     await endSession();
@@ -72,15 +76,14 @@ async function signIn(input: unknown, next: unknown, area: Area): Promise<AuthRe
   return finishLogin(next, area);
 }
 
-/** Login for students only. Admin accounts must use the admin login page. */
+/** Login for students, which also lets admins in and sends them to the admin area. */
 export async function login(input: unknown, next: unknown): Promise<AuthResult> {
   return signIn(input, next, "student");
 }
 
 /**
- * Login for the admin portal, for admins only. Each login page answers differently
- * for the other kind of account only once the password was right, so neither
- * reveals which addresses belong to admins.
+ * Login for the admin portal, for admins only. It answers differently for student
+ * accounts only once the password was right, so it reveals nothing about addresses.
  */
 export async function loginAsAdmin(input: unknown, next: unknown): Promise<AuthResult> {
   return signIn(input, next, "admin");

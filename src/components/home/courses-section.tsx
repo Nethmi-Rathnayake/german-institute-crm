@@ -2,7 +2,7 @@ import { ArrowRight } from "lucide-react";
 import { useTranslations } from "next-intl";
 import Image from "next/image";
 import berlinSkyline from "@/assets/home/berlin-skyline.jpg";
-import elbphilharmonie from "@/assets/home/elbphilharmonie.jpg";
+import brandenburgGate from "@/assets/home/brandenburg-gate.jpg";
 import humboldtUniversity from "@/assets/home/humboldt-university.jpg";
 import neuschwansteinCastle from "@/assets/home/neuschwanstein-castle.jpg";
 import { Reveal } from "@/components/ui/reveal";
@@ -15,7 +15,7 @@ const previews = [
   { key: "a1", image: humboldtUniversity },
   { key: "a2", image: berlinSkyline },
   { key: "b1", image: neuschwansteinCastle },
-  { key: "b2", image: elbphilharmonie },
+  { key: "b2", image: brandenburgGate },
 ] as const;
 
 const arrowClasses =

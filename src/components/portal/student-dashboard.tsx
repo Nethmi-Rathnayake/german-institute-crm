@@ -1,11 +1,13 @@
 import { Clock, CreditCard, GraduationCap, TrendingUp, Upload, UserRound } from "lucide-react";
 import { useFormatter, useTranslations } from "next-intl";
+import { RecentAnnouncements } from "@/components/announcements/recent-announcements";
 import { PaymentsChart } from "@/components/dashboard/payments-chart";
 import { QuickActions } from "@/components/dashboard/quick-actions";
 import { StatCard } from "@/components/dashboard/stat-card";
 import { WelcomeBanner } from "@/components/dashboard/welcome-banner";
 import { PaymentSteps } from "@/components/payments/payment-steps";
 import { useLevelName } from "@/components/progress/use-level-name";
+import type { MyAnnouncement } from "@/lib/announcements/types";
 import { PAYMENT_STATUSES, type PaymentStatus } from "@/lib/domain";
 import { capitalizeName } from "@/lib/names";
 import type { MyPayment } from "@/lib/payments/types";
@@ -20,11 +22,16 @@ type StudentDashboardProps = {
   payments: MyPayment[] | null;
   /** All active levels in order, or null if they could not be loaded. */
   levels: Level[] | null;
+  /** The newest published announcements, or null if they could not be loaded. */
+  announcements: MyAnnouncement[] | null;
   today: Date;
 };
 
-/** The student's overview: figures, what to do next, payments, level and shortcuts. */
-export function StudentDashboard({ profile, payments, levels, today }: StudentDashboardProps) {
+/**
+ * The student's overview: figures, announcements, what to do next, payments, level and
+ * shortcuts.
+ */
+export function StudentDashboard({ profile, payments, levels, announcements, today }: StudentDashboardProps) {
   const t = useTranslations("Portal.dashboard");
   const tNavigation = useTranslations("Navigation.student");
   const format = useFormatter();
@@ -80,6 +87,8 @@ export function StudentDashboard({ profile, payments, levels, today }: StudentDa
           note={t("stats.profileNote")}
         />
       </div>
+
+      <RecentAnnouncements announcements={announcements} />
 
       <div className="grid gap-4 lg:grid-cols-3">
         <NextSteps

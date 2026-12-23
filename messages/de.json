@@ -31,7 +31,11 @@
       "paymentsAll": "Alle Zahlungen",
       "paymentsPending": "Ausstehend",
       "paymentsConfirmed": "Bestätigt",
-      "paymentsRejected": "Abgelehnt"
+      "paymentsRejected": "Abgelehnt",
+      "announcements": "Ankündigungen",
+      "announcementsAll": "Alle Ankündigungen",
+      "announcementsPublished": "Veröffentlicht",
+      "announcementsDrafts": "Entwürfe"
     },
     "student": {
       "dashboard": "Dashboard",
@@ -41,7 +45,8 @@
       "profileView": "Profil ansehen",
       "profileEdit": "Profil bearbeiten",
       "paymentsHistory": "Zahlungsverlauf",
-      "paymentsUpload": "Bankbeleg hochladen"
+      "paymentsUpload": "Bankbeleg hochladen",
+      "announcements": "Ankündigungen"
     },
     "support": {
       "faq": "Häufige Fragen",
@@ -115,7 +120,6 @@
         "brandenburgGate": "Das Brandenburger Tor in Berlin",
         "neuschwanstein": "Schloss Neuschwanstein in Bayern",
         "berlinSkyline": "Skyline von Berlin mit dem Fernsehturm",
-        "elbphilharmonie": "Die Elbphilharmonie in Hamburg",
         "humboldtUniversity": "Haupteingang der Humboldt-Universität in Berlin"
       }
     },
@@ -159,7 +163,7 @@
       "b2": {
         "title": "B2 – Gute Mittelstufe",
         "description": "Vertiefen Sie Ihr Deutsch.",
-        "imageAlt": "Die Elbphilharmonie in Hamburg"
+        "imageAlt": "Das Brandenburger Tor in Berlin"
       },
       "previous": "Vorheriges Niveau",
       "next": "Nächstes Niveau",
@@ -289,7 +293,6 @@
       "signInToContinue": "Wir konnten Sie mit diesem Link nicht anmelden. Ihre E-Mail-Adresse ist möglicherweise schon bestätigt. Bitte melden Sie sich an.",
       "linkExpired": "Dieser Link ist ungültig oder abgelaufen. Melden Sie sich an, um einen neuen anzufordern.",
       "resetLinkExpired": "Dieser Link ist ungültig oder abgelaufen. Bitte fordern Sie einen neuen an und öffnen Sie ihn in diesem Browser.",
-      "useAdminLogin": "Bitte melden Sie sich über die Admin-Anmeldung bei Ihrem Administratorkonto an.",
       "useStudentLogin": "Bitte melden Sie sich über die Anmeldung für Studierende bei Ihrem Studierendenkonto an."
     },
     "adminLogin": {
@@ -766,6 +769,141 @@
       "pdfFallback": "Wird das PDF hier nicht angezeigt, öffnen Sie es in einem neuen Tab."
     }
   },
+  "Announcements": {
+    "title": "Ankündigungen",
+    "description": "Neuigkeiten für Studierende. Entwürfe bleiben hier; veröffentlichte Ankündigungen erscheinen im Dashboard aller Studierenden.",
+    "list": "Ankündigungen",
+    "new": "Neue Ankündigung",
+    "newTitle": "Neue Ankündigung",
+    "editTitle": "Ankündigung bearbeiten",
+    "backToList": "Alle Ankündigungen",
+    "status": {
+      "draft": "Entwurf",
+      "published": "Veröffentlicht"
+    },
+    "columns": {
+      "title": "Titel",
+      "date": "Datum",
+      "status": "Status",
+      "updated": "Zuletzt geändert",
+      "actions": "Aktionen"
+    },
+    "fields": {
+      "title": "Titel",
+      "titleHint": "Höchstens {max} Zeichen.",
+      "content": "Inhalt",
+      "contentHint": "Reiner Text. Zeilenumbrüche bleiben erhalten. Höchstens {max} Zeichen.",
+      "date": "Datum der Ankündigung",
+      "dateHint": "Wird den Studierenden als Datum der Ankündigung angezeigt."
+    },
+    "formTitle": "Ankündigung",
+    "visibleNote": "Diese Ankündigung ist veröffentlicht. Gespeicherte Änderungen sehen die Studierenden sofort.",
+    "draftNote": "Studierende sehen keine Entwürfe. Veröffentlichen Sie die Ankündigung, um sie ihnen zu zeigen.",
+    "meta": {
+      "title": "Details",
+      "status": "Status",
+      "created": "Erstellt",
+      "updated": "Zuletzt geändert",
+      "published": "Veröffentlicht",
+      "notPublished": "Nicht veröffentlicht",
+      "atBy": "{date} von {name}",
+      "formerAdmin": "einer unbekannten Administratorin oder einem unbekannten Administrator"
+    },
+    "filters": {
+      "title": "Ankündigungen suchen und filtern",
+      "search": "Suche",
+      "searchPlaceholder": "Titel oder Text",
+      "status": "Status",
+      "allStatuses": "Alle",
+      "apply": "Suchen",
+      "reset": "Zurücksetzen"
+    },
+    "empty": {
+      "title": "Noch keine Ankündigungen",
+      "description": "Erstellen Sie die erste Ankündigung für Ihre Studierenden."
+    },
+    "noMatches": {
+      "title": "Keine passenden Ankündigungen",
+      "description": "Versuchen Sie einen anderen Suchbegriff oder Status."
+    },
+    "notFound": {
+      "title": "Ankündigung nicht gefunden",
+      "description": "Diese Ankündigung gibt es nicht oder sie wurde gelöscht.",
+      "action": "Zurück zu den Ankündigungen"
+    },
+    "error": {
+      "title": "Die Ankündigungen konnten nicht geladen werden",
+      "description": "Bitte prüfen Sie Ihre Verbindung und versuchen Sie es erneut."
+    },
+    "actions": {
+      "saveDraft": "Als Entwurf speichern",
+      "publish": "Veröffentlichen",
+      "saveChanges": "Änderungen speichern",
+      "unpublish": "Zurückziehen",
+      "delete": "Löschen",
+      "edit": "Bearbeiten",
+      "editNamed": "„{title}“ bearbeiten",
+      "cancel": "Abbrechen"
+    },
+    "publishDialog": {
+      "title": "Diese Ankündigung veröffentlichen?",
+      "description": "Alle aktiven Studierenden sehen sie sofort in ihrem Dashboard."
+    },
+    "unpublishDialog": {
+      "title": "Diese Ankündigung zurückziehen?",
+      "description": "Die Studierenden sehen sie nicht mehr. Sie bleibt hier als Entwurf erhalten."
+    },
+    "deleteDialog": {
+      "title": "Diese Ankündigung löschen?",
+      "description": "„{title}“ wird endgültig gelöscht, und die Studierenden sehen sie nicht mehr. Das lässt sich nicht rückgängig machen."
+    },
+    "messages": {
+      "draftCreated": "Die Ankündigung wurde als Entwurf gespeichert.",
+      "draftSaved": "Der Entwurf wurde gespeichert.",
+      "published": "Die Ankündigung wurde veröffentlicht. Die Studierenden sehen sie jetzt.",
+      "unpublished": "Die Ankündigung wurde zurückgezogen. Die Studierenden sehen sie nicht mehr.",
+      "deleted": "Die Ankündigung wurde gelöscht.",
+      "notAllowed": "Das dürfen Sie nicht. Bitte melden Sie sich erneut an.",
+      "invalidInput": "Bitte prüfen Sie Ihre Eingaben und versuchen Sie es erneut.",
+      "notFound": "Diese Ankündigung gibt es nicht mehr.",
+      "unchanged": "Die Ankündigung hat diesen Status bereits.",
+      "network": "Der Server ist nicht erreichbar. Bitte prüfen Sie Ihre Verbindung und versuchen Sie es erneut.",
+      "unexpected": "Etwas ist schiefgelaufen. Bitte versuchen Sie es später erneut."
+    },
+    "errors": {
+      "titleRequired": "Bitte geben Sie einen Titel ein.",
+      "titleTooLong": "Der Titel ist zu lang.",
+      "contentRequired": "Bitte geben Sie den Text der Ankündigung ein.",
+      "contentTooLong": "Der Text ist zu lang.",
+      "dateInvalid": "Bitte geben Sie ein gültiges Datum ein."
+    },
+    "mine": {
+      "title": "Ankündigungen",
+      "description": "Neuigkeiten und Informationen des Instituts, die neuesten zuerst.",
+      "list": "Ankündigungen",
+      "readMore": "Weiterlesen",
+      "readNamed": "„{title}“ lesen",
+      "back": "Alle Ankündigungen",
+      "postedOn": "Veröffentlicht am {date}",
+      "updatedOn": "Aktualisiert am {date}",
+      "empty": {
+        "title": "Noch keine Ankündigungen",
+        "description": "Neuigkeiten des Instituts erscheinen hier."
+      },
+      "notFound": {
+        "title": "Ankündigung nicht gefunden",
+        "description": "Diese Ankündigung gibt es nicht oder sie ist nicht mehr verfügbar.",
+        "action": "Zurück zu den Ankündigungen"
+      }
+    },
+    "recent": {
+      "title": "Ankündigungen",
+      "description": "Die neuesten Nachrichten des Instituts.",
+      "viewAll": "Alle ansehen",
+      "empty": "Noch keine Ankündigungen. Neuigkeiten des Instituts erscheinen hier.",
+      "error": "Die Ankündigungen konnten nicht geladen werden."
+    }
+  },
   "Portal": {
     "error": {
       "title": "Ihre Daten konnten nicht geladen werden",
@@ -1091,7 +1229,7 @@
         "eyebrow": "Häufige Fragen",
         "title": "Häufig gestellte Fragen",
         "description": "Antworten zu Deutschniveaus, Ihrem Konto und Zahlungen. Ihre Frage ist nicht dabei? Wir helfen Ihnen gern.",
-        "imageAlt": "Die Elbphilharmonie in Hamburg"
+        "imageAlt": "Haupteingang der Humboldt-Universität in Berlin"
       },
       "topics": "Themen",
       "groups": {

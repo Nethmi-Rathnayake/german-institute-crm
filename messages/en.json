@@ -31,7 +31,11 @@
       "paymentsAll": "All Payments",
       "paymentsPending": "Pending",
       "paymentsConfirmed": "Confirmed",
-      "paymentsRejected": "Rejected"
+      "paymentsRejected": "Rejected",
+      "announcements": "Announcements",
+      "announcementsAll": "All Announcements",
+      "announcementsPublished": "Published",
+      "announcementsDrafts": "Drafts"
     },
     "student": {
       "dashboard": "Dashboard",
@@ -41,7 +45,8 @@
       "profileView": "View Profile",
       "profileEdit": "Edit Profile",
       "paymentsHistory": "Payment History",
-      "paymentsUpload": "Upload Bank Slip"
+      "paymentsUpload": "Upload Bank Slip",
+      "announcements": "Announcements"
     },
     "support": {
       "faq": "FAQ",
@@ -115,7 +120,6 @@
         "brandenburgGate": "The Brandenburg Gate in Berlin",
         "neuschwanstein": "Neuschwanstein Castle in Bavaria",
         "berlinSkyline": "Berlin skyline with the television tower",
-        "elbphilharmonie": "The Elbphilharmonie concert hall in Hamburg",
         "humboldtUniversity": "Main entrance of Humboldt University in Berlin"
       }
     },
@@ -159,7 +163,7 @@
       "b2": {
         "title": "B2 – Upper Intermediate",
         "description": "Advance your German.",
-        "imageAlt": "The Elbphilharmonie concert hall in Hamburg"
+        "imageAlt": "The Brandenburg Gate in Berlin"
       },
       "previous": "Previous level",
       "next": "Next level",
@@ -289,7 +293,6 @@
       "signInToContinue": "We could not log you in with this link. Your email address may already be verified, so please log in.",
       "linkExpired": "This link is invalid or has expired. Log in to request a new one.",
       "resetLinkExpired": "This link is invalid or has expired. Please request a new one and open it in this browser.",
-      "useAdminLogin": "Please use the Admin Login page to access your administrator account.",
       "useStudentLogin": "Please use the Student Login page to access your student account."
     },
     "adminLogin": {
@@ -766,6 +769,141 @@
       "pdfFallback": "If the PDF does not show here, open it in a new tab."
     }
   },
+  "Announcements": {
+    "title": "Announcements",
+    "description": "News for students. Drafts stay here; published announcements appear on every student's dashboard.",
+    "list": "Announcements",
+    "new": "New announcement",
+    "newTitle": "New announcement",
+    "editTitle": "Edit announcement",
+    "backToList": "All announcements",
+    "status": {
+      "draft": "Draft",
+      "published": "Published"
+    },
+    "columns": {
+      "title": "Title",
+      "date": "Date",
+      "status": "Status",
+      "updated": "Last changed",
+      "actions": "Actions"
+    },
+    "fields": {
+      "title": "Title",
+      "titleHint": "At most {max} characters.",
+      "content": "Content",
+      "contentHint": "Plain text. Line breaks are kept. At most {max} characters.",
+      "date": "Announcement date",
+      "dateHint": "Shown to students as the date of the announcement."
+    },
+    "formTitle": "Announcement",
+    "visibleNote": "This announcement is published. Changes you save are visible to students at once.",
+    "draftNote": "Students cannot see drafts. Publish the announcement to show it to them.",
+    "meta": {
+      "title": "Details",
+      "status": "Status",
+      "created": "Created",
+      "updated": "Last changed",
+      "published": "Published",
+      "notPublished": "Not published",
+      "atBy": "{date} by {name}",
+      "formerAdmin": "an unknown administrator"
+    },
+    "filters": {
+      "title": "Search and filter announcements",
+      "search": "Search",
+      "searchPlaceholder": "Title or text",
+      "status": "Status",
+      "allStatuses": "All",
+      "apply": "Search",
+      "reset": "Reset"
+    },
+    "empty": {
+      "title": "No announcements yet",
+      "description": "Create the first announcement for your students."
+    },
+    "noMatches": {
+      "title": "No matching announcements",
+      "description": "Try a different search term or status."
+    },
+    "notFound": {
+      "title": "Announcement not found",
+      "description": "This announcement does not exist or was deleted.",
+      "action": "Back to the announcements"
+    },
+    "error": {
+      "title": "The announcements could not be loaded",
+      "description": "Please check your connection and try again."
+    },
+    "actions": {
+      "saveDraft": "Save as draft",
+      "publish": "Publish",
+      "saveChanges": "Save changes",
+      "unpublish": "Unpublish",
+      "delete": "Delete",
+      "edit": "Edit",
+      "editNamed": "Edit “{title}”",
+      "cancel": "Cancel"
+    },
+    "publishDialog": {
+      "title": "Publish this announcement?",
+      "description": "All active students will see it on their dashboard at once."
+    },
+    "unpublishDialog": {
+      "title": "Unpublish this announcement?",
+      "description": "Students will no longer see it. It stays here as a draft."
+    },
+    "deleteDialog": {
+      "title": "Delete this announcement?",
+      "description": "“{title}” will be deleted for good, and students will no longer see it. This cannot be undone."
+    },
+    "messages": {
+      "draftCreated": "The announcement was saved as a draft.",
+      "draftSaved": "The draft was saved.",
+      "published": "The announcement was published. Students can see it now.",
+      "unpublished": "The announcement was unpublished. Students no longer see it.",
+      "deleted": "The announcement was deleted.",
+      "notAllowed": "You are not allowed to do this. Please log in again.",
+      "invalidInput": "Please check your entries and try again.",
+      "notFound": "This announcement no longer exists.",
+      "unchanged": "The announcement already has this status.",
+      "network": "We could not reach the server. Please check your connection and try again.",
+      "unexpected": "Something went wrong. Please try again later."
+    },
+    "errors": {
+      "titleRequired": "Please enter a title.",
+      "titleTooLong": "The title is too long.",
+      "contentRequired": "Please enter the text of the announcement.",
+      "contentTooLong": "The text is too long.",
+      "dateInvalid": "Please enter a valid date."
+    },
+    "mine": {
+      "title": "Announcements",
+      "description": "News and information from the institute, newest first.",
+      "list": "Announcements",
+      "readMore": "Read more",
+      "readNamed": "Read “{title}”",
+      "back": "All announcements",
+      "postedOn": "Posted on {date}",
+      "updatedOn": "Updated on {date}",
+      "empty": {
+        "title": "No announcements yet",
+        "description": "News from the institute will appear here."
+      },
+      "notFound": {
+        "title": "Announcement not found",
+        "description": "This announcement does not exist or is no longer available.",
+        "action": "Back to the announcements"
+      }
+    },
+    "recent": {
+      "title": "Announcements",
+      "description": "The latest news from the institute.",
+      "viewAll": "View all",
+      "empty": "No announcements yet. News from the institute will appear here.",
+      "error": "The announcements could not be loaded."
+    }
+  },
   "Portal": {
     "error": {
       "title": "Your details could not be loaded",
@@ -1091,7 +1229,7 @@
         "eyebrow": "FAQ",
         "title": "Frequently asked questions",
         "description": "Answers about German levels, your student account and payments. Can't find yours? We are happy to help.",
-        "imageAlt": "The Elbphilharmonie concert hall in Hamburg"
+        "imageAlt": "Main entrance of Humboldt University in Berlin"
       },
       "topics": "Topics",
       "groups": {
