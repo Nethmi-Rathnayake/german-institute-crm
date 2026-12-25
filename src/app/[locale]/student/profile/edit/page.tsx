@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { LoadError } from "@/components/load-error";
+import { PhotoUploader } from "@/components/portal/photo-uploader";
 import { ProfileForm } from "@/components/portal/profile-form";
 import { PageHeading } from "@/components/ui/page-heading";
 import { requireArea } from "@/lib/auth/session";
@@ -26,15 +27,40 @@ export default async function Page() {
     address: profile.address ?? "",
     emergencyContactName: profile.emergencyContactName ?? "",
     emergencyContactPhone: profile.emergencyContactPhone ?? "",
+    nameWithInitials: profile.nameWithInitials ?? "",
+    nationality: profile.nationality ?? "",
+    whatsapp: profile.whatsapp ?? "",
+    city: profile.city ?? "",
+    district: profile.district ?? "",
+    postalCode: profile.postalCode ?? "",
+    country: profile.country ?? "",
+    emergencyContactRelationship: profile.emergencyContactRelationship ?? "",
+    highestQualification: profile.highestQualification ?? "",
+    institutionName: profile.institutionName ?? "",
+    olYear: profile.olYear ? String(profile.olYear) : "",
+    olResults: profile.olResults ?? "",
+    alYear: profile.alYear ? String(profile.alYear) : "",
+    alStream: profile.alStream ?? "",
+    alResults: profile.alResults ?? "",
+    degreeDetails: profile.degreeDetails ?? "",
+    workExperience: profile.workExperience ?? "",
   };
 
   return (
     <div className="mx-auto flex w-full max-w-4xl flex-col gap-4">
       <PageHeading title={t("editTitle")} description={t("editDescription")} />
+      <PhotoUploader
+        name={capitalizeName(profile.fullName)}
+        version={profile.photoPath?.split("/").pop() ?? null}
+      />
       <ProfileForm
         key={JSON.stringify(initialValues)}
         initialValues={initialValues}
-        fixed={{ email: profile.email, studentNumber: profile.studentNumber }}
+        fixed={{
+          email: profile.email,
+          studentNumber: profile.studentNumber,
+          level: profile.level,
+        }}
       />
     </div>
   );

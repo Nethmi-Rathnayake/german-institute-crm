@@ -37,6 +37,12 @@ export const paymentSchema = z.object({
         .transform(Number)
         .refine((value) => value > 0, key("amountInvalid")),
     ),
+  reference: z
+    .string()
+    .trim()
+    .min(1, key("referenceRequired"))
+    .min(3, key("referenceInvalid"))
+    .max(50, key("referenceInvalid")),
   note: z.string().trim().max(500, key("noteTooLong")),
   /** The rejected payment that this slip corrects. */
   replaces: z.union([z.literal(""), z.uuid()]),

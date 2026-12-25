@@ -44,6 +44,7 @@ export async function submitPayment(form: FormData): Promise<PaymentResult> {
   const file = slipFile.safeParse(form.get("slip"));
   const fields = paymentSchema.safeParse({
     amount: form.get("amount"),
+    reference: form.get("reference"),
     note: form.get("note") ?? "",
     replaces: form.get("replaces") ?? "",
   });
@@ -62,11 +63,12 @@ export async function submitPayment(form: FormData): Promise<PaymentResult> {
     return fail("uploadFailed");
   }
 
-  const { amount, note, replaces } = fields.data;
+  const { amount, reference, note, replaces } = fields.data;
   const { data, error } = await supabase.rpc("submit_payment", {
     amount,
     slip_path: path,
     slip_name: slip.name.slice(0, 200) || path,
+    slip_reference: reference,
     note: note || null,
     replaces: replaces || null,
   });

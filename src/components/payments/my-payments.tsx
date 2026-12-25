@@ -41,6 +41,11 @@ export function MyPayments({ payments }: { payments: MyPayment[] }) {
                 <p className="text-lg font-bold tabular-nums">
                   {formats.amount(payment.amount, payment.currency)}
                 </p>
+                {payment.referenceNumber && (
+                  <p className="text-sm font-medium wrap-anywhere">
+                    {t("mine.reference", { reference: payment.referenceNumber })}
+                  </p>
+                )}
                 <p className="text-sm text-muted">
                   {t("mine.submittedOn", { date: formats.time(payment.submittedAt) })}
                 </p>

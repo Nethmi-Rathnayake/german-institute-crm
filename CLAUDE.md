@@ -24,7 +24,7 @@ No test framework is configured.
 
 A CRM for two kinds of user: students and admins. There are no teachers, courses, classes, batches, timetables, exams, attendance, certificates, invoices, online payments, reports or notifications, and none should be added unasked. Announcements are the only news. The migration `20261226090000_simplify_student_admin.sql` removed them; the earlier migrations stay because they have run on existing databases.
 
-- **Students** register on the website and see only: My Profile (view, edit personal details), My German Level & Progress (read only), My Payments (upload bank slips, see status and rejection reasons, upload a corrected slip after a rejection), Announcements (read the published ones; the newest also show on the dashboard).
+- **Students** register on the website and see only: My Profile (view, edit personal, address, emergency contact and academic details, photo), My Documents (upload, view, download, replace), My German Level & Progress (read only), My Payments (upload bank slips, see status and rejection reasons, upload a corrected slip after a rejection), Announcements (read the published ones; the newest also show on the dashboard).
 - **Admins** (exactly two, identical rights) see only: Student Management (list, search, details, edit, activate or deactivate), Payment Management (inspect slips, confirm, reject with a reason, history, who checked it and when), Student Progress (set level and progress) and Announcements (write, save as draft, publish, unpublish, delete).
 - The public website keeps its homepage and the login and register design. `levels`, `about`, `contact`, `faq` and `help` are full pages (texts in the `Pages` messages, shared parts in `src/components/public`, each opening with `PageHero`); `privacy` and `terms` still render `PlaceholderPage`. Never invent institute facts, figures or contact details: the contact page shows only what `src/config/contact.ts` holds, and has no form, only WhatsApp and email buttons built from it. The levels page lists the active levels from the database and describes A1 to C2 from the messages. The homepage level cards ("Our German Levels") and testimonials are illustrative, `/courses` redirects to `/levels` (`next.config.ts`), the newsletter form saves nothing and says so, and the header search matches page names only. The public header shows Login and Register even when signed in.
 
@@ -58,7 +58,7 @@ Setup is described in `supabase/README.md`; the app needs `.env.local` (see `.en
 - `students` extends `profiles` one to one and is created by a trigger on `user_roles`. It holds the status (`active` or `inactive`), the German level (`level_id`, a row of `levels`, A1 to C2) and progress: a whole percent 0 to 100 within the current level, a note the student sees, and who changed it when. Admins' internal `notes` never reach a student.
 - Names are capitalized word by word with `capitalizeName` (`src/lib/names.ts`): when shown, in the edit forms and at registration. Migration `20261227090000_capitalize_names.sql` did the same for the names stored before.
 - Registration asks for name, email, phone, password and German level. The level travels as its code in the sign-up metadata; `private.handle_new_user` takes it only if it is an active level. Levels are configured in the database; never hard-code them. Show a level's name through `useLevelName` (`src/components/progress/use-level-name.ts`): English shows the database name, German the name from the `Levels` messages for A1 to C2. Descriptions are shown as stored.
-- `save_my_profile` changes only name, phone, date of birth, gender, address and emergency contact (`profileSchema` in `src/lib/validation/student.ts`). Students cannot change their status, number, level, progress or enrollment date. `save_student` (admins) changes personal details and the status but ignores level and role; `save_student_progress` changes level and progress.
+- `save_my_profile` changes only the personal, address, emergency contact and academic details of `profileSchema` (`src/lib/validation/student.ts`), never status, number, level, progress or enrollment date. The extra columns of `students` are not in the view `private.student_accounts`; `private.student_extras_json` reads them for `get_my_profile`. Students cannot change their status, number, level, progress or enrollment date. `save_student` (admins) changes personal details and the status but ignores level and role; `save_student_progress` changes level and progress.
 - Search, filters, sorting and paging live in the URL (`src/lib/students/filters.ts`) and run in the database (`list_students`). The student and progress lists share them.
 
 ## Payments
@@ -69,6 +69,12 @@ Setup is described in `supabase/README.md`; the app needs `.env.local` (see `.en
 - Statuses: `pending`, `confirmed`, `rejected`. A rejection needs a reason (checked by the table too). Admins can change a decision; every change is recorded in `payment_events` by a trigger, with who and when. `reviewed_by` and `reviewed_at` hold the latest decision.
 - A corrected slip is a new payment whose `replaces_payment_id` points to the student's own rejected payment; each payment can be corrected only once. `/student/payments/new?replaces=` offers it.
 - Server Actions accept bodies up to 6 MB (`next.config.ts`) because of the slips.
+
+## Photo and documents
+
+- Migration `20261230090000_student_profile_documents.sql`. Photo and documents live in the private bucket `student-documents` (`src/lib/documents/storage.ts`), under the student's own id as folder, with the same rules as the slips: active students add to their folder and read it, admins read all, nothing overwrites or deletes. Files are named `photo-<uuid>` or `doc-<uuid>`, which the functions require.
+- Functions: `set_my_photo`, `get_my_documents`, `add_my_document` (CV, passport, NIC, O/L and A/L certificates hold one document: `alreadyAdded`; at most 40 in all), `replace_my_document`. Replacing leaves the old file in storage, unused. Documents cannot be deleted.
+- Files are shown through the route handlers `student/profile/photo` and `student/documents/[id]/file` (`?download=1` to save), which redirect to a signed URL valid two minutes. Documents open in `SlipViewer`, whose `title` and `alt` can be overridden.
 
 ## Announcements
 
@@ -83,7 +89,7 @@ Setup is described in `supabase/README.md`; the app needs `.env.local` (see `.en
 - Displayed times use `INSTITUTE_TIME_ZONE` (`src/config/institute.ts`), which the hard-coded zone of `private.institute_today()` must match.
 - The `compact:` variant styles content of the icon-only sidebar (tablets, or collapsed by the user, remembered in a cookie). `short:` saves height on wide but low screens.
 - Use `useToast` for results that outlive the page, `Dialog` for confirmations and `Notice` for messages in place. Lists share `Pagination`, `SortHeader`, `useFilterForm`, `useAction` and the menu items in `src/components/ui`. Use `useVisit` as the key of a form, so that cancelled changes do not survive.
-- There are no profile photos, so initials stand in.
+- Students may upload a profile photo; without one, initials stand in. Admins have no screen for photos or documents yet.
 
 ## Internationalization
 

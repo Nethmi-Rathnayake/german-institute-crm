@@ -27,7 +27,7 @@ export function PaymentForm(props: PaymentFormProps) {
   return <Fields key={useVisit()} {...props} />;
 }
 
-type Errors = Partial<Record<"slip" | "amount" | "note", PaymentErrorKey>>;
+type Errors = Partial<Record<"slip" | "amount" | "reference" | "note", PaymentErrorKey>>;
 
 function Fields({ replaces }: PaymentFormProps) {
   const t = useTranslations("Payments");
@@ -44,6 +44,7 @@ function Fields({ replaces }: PaymentFormProps) {
     const file = slipFile.safeParse(form.get("slip"));
     const fields = paymentSchema.safeParse({
       amount: form.get("amount"),
+      reference: form.get("reference"),
       note: form.get("note"),
       replaces: replaces?.id ?? "",
     });
@@ -110,6 +111,16 @@ function Fields({ replaces }: PaymentFormProps) {
                 defaultValue={replaces ? String(replaces.amount) : ""}
                 {...control}
               />
+            )}
+          </FormField>
+          <FormField
+            label={t("form.reference")}
+            hint={t("form.referenceHint")}
+            error={message("reference")}
+            required
+          >
+            {(control) => (
+              <Input name="reference" maxLength={50} autoComplete="off" {...control} />
             )}
           </FormField>
           <div className="sm:col-span-2">

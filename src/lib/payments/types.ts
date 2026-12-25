@@ -6,6 +6,8 @@ export type Payment = {
   id: string;
   amount: number;
   currency: string;
+  /** The number printed on the bank slip. Null for payments made before it was asked. */
+  referenceNumber: string | null;
   note: string | null;
   slipName: string;
   slipType: string | null;

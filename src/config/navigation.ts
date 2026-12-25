@@ -3,6 +3,7 @@ import {
   CircleX,
   Clock,
   Eye,
+  FolderOpen,
   History,
   List,
   Pencil,
@@ -100,6 +101,7 @@ export const studentNavigation: NavigationItem[] = [
     ],
   },
   { href: "/student/progress", labelKey: "student.progress", icon: TrendingUp },
+  { href: "/student/documents", labelKey: "student.documents", icon: FolderOpen },
   {
     href: "/student/payments",
     labelKey: "student.payments",

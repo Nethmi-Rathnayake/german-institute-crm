@@ -46,6 +46,13 @@ export function PaymentDetail({ payment }: { payment: PaymentDetailData }) {
                   {formats.amount(payment.amount, payment.currency)}
                 </span>
               </Detail>
+              <Detail label={t("fields.reference")}>
+                {payment.referenceNumber && (
+                  <span className="font-semibold tabular-nums wrap-anywhere">
+                    {payment.referenceNumber}
+                  </span>
+                )}
+              </Detail>
               <Detail label={t("fields.submitted")}>{formats.time(payment.submittedAt)}</Detail>
               <Detail label={t("fields.note")}>
                 {payment.note && <span className="whitespace-pre-line">{payment.note}</span>}

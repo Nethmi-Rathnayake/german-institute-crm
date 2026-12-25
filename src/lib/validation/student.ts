@@ -41,19 +41,50 @@ export const studentSchema = z.object({
 
 export type StudentFormValues = z.input<typeof studentSchema>;
 
+/** A four-digit year, or empty. */
+const optionalYear = z
+  .string()
+  .trim()
+  .refine(
+    (value) =>
+      value === "" ||
+      (/^\d{4}$/.test(value) && Number(value) >= 1950 && Number(value) <= Number(getToday().slice(0, 4))),
+    key("yearInvalid"),
+  );
+
 /**
  * What students may change about themselves. Status, number, level, progress,
  * enrollment date and notes stay with the admins.
  */
-export const profileSchema = studentSchema.pick({
-  fullName: true,
-  phone: true,
-  dateOfBirth: true,
-  gender: true,
-  address: true,
-  emergencyContactName: true,
-  emergencyContactPhone: true,
-});
+export const profileSchema = studentSchema
+  .pick({
+    fullName: true,
+    phone: true,
+    dateOfBirth: true,
+    gender: true,
+    address: true,
+    emergencyContactName: true,
+    emergencyContactPhone: true,
+  })
+  .extend({
+    nameWithInitials: optionalText(100, "nameTooLong"),
+    nationality: optionalText(80, "textTooLong"),
+    whatsapp: optionalPhone,
+    city: optionalText(80, "textTooLong"),
+    district: optionalText(80, "textTooLong"),
+    postalCode: optionalText(20, "textTooLong"),
+    country: optionalText(80, "textTooLong"),
+    emergencyContactRelationship: optionalText(60, "textTooLong"),
+    highestQualification: optionalText(100, "textTooLong"),
+    institutionName: optionalText(150, "textTooLong"),
+    olYear: optionalYear,
+    olResults: optionalText(300, "resultsTooLong"),
+    alYear: optionalYear,
+    alStream: optionalText(80, "textTooLong"),
+    alResults: optionalText(300, "resultsTooLong"),
+    degreeDetails: optionalText(1000, "detailsTooLong"),
+    workExperience: optionalText(2000, "notesTooLong"),
+  });
 
 export type ProfileFormValues = z.input<typeof profileSchema>;
 

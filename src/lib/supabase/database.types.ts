@@ -1,5 +1,6 @@
 import type { Announcement, AnnouncementList, MyAnnouncement } from "@/lib/announcements/types";
 import type { AnnouncementStatus, PaymentStatus, StudentStatus, UserRole } from "@/lib/domain";
+import type { MyDocument } from "@/lib/documents/types";
 import type { MyPayment, PaymentDetail, PaymentList } from "@/lib/payments/types";
 import type {
   AdminOverview,
@@ -90,12 +91,23 @@ export type Database = {
       };
       get_my_profile: { Args: NoArgs; Returns: MyProfile };
       save_my_profile: { Args: { details: Record<string, string> }; Returns: Saved };
+      set_my_photo: { Args: { photo_path: string }; Returns: Saved };
+      get_my_documents: { Args: NoArgs; Returns: MyDocument[] };
+      add_my_document: {
+        Args: { category: string; file_path: string; file_name: string; title?: string | null };
+        Returns: Created;
+      };
+      replace_my_document: {
+        Args: { document_id: string; file_path: string; file_name: string };
+        Returns: Saved;
+      };
       get_my_payments: { Args: NoArgs; Returns: MyPayment[] };
       submit_payment: {
         Args: {
           amount: number;
           slip_path: string;
           slip_name: string;
+          slip_reference: string;
           note?: string | null;
           replaces?: string | null;
         };

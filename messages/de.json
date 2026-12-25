@@ -46,7 +46,8 @@
       "profileEdit": "Profil bearbeiten",
       "paymentsHistory": "Zahlungsverlauf",
       "paymentsUpload": "Bankbeleg hochladen",
-      "announcements": "Ankündigungen"
+      "announcements": "Ankündigungen",
+      "documents": "Meine Dokumente"
     },
     "support": {
       "faq": "Häufige Fragen",
@@ -539,7 +540,11 @@
       "notesTooLong": "Verwenden Sie höchstens 2.000 Zeichen.",
       "levelRequired": "Bitte wählen Sie ein Niveau.",
       "progressInvalid": "Geben Sie eine ganze Zahl von 0 bis 100 ein.",
-      "noteTooLong": "Verwenden Sie höchstens 500 Zeichen."
+      "noteTooLong": "Verwenden Sie höchstens 500 Zeichen.",
+      "textTooLong": "Dieser Text ist zu lang.",
+      "resultsTooLong": "Verwenden Sie höchstens 300 Zeichen.",
+      "detailsTooLong": "Verwenden Sie höchstens 1.000 Zeichen.",
+      "yearInvalid": "Geben Sie ein vierstelliges Jahr ein, z. B. 2019."
     }
   },
   "Pagination": {
@@ -627,12 +632,14 @@
       "submitted": "Eingereicht",
       "student": "Person",
       "amount": "Betrag",
+      "reference": "Belegnummer",
       "status": "Status",
       "reviewed": "Geprüft",
       "actions": "Aktionen"
     },
     "fields": {
       "amount": "Betrag",
+      "reference": "Belegreferenznummer",
       "submitted": "Eingereicht",
       "note": "Hinweis der Person",
       "reviewed": "Geprüft",
@@ -643,7 +650,7 @@
     "filters": {
       "title": "Zahlungen suchen und filtern",
       "search": "Suche",
-      "searchPlaceholder": "Name, E-Mail, Nummer",
+      "searchPlaceholder": "Name, E-Mail, Nummer oder Belegnummer",
       "status": "Status",
       "allStatuses": "Alle Status",
       "apply": "Suchen",
@@ -688,6 +695,7 @@
       "description": "Zahlen Sie per Überweisung oder Einzahlung und laden Sie den Bankbeleg hier hoch. Das Institut prüft jeden Beleg.",
       "list": "Meine Zahlungen",
       "upload": "Bankbeleg hochladen",
+      "reference": "Belegnummer: {reference}",
       "submittedOn": "Eingereicht am {date}",
       "confirmedOn": "Bestätigt am {date}",
       "rejectedOn": "Abgelehnt am {date}",
@@ -712,8 +720,10 @@
       "slipHint": "Ein Foto (JPG, PNG oder WebP) oder ein PDF, höchstens 5 MB.",
       "amount": "Gezahlter Betrag ({currency})",
       "amountHint": "Wie auf dem Beleg, z. B. 15000 oder 15000.50",
+      "reference": "Belegreferenznummer",
+      "referenceHint": "Die auf dem Beleg aufgedruckte Transaktions- oder Referenznummer, 3 bis 50 Zeichen.",
       "note": "Hinweis",
-      "noteHint": "Optional, z. B. wofür die Zahlung ist oder die Bankreferenz.",
+      "noteHint": "Optional, z. B. wofür die Zahlung ist.",
       "submit": "Zahlung einreichen"
     },
     "messages": {
@@ -738,6 +748,8 @@
       "slipTooLarge": "Die Datei ist größer als 5 MB.",
       "amountRequired": "Bitte geben Sie den gezahlten Betrag ein.",
       "amountInvalid": "Bitte geben Sie einen Betrag über 0 mit höchstens zwei Nachkommastellen ein.",
+      "referenceRequired": "Bitte geben Sie die Referenznummer vom Beleg ein.",
+      "referenceInvalid": "Verwenden Sie 3 bis 50 Zeichen.",
       "noteTooLong": "Verwenden Sie höchstens 500 Zeichen.",
       "reasonRequired": "Bitte geben Sie einen Grund an.",
       "reasonTooLong": "Verwenden Sie höchstens 500 Zeichen."
@@ -970,13 +982,55 @@
     "profile": {
       "edit": "Profil bearbeiten",
       "editTitle": "Mein Profil bearbeiten",
-      "editDescription": "Hier können Sie Ihre persönlichen Angaben ändern.",
+      "editDescription": "Halten Sie Ihre persönlichen, schulischen und Deutschangaben aktuell.",
       "personal": "Persönliche Angaben",
       "account": "Konto",
       "missing": "Es fehlen noch: {fields}.",
       "adminFields": "Nummer, Status, Niveau und Fortschritt verwaltet das Institut.",
       "emailFixed": "Ihre Anmeldung. Wenden Sie sich zum Ändern bitte an das Institut.",
-      "save": "Änderungen speichern"
+      "save": "Änderungen speichern",
+      "photo": {
+        "title": "Profilfoto",
+        "description": "Ein klares Foto Ihres Gesichts (JPG, PNG oder WebP, höchstens 5 MB).",
+        "choose": "Foto auswählen",
+        "upload": "Foto speichern",
+        "current": "Ihr aktuelles Foto",
+        "preview": "Vorschau des neuen Fotos",
+        "alt": "Ihr Profilfoto"
+      },
+      "address": "Adresse",
+      "emergency": "Notfallkontakt",
+      "academic": "Ausbildung",
+      "german": "Deutschkenntnisse",
+      "germanFixed": "Ihr Niveau legt das Institut fest; Sie sehen es unter Mein Niveau & Fortschritt.",
+      "levelNotSet": "Noch nicht festgelegt",
+      "fields": {
+        "nameWithInitials": "Name mit Initialen",
+        "nameWithInitialsHint": "z. B. K. A. S. Perera",
+        "nationality": "Staatsangehörigkeit",
+        "whatsapp": "WhatsApp-Nummer",
+        "permanentAddress": "Ständige Adresse",
+        "city": "Stadt",
+        "district": "Distrikt",
+        "postalCode": "Postleitzahl",
+        "country": "Land",
+        "emergencyContactRelationship": "Beziehung",
+        "highestQualification": "Höchster Abschluss",
+        "highestQualificationHint": "z. B. A/L, Diplom, Bachelor",
+        "institutionName": "Schule oder Universität",
+        "olYear": "O/L-Jahr",
+        "olResults": "O/L-Ergebnisse",
+        "olResultsHint": "z. B. 7 A, 1 B, 1 C",
+        "alYear": "A/L-Jahr",
+        "alStream": "A/L-Fachrichtung",
+        "alResults": "A/L-Ergebnisse",
+        "alResultsHint": "z. B. A B C, Z-Score 1,5",
+        "degreeDetails": "Angaben zu Diplom oder Abschluss",
+        "degreeDetailsHint": "Bezeichnung, Institut, Jahre und Ergebnis.",
+        "workExperience": "Berufserfahrung",
+        "workExperienceHint": "Arbeitgeber, Tätigkeiten und Jahre.",
+        "currentLevel": "Aktuelles Deutschniveau"
+      }
     },
     "progress": {
       "title": "Mein Deutschniveau & Fortschritt",
@@ -1420,6 +1474,70 @@
           "action": "Zur Kontaktseite"
         }
       }
+    }
+  },
+  "Documents": {
+    "title": "Meine Dokumente",
+    "description": "Laden Sie die Unterlagen hoch, die das Institut anfordern kann. Sie können sie jederzeit öffnen, herunterladen oder ersetzen.",
+    "list": "Meine Dokumente",
+    "upload": "Dokument hochladen",
+    "category": "Dokumentart",
+    "chooseCategory": "Art auswählen",
+    "file": "Datei",
+    "fileHint": "Ein Foto (JPG, PNG oder WebP) oder ein PDF, höchstens 5 MB.",
+    "titleLabel": "Beschreibung",
+    "titleHint": "Optional, z. B. Name des Abschlusses oder Zertifikats.",
+    "submit": "Dokument hochladen",
+    "empty": "In dieser Kategorie ist noch nichts hochgeladen.",
+    "uploadedOn": "Hochgeladen am {date}",
+    "view": "Ansehen",
+    "download": "Herunterladen",
+    "replace": "Ersetzen",
+    "replaceTitle": "Dieses Dokument ersetzen",
+    "replaceHint": "Die neue Datei ersetzt {name}.",
+    "replaceSubmit": "Datei ersetzen",
+    "cancel": "Abbrechen",
+    "viewTitle": "Dokument",
+    "alt": "Dokument {name}",
+    "singleNote": "Eine Datei. Ersetzen Sie sie, um sie zu ändern.",
+    "categories": {
+      "cv": "Lebenslauf",
+      "passport": "Passkopie",
+      "nic": "NIC-Kopie (falls erforderlich)",
+      "ol_certificate": "O/L-Zeugnis",
+      "al_certificate": "A/L-Zeugnis",
+      "degree_certificate": "Diplom- / Abschlusszeugnisse",
+      "german_certificate": "Deutschzertifikate",
+      "work_certificate": "Arbeitszeugnisse",
+      "other": "Weitere Unterlagen"
+    },
+    "messages": {
+      "added": "Das Dokument wurde hochgeladen.",
+      "replaced": "Das Dokument wurde ersetzt.",
+      "photoSaved": "Ihr Foto wurde gespeichert.",
+      "notAllowed": "Das dürfen Sie nicht. Bitte melden Sie sich erneut an.",
+      "invalidInput": "Bitte prüfen Sie Ihre Eingaben und versuchen Sie es erneut.",
+      "notFound": "Dieses Dokument gibt es nicht mehr.",
+      "fileMissing": "Die Datei konnte nicht gespeichert werden. Bitte laden Sie sie erneut hoch.",
+      "alreadyAdded": "Sie haben bereits ein Dokument dieser Art. Ersetzen Sie es stattdessen.",
+      "tooMany": "Sie haben die Grenze von 40 Dokumenten erreicht.",
+      "fileType": "Diese Datei ist keine JPG-, PNG-, WebP- oder PDF-Datei.",
+      "uploadFailed": "Die Datei konnte nicht hochgeladen werden. Bitte versuchen Sie es erneut.",
+      "network": "Der Server ist nicht erreichbar. Bitte prüfen Sie Ihre Verbindung und versuchen Sie es erneut.",
+      "unexpected": "Etwas ist schiefgelaufen. Bitte versuchen Sie es später erneut."
+    },
+    "errors": {
+      "fileRequired": "Bitte wählen Sie eine Datei aus.",
+      "fileType": "Bitte wählen Sie eine JPG-, PNG-, WebP- oder PDF-Datei.",
+      "fileTooLarge": "Die Datei ist größer als 5 MB.",
+      "photoRequired": "Bitte wählen Sie ein Foto aus.",
+      "photoType": "Bitte wählen Sie ein JPG-, PNG- oder WebP-Foto.",
+      "categoryRequired": "Bitte wählen Sie die Dokumentart.",
+      "titleTooLong": "Verwenden Sie höchstens 100 Zeichen."
+    },
+    "error": {
+      "title": "Ihre Dokumente konnten nicht geladen werden",
+      "description": "Bitte prüfen Sie Ihre Verbindung und versuchen Sie es erneut."
     }
   }
 }

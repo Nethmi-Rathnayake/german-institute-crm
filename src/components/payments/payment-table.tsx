@@ -71,6 +71,13 @@ export function PaymentTable({ payments, showStudent = true }: PaymentTableProps
           ),
         },
         {
+          label: t("columns.reference"),
+          width: "w-40",
+          cell: (payment) => (
+            <span className="tabular-nums wrap-anywhere">{payment.referenceNumber}</span>
+          ),
+        },
+        {
           label: t("columns.status"),
           width: "w-32",
           cell: (payment) => <PaymentStatusBadge status={payment.status} />,

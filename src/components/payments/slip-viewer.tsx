@@ -19,6 +19,10 @@ export type Slip = {
   name: string;
   type: string | null;
   size: number | null;
+  /** Replaces "Bank slip" when the viewer shows another kind of file. */
+  title?: string;
+  /** Replaces the description of an image for screen readers. */
+  alt?: string;
 };
 
 type SlipViewerProps = {
@@ -85,7 +89,7 @@ function ViewerDialog({ slip, onClose }: { slip: Slip; onClose: () => void }) {
       <div className="flex shrink-0 items-center gap-3 border-b border-border px-4 py-3">
         <div className="min-w-0 flex-1">
           <h2 id={titleId} className="truncate font-semibold">
-            {t("viewer.title")}
+            {slip.title ?? t("viewer.title")}
           </h2>
           <p className="truncate text-xs text-muted">
             {slip.name}
@@ -145,7 +149,7 @@ function ViewerDialog({ slip, onClose }: { slip: Slip; onClose: () => void }) {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={url}
-              alt={t("slipAlt", { name: slip.name })}
+              alt={slip.alt ?? t("slipAlt", { name: slip.name })}
               onLoad={() => setState("ready")}
               onError={() => setState("failed")}
               onClick={() => setIsZoomed((zoomed) => !zoomed)}
@@ -160,7 +164,7 @@ function ViewerDialog({ slip, onClose }: { slip: Slip; onClose: () => void }) {
           <div className="flex h-full flex-col">
             <iframe
               src={url}
-              title={t("slipAlt", { name: slip.name })}
+              title={slip.alt ?? t("slipAlt", { name: slip.name })}
               onLoad={() => setState("ready")}
               className="min-h-0 w-full flex-1 border-0 bg-surface"
             />

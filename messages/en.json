@@ -46,7 +46,8 @@
       "profileEdit": "Edit Profile",
       "paymentsHistory": "Payment History",
       "paymentsUpload": "Upload Bank Slip",
-      "announcements": "Announcements"
+      "announcements": "Announcements",
+      "documents": "My Documents"
     },
     "support": {
       "faq": "FAQ",
@@ -539,7 +540,11 @@
       "notesTooLong": "Use at most 2,000 characters.",
       "levelRequired": "Please choose a level.",
       "progressInvalid": "Enter a whole number from 0 to 100.",
-      "noteTooLong": "Use at most 500 characters."
+      "noteTooLong": "Use at most 500 characters.",
+      "textTooLong": "This is too long.",
+      "resultsTooLong": "Use at most 300 characters.",
+      "detailsTooLong": "Use at most 1,000 characters.",
+      "yearInvalid": "Enter a four-digit year, e.g. 2019."
     }
   },
   "Pagination": {
@@ -627,12 +632,14 @@
       "submitted": "Submitted",
       "student": "Student",
       "amount": "Amount",
+      "reference": "Slip reference",
       "status": "Status",
       "reviewed": "Checked",
       "actions": "Actions"
     },
     "fields": {
       "amount": "Amount",
+      "reference": "Slip reference number",
       "submitted": "Submitted",
       "note": "Student's note",
       "reviewed": "Checked",
@@ -643,7 +650,7 @@
     "filters": {
       "title": "Search and filter payments",
       "search": "Search",
-      "searchPlaceholder": "Student name, email or ID",
+      "searchPlaceholder": "Student name, email, ID or slip reference",
       "status": "Status",
       "allStatuses": "All statuses",
       "apply": "Search",
@@ -688,6 +695,7 @@
       "description": "Pay by bank transfer or deposit, then upload the bank slip here. The institute checks every slip.",
       "list": "My payments",
       "upload": "Upload bank slip",
+      "reference": "Slip reference: {reference}",
       "submittedOn": "Submitted on {date}",
       "confirmedOn": "Confirmed on {date}",
       "rejectedOn": "Rejected on {date}",
@@ -712,8 +720,10 @@
       "slipHint": "A photo (JPG, PNG or WebP) or a PDF, at most 5 MB.",
       "amount": "Amount paid ({currency})",
       "amountHint": "As on the slip, e.g. 15000 or 15000.50",
+      "reference": "Slip reference number",
+      "referenceHint": "The transaction or reference number printed on the slip, 3 to 50 characters.",
       "note": "Note",
-      "noteHint": "Optional, e.g. what the payment is for or the bank reference.",
+      "noteHint": "Optional, e.g. what the payment is for.",
       "submit": "Submit payment"
     },
     "messages": {
@@ -738,6 +748,8 @@
       "slipTooLarge": "The file is larger than 5 MB.",
       "amountRequired": "Please enter the amount you paid.",
       "amountInvalid": "Please enter an amount above 0, with at most two decimals.",
+      "referenceRequired": "Please enter the reference number from the slip.",
+      "referenceInvalid": "Use 3 to 50 characters.",
       "noteTooLong": "Use at most 500 characters.",
       "reasonRequired": "Please enter a reason.",
       "reasonTooLong": "Use at most 500 characters."
@@ -970,13 +982,55 @@
     "profile": {
       "edit": "Edit profile",
       "editTitle": "Edit My Profile",
-      "editDescription": "You can change your personal details here.",
+      "editDescription": "Keep your personal, academic and German language details up to date.",
       "personal": "Personal details",
       "account": "Account",
       "missing": "Still missing: {fields}.",
       "adminFields": "Your student ID, status, level and progress are managed by the institute.",
       "emailFixed": "Your login. Please contact the institute to change it.",
-      "save": "Save changes"
+      "save": "Save changes",
+      "photo": {
+        "title": "Profile photo",
+        "description": "A clear photo of your face (JPG, PNG or WebP, at most 5 MB).",
+        "choose": "Choose photo",
+        "upload": "Save photo",
+        "current": "Your current photo",
+        "preview": "Preview of the new photo",
+        "alt": "Your profile photo"
+      },
+      "address": "Address",
+      "emergency": "Emergency contact",
+      "academic": "Academic details",
+      "german": "German language",
+      "germanFixed": "Your level is set by the institute and shown in My Level & Progress.",
+      "levelNotSet": "Not set yet",
+      "fields": {
+        "nameWithInitials": "Name with initials",
+        "nameWithInitialsHint": "e.g. K. A. S. Perera",
+        "nationality": "Nationality",
+        "whatsapp": "WhatsApp number",
+        "permanentAddress": "Permanent address",
+        "city": "City",
+        "district": "District",
+        "postalCode": "Postal code",
+        "country": "Country",
+        "emergencyContactRelationship": "Relationship",
+        "highestQualification": "Highest qualification",
+        "highestQualificationHint": "e.g. A/L, Diploma, Bachelor's degree",
+        "institutionName": "School or university",
+        "olYear": "O/L year",
+        "olResults": "O/L results",
+        "olResultsHint": "e.g. 7 A, 1 B, 1 C",
+        "alYear": "A/L year",
+        "alStream": "A/L stream",
+        "alResults": "A/L results",
+        "alResultsHint": "e.g. A B C, Z-score 1.5",
+        "degreeDetails": "Diploma or degree details",
+        "degreeDetailsHint": "Name, institute, years and result.",
+        "workExperience": "Work experience",
+        "workExperienceHint": "Employers, roles and years.",
+        "currentLevel": "Current German level"
+      }
     },
     "progress": {
       "title": "My German Level & Progress",
@@ -1420,6 +1474,70 @@
           "action": "Contact page"
         }
       }
+    }
+  },
+  "Documents": {
+    "title": "My Documents",
+    "description": "Upload the papers the institute may ask for. Open, download or replace them at any time.",
+    "list": "My documents",
+    "upload": "Upload a document",
+    "category": "Document type",
+    "chooseCategory": "Choose a type",
+    "file": "File",
+    "fileHint": "A photo (JPG, PNG or WebP) or a PDF, at most 5 MB.",
+    "titleLabel": "Description",
+    "titleHint": "Optional, e.g. the name of the degree or certificate.",
+    "submit": "Upload document",
+    "empty": "Nothing uploaded in this category yet.",
+    "uploadedOn": "Uploaded on {date}",
+    "view": "View",
+    "download": "Download",
+    "replace": "Replace",
+    "replaceTitle": "Replace this document",
+    "replaceHint": "The new file takes the place of {name}.",
+    "replaceSubmit": "Replace file",
+    "cancel": "Cancel",
+    "viewTitle": "Document",
+    "alt": "Document {name}",
+    "singleNote": "One file. Replace it to change it.",
+    "categories": {
+      "cv": "CV / Resume",
+      "passport": "Passport copy",
+      "nic": "NIC copy (if required)",
+      "ol_certificate": "O/L certificate",
+      "al_certificate": "A/L certificate",
+      "degree_certificate": "Diploma / Degree certificates",
+      "german_certificate": "German language certificates",
+      "work_certificate": "Work experience certificates",
+      "other": "Other supporting documents"
+    },
+    "messages": {
+      "added": "The document was uploaded.",
+      "replaced": "The document was replaced.",
+      "photoSaved": "Your photo was saved.",
+      "notAllowed": "You are not allowed to do this. Please log in again.",
+      "invalidInput": "Please check your entries and try again.",
+      "notFound": "This document no longer exists.",
+      "fileMissing": "The file could not be saved. Please upload it again.",
+      "alreadyAdded": "You already have a document of this type. Replace it instead.",
+      "tooMany": "You have reached the limit of 40 documents.",
+      "fileType": "This file is not a JPG, PNG, WebP or PDF file.",
+      "uploadFailed": "The file could not be uploaded. Please try again.",
+      "network": "We could not reach the server. Please check your connection and try again.",
+      "unexpected": "Something went wrong. Please try again later."
+    },
+    "errors": {
+      "fileRequired": "Please choose a file.",
+      "fileType": "Please choose a JPG, PNG, WebP or PDF file.",
+      "fileTooLarge": "The file is larger than 5 MB.",
+      "photoRequired": "Please choose a photo.",
+      "photoType": "Please choose a JPG, PNG or WebP photo.",
+      "categoryRequired": "Please choose the document type.",
+      "titleTooLong": "Use at most 100 characters."
+    },
+    "error": {
+      "title": "Your documents could not be loaded",
+      "description": "Please check your connection and try again."
     }
   }
 }

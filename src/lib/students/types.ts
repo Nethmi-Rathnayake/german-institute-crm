@@ -51,8 +51,31 @@ export type StudentList = {
   inactive: number;
 };
 
+/** Details that only the student fills in, and `get_my_profile` returns. */
+export type ProfileExtras = {
+  nameWithInitials: string | null;
+  nationality: string | null;
+  whatsapp: string | null;
+  city: string | null;
+  district: string | null;
+  postalCode: string | null;
+  country: string | null;
+  emergencyContactRelationship: string | null;
+  highestQualification: string | null;
+  institutionName: string | null;
+  olYear: number | null;
+  olResults: string | null;
+  alYear: number | null;
+  alStream: string | null;
+  alResults: string | null;
+  degreeDetails: string | null;
+  workExperience: string | null;
+  /** Object name in the private bucket. Null without a photo. */
+  photoPath: string | null;
+};
+
 /** What `get_my_profile` returns to the student themselves. */
-export type MyProfile = Omit<StudentRecord, "notes" | "lastLoginAt" | "updatedAt">;
+export type MyProfile = Omit<StudentRecord, "notes" | "lastLoginAt" | "updatedAt"> & ProfileExtras;
 
 export type AdminOverview = {
   students: { total: number; active: number; inactive: number; withoutLevel: number };

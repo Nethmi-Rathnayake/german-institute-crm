@@ -5,7 +5,7 @@ import { Card } from "@/components/ui/card";
 import { EmptyState } from "@/components/ui/empty-state";
 
 type LoadErrorProps = {
-  module: "Students" | "Payments" | "Portal" | "Dashboard" | "Announcements";
+  module: "Students" | "Payments" | "Portal" | "Dashboard" | "Announcements" | "Documents";
 };
 
 /** Takes the place of a page or list whose data could not be loaded. */
